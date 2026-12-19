@@ -6,7 +6,7 @@ export const site = {
   email: "dorota@livingfromwholeness.ca",
   url: "https://livingfromwholeness.ca",
   // While true, the site asks search engines not to list it and shows a small "private preview" note.
-  preview: true,
+  preview: false,
 };
 
 export const nav = [
