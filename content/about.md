@@ -1,8 +1,8 @@
 ---
 title: My Life, My Offering
 eyebrow: About Dorota
-hero: dancing-by-pool.jpg
-heroCaption: Joy finds its own movement.
+hero: golden-lake-tree.jpg
+heroCaption: Nothing needs to be hurried.
 description: Throughout my life, I have been drawn to the mystery, beauty and possibility of being human.
 ---
 
@@ -18,7 +18,7 @@ My curiosity has taken me into diverse worlds — philosophy, human nature, psyc
 
 > Yet life itself has been my greatest teacher.
 
-![There is beauty in simply being here.](dorota-seated-garden.jpg)
+![There is beauty in simply being here.](dorota-seated-garden-close.jpg)
 
 Born in Poland, I made Canada my home. My journey has embraced motherhood, marriage, entrepreneurship, leadership, divorce after thirty years, personal and financial transitions, and the extraordinary creative possibilities of beginning again.
 

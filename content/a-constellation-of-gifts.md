@@ -2,8 +2,8 @@
 title: A Constellation of Gifts
 subtitle: Delighting in the gifts of one another.
 eyebrow: An Extended Global Family
-hero: lake-sky-reflection.jpg
-heroCaption: Life reflects the spaciousness we bring to it.
+hero: sunset-lake-trees.jpg
+heroCaption: There is room to be exactly as you are.
 description: An evolving gallery of human connections across cultures, continents, disciplines and traditions.
 ---
 

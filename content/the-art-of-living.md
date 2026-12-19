@@ -2,8 +2,8 @@
 title: The Art of Living
 subtitle: Intimate Retreats in Muskoka
 eyebrow: Retreats
-hero: sunset-lake-trees.jpg
-heroCaption: There is room to be exactly as you are.
+hero: lake-sky-reflection.jpg
+heroCaption: The sky and water meet in effortless harmony.
 description: An invitation to rest, reconnect and rediscover the enchantment of ordinary life.
 ---
 

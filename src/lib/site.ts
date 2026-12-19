@@ -13,9 +13,9 @@ export const nav = [
   { href: "/", label: "Home", note: "The open doorway" },
   { href: "/about", label: "About Dorota", note: "My Life, My Offering", image: "dorota-seated-garden.jpg" },
   { href: "/the-practice", label: "The Practice", note: "Living from Wholeness", image: "old-tree-stone-wall.jpg" },
-  { href: "/working-together", label: "Working Together", note: "The Art of Accompaniment", image: "golden-lake-tree.jpg" },
+  { href: "/working-together", label: "Working Together", note: "The Art of Accompaniment", image: "dancing-by-pool.jpg" },
   { href: "/a-moment-with-dorota", label: "A Moment with Dorota", note: "The creative sanctuary", image: "water-lily.jpg" },
-  { href: "/the-art-of-living", label: "The Art of Living", note: "Intimate Retreats in Muskoka", image: "sunset-lake-trees.jpg" },
+  { href: "/the-art-of-living", label: "The Art of Living", note: "Intimate Retreats in Muskoka", image: "garden-gate-night.jpg" },
   { href: "/a-constellation-of-gifts", label: "A Constellation of Gifts", note: "An extended global family", image: "autumn-lake-reflection.jpg" },
   { href: "/connect", label: "Connect", note: "An Invitation to Meet", image: "mosaic-garden-path.jpg" },
 ];

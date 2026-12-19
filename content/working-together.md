@@ -43,7 +43,7 @@ These resources are available whenever they resonate with you. They are invitati
 
 > Your own discernment and inner guidance remain central.
 
-![wide|Nothing needs to be hurried.](golden-lake-tree.jpg)
+![A warm welcome to our shared humanity.](dorota-smiling-selfie.jpg)
 
 ## The Rhythm of Accompaniment
 
