@@ -1,0 +1,170 @@
+import fs from "node:fs";
+import path from "node:path";
+import Link from "next/link";
+import Image from "next/image";
+import type { Block } from "@/lib/content";
+import { nav, retreatPrices, sessions, site } from "@/lib/site";
+import { Photo, isPortrait } from "./Photo";
+
+function Special({ name }: { name: string }) {
+  switch (name) {
+    case "home-welcome":
+      return (
+        <>
+          <div className="welcome">
+            <Photo src="dorota-portrait-hand-on-heart.jpg" alt="Dorota in her garden, one hand resting on her heart" sizesAttr="(max-width: 720px) 100vw, 480px" />
+            <div className="welcome-text">
+              <p className="line-big">Welcome.</p>
+              <p>Whatever has brought you here, there is room for you.</p>
+            </div>
+          </div>
+          <div className="ornament" aria-hidden="true"><span /></div>
+        </>
+      );
+
+    case "audio": {
+      const file = "welcome.m4a";
+      const hasAudio = fs.existsSync(path.join(process.cwd(), "public", "audio", file));
+      return (
+        <section className="audio-card" aria-labelledby="welcome-audio">
+          <p className="eyebrow">A Moment with Dorota</p>
+          <h2 id="welcome-audio">You Are Welcome Here</h2>
+          <p>A spoken invitation to receive, listen and simply be.</p>
+          {hasAudio ? (
+            <audio controls preload="none" src={`/audio/${file}`} />
+          ) : (
+            <div className="draft-slot"><span className="play-dot" aria-hidden="true" />Spoken welcome · 2:11 · recording to be added</div>
+          )}
+        </section>
+      );
+    }
+
+    case "explore":
+      return (
+        <section className="explore" aria-labelledby="explore-title">
+          <h2 id="explore-title">Explore</h2>
+          <div className="explore-grid">
+            {nav.filter((n) => n.image).map((n) => (
+              <Link key={n.href} href={n.href} className="explore-card">
+                <div className="frame">
+                  <Image src={`/images/${n.image}`} alt="" fill sizes="(max-width: 640px) 100vw, 340px" />
+                </div>
+                <span className="label">{n.label}</span>
+                <span className="note">{n.note}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      );
+
+    case "sessions":
+      return (
+        <>
+          <div className="sessions">
+            {sessions.map((s) => (
+              <article key={s.name} className="session">
+                <h3>{s.name}</h3>
+                <div className="meta"><span>{s.length}</span><span className="price">{s.price}</span></div>
+                <p>{s.text}</p>
+              </article>
+            ))}
+          </div>
+          <p className="currency-note">Prices in Canadian dollars.</p>
+        </>
+      );
+
+    case "retreat-prices":
+      return (
+        <div className="table-wrap">
+          <table className="price-table">
+            <caption className="sr-only">Retreat investment in Canadian dollars</caption>
+            <thead>
+              <tr><th scope="col">Retreat size</th>{retreatPrices.columns.map((c) => <th key={c} scope="col">{c}</th>)}</tr>
+            </thead>
+            <tbody>
+              {retreatPrices.rows.map((r) => (
+                <tr key={r.size}>
+                  <th scope="row">{r.size}</th>
+                  {r.prices.map((p, i) => {
+                    const [amount, ...rest] = p.split(" ");
+                    return <td key={i}>{amount}{rest.length > 0 && <small> {rest.join(" ")}</small>}</td>;
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
+
+    case "retreat-interest":
+      return (
+        <div className="button-row">
+          <a className="button" href={`mailto:${site.email}?subject=${encodeURIComponent("Retreat in Muskoka")}`}>Express your interest</a>
+        </div>
+      );
+
+    case "constellation":
+      return (
+        <div className="constellation">
+          {[
+            ["Photographic expression", "Images that invite us to see differently."],
+            ["Music and sound", "Music that accompanies a moment of contemplation."],
+            ["Artistic expression", "Art from those whose gifts I cherish."],
+            ["Wisdom and innovation", "Contemplatives, educators and innovators devoted to the flourishing of life."],
+          ].map(([title, text]) => (
+            <div key={title} className="gift">
+              <span className="star" aria-hidden="true">✦</span>
+              <h3>{title}</h3>
+              <p>{text}</p>
+              <span className="placeholder-tag">Introductions to come</span>
+            </div>
+          ))}
+        </div>
+      );
+
+    case "contact":
+      return (
+        <div className="contact-block">
+          <a className="contact-email" href={`mailto:${site.email}`}>{site.email}</a>
+        </div>
+      );
+
+    case "signature":
+      return <p className="signature"><small>With love,</small>Dorota</p>;
+
+    case "contact-signature":
+      return (
+        <p className="signature" style={{ textAlign: "center" }}>
+          <small>Warmly,</small>Dorota Klimowicz
+          <small style={{ marginTop: "0.6rem" }}>{site.role} · {site.practice}</small>
+        </p>
+      );
+
+    default:
+      return null;
+  }
+}
+
+export default function Blocks({ blocks }: { blocks: Block[] }) {
+  return (
+    <div className="flow gutter">
+      {blocks.map((b, i) => {
+        switch (b.type) {
+          case "h2": return <h2 key={i}>{b.text}</h2>;
+          case "h3": return <h3 key={i}>{b.text}</h3>;
+          case "p": return <p key={i}>{b.text}</p>;
+          case "line": return <p key={i} className="line">{b.text}</p>;
+          case "list": return <ul key={i}>{b.items.map((t, j) => <li key={j}>{t}</li>)}</ul>;
+          case "image":
+            return (
+              <figure key={i} className={`figure${b.wide && !isPortrait(b.src) ? " wide" : ""}${isPortrait(b.src) ? " portrait" : ""}`}>
+                <Photo src={b.src} alt={b.caption} sizesAttr={b.wide ? "(max-width: 1100px) 100vw, 1024px" : undefined} />
+                {b.caption && <figcaption>{b.caption}</figcaption>}
+              </figure>
+            );
+          case "special": return <Special key={i} name={b.name} />;
+        }
+      })}
+    </div>
+  );
+}
