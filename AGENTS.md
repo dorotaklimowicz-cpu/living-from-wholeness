@@ -15,4 +15,7 @@ This is the website of Dorota Klimowicz, Living from Wholeness (livingfromwholen
 - Never autoplay audio or video.
 - Don't add tracking or analytics without her explicit request.
 - Before finishing, run `npm run build` and make sure it succeeds.
-- Make each change as its own pull request with a short plain-language title, so Dorota can view the Vercel preview link before merging.
+- Show Dorota every change before it goes live:
+  - Working on her computer: run the site locally (`npm run dev`), give her the http://localhost:3000 link to look at, and publish only when she says so. Publishing means commit with a plain-language message and push to `main`. Vercel then updates the live site in about a minute.
+  - Working in the cloud (Claude Code on the web, Codex): open a pull request. She uses the Vercel preview link on it and merges when happy.
+- If something breaks, tell her plainly and offer to undo the last change. Everything is in git, so nothing is ever lost.
