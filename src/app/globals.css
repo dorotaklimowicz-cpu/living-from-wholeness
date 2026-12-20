@@ -2,16 +2,17 @@
 
 /* Dorota's palette, exactly as she specified it, plus two deeper tones for readable text. */
 :root {
-  --ivory: #f6eeea; /* Dorota's warm ivory with a whisper of rose (was #f5f0e7) */
-  --linen: #d8cbbb;
+  --ivory: #f5eded;
+  --rose-ink: #784f59;
+  --linen: #d9c6c6;
   --rose: #c89f9f;
   --sage: #8d9780;
   --gold: #b39a70;
   --taupe: #625c52;
 
   --ink: #3f3a33;        /* headings: taupe deepened for contrast */
-  --gold-text: #7a6644;  /* antique gold, deep enough to read as small text */
-  --linen-soft: #eee1dc; /* a quieter band between ivory and linen */
+  --gold-text: #735e42;  /* antique gold, deep enough to read as small text */
+  --linen-soft: #eddfdf; /* a quieter band between ivory and linen */
 
   --serif: var(--font-cormorant), "Cormorant Garamond", Garamond, "Times New Roman", serif;
   --sans: var(--font-jost), "Jost", "Helvetica Neue", Arial, sans-serif;
@@ -24,7 +25,7 @@
 
 html { background: var(--ivory); }
 body {
-  background: var(--ivory);
+  background-color: var(--ivory);
   color: var(--taupe);
   font-family: var(--sans);
   font-weight: 400;
@@ -122,7 +123,7 @@ a { color: inherit; }
   font-family: var(--serif); font-weight: 300; color: var(--ink); line-height: 1.08;
   font-size: clamp(2.6rem, 6.5vw, 4.4rem); margin-top: 0.9rem; text-wrap: balance;
 }
-.page-title .subtitle { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: clamp(1.3rem, 2.6vw, 1.7rem); color: var(--taupe); margin-top: 0.4rem; }
+.page-title .subtitle { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.3rem, 2.6vw, 1.7rem); color: var(--rose-ink); margin-top: 0.4rem; }
 .hero-caption { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.1rem; margin-top: 1.4rem; }
 
 /* small ornament: a rose dot between two gold hairlines */
@@ -249,3 +250,15 @@ a { color: inherit; }
 .site-footer .f-small { font-size: 0.8rem; margin-top: 2rem; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* A fine woven background beneath the page content, clear of the photographs. */
+body, .site-footer, .audio-card, .session, .gift {
+  background-image: url("/linen-weave.png");
+  background-blend-mode: overlay;
+  background-size: 192px 192px;
+}
+.session, .gift { background-color: #faf3f2; }
+.flow > h2, .flow > h3, .session h3, .gift h3, .explore-card .note, .hero-caption {
+  font-weight: 500;
+  color: var(--rose-ink);
+}
