@@ -11,7 +11,7 @@ export const site = {
 
 export const nav = [
   { href: "/", label: "Home", note: "The open doorway" },
-  { href: "/about", label: "About Dorota", note: "My Life, My Offering", image: "dorota-seated-garden.jpg" },
+  { href: "/about", label: "About Dorota", note: "My Life, My Offering", image: "dorota-seated-garden-close.jpg" },
   { href: "/the-practice", label: "The Practice", note: "Living from Wholeness", image: "forest-light.jpg" },
   { href: "/working-together", label: "Working Together", note: "The Art of Accompaniment", image: "dancing-by-pool.jpg" },
   { href: "/a-moment-with-dorota", label: "A Moment with Dorota", note: "The creative sanctuary", image: "ivory-rose.jpg" },
