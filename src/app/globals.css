@@ -102,8 +102,19 @@ a { color: inherit; }
 .hero-home .hero-sub { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.65rem, 3.3vw, 2.25rem); margin-top: 0.4rem; color: #fff; text-shadow: 0 1px 5px #122d29; }
 .hero-home .hero-eyebrow { font-size: clamp(.875rem, 1.3vw, 1rem); font-weight: 500; letter-spacing: .19em; line-height: 1.65; text-transform: uppercase; margin-top: 1.4rem; color: #fff; text-shadow: 0 1px 4px #102822; text-wrap: balance; }
 
-.hero-band { position: relative; height: clamp(16rem, 52vh, 34rem); overflow: hidden; }
-.hero-band img { object-fit: cover; }
+.hero-band { position: relative; height: 72vh; height: 72svh; overflow: hidden; }
+.hero-band img { object-fit: cover; object-position: 50% var(--focus-y, 50%); }
+.hero-band img[src*="birds-at-dusk.jpg"] { --focus-y: 44%; --phone-x: 50%; }
+.hero-band img[src*="forest-light.jpg"] { --focus-y: 34%; --phone-x: 51%; }
+.hero-band img[src*="sky-mirror.jpg"] { --focus-y: 50%; --phone-x: 58%; }
+.hero-band img[src*="ivory-rose.jpg"] { --focus-y: 52%; --phone-x: 41%; }
+.hero-band img[src*="lake-sky-reflection.jpg"] { --focus-y: 48%; --phone-x: 52%; }
+.hero-band img[src*="living-spiral.jpg"] { --focus-y: 51%; --phone-x: 50%; }
+.hero-band img[src*="shoreline.jpg"] { --focus-y: 29%; --phone-x: 54%; }
+@media (max-width: 700px) and (orientation: portrait) {
+  .hero-band { height: min(120vw, 68svh); }
+  .hero-band img { object-position: var(--phone-x, 50%) 50%; }
+}
 
 .page-title { text-align: center; padding-block: 3.5rem 1rem; }
 .eyebrow { font-size: 0.74rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold-text); }
