@@ -1,7 +1,7 @@
 ---
 title: My Life, My Offering
 eyebrow: About Dorota
-hero: golden-lake-tree.jpg
+hero: birds-at-dusk.jpg
 heroCaption: Nothing needs to be hurried.
 description: Throughout my life, I have been drawn to the mystery, beauty and possibility of being human.
 ---

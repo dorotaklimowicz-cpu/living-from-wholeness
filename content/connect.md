@@ -1,7 +1,7 @@
 ---
 title: An Invitation to Connect
 eyebrow: Connect
-hero: mosaic-garden-path.jpg
+hero: shoreline.jpg
 heroCaption: The next step can emerge naturally.
 description: If something here speaks to you, I would be delighted to meet you.
 ---

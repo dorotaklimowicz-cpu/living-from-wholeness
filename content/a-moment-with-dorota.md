@@ -2,7 +2,7 @@
 title: A Moment with Dorota
 subtitle: Expressions arising from the heart of living.
 eyebrow: The Creative Sanctuary
-hero: water-lily.jpg
+hero: ivory-rose.jpg
 heroCaption: Beauty unfolds in its own time.
 description: Words, poetry, music and contemplations, offered freely to accompany you.
 ---
@@ -38,6 +38,6 @@ Offered as inspiration arises.
 
 ![Meet life at its living edge.](beach-between-posts.jpg)
 
-![wide|Life expresses itself in unexpected forms.](red-mushroom-forest.jpg)
+![wide|Life expresses itself in unexpected forms.](golden-motion.jpg)
 
 ![The smallest details invite our attention.](white-berries.jpg)

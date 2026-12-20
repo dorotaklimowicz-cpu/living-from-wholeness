@@ -1,7 +1,7 @@
 ---
 title: The Art of Accompaniment
 eyebrow: Working Together
-hero: iridescent-clouds.jpg
+hero: sky-mirror.jpg
 heroCaption: Not everything needs to be understood to be welcomed.
 description: Every encounter is unique. My way of accompanying another is both tender and direct.
 ---
@@ -43,7 +43,7 @@ These resources are available whenever they resonate with you. They are invitati
 
 > Your own discernment and inner guidance remain central.
 
-![A warm welcome to our shared humanity.](dorota-smiling-selfie.jpg)
+![A warm welcome to our shared humanity.](dorota-portrait-hand-on-heart.jpg)
 
 ## The Rhythm of Accompaniment
 

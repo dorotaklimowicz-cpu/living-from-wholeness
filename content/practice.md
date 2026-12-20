@@ -2,7 +2,7 @@
 title: Living from Wholeness
 subtitle: The Art of Human Connection
 eyebrow: The Practice
-hero: old-tree-stone-wall.jpg
+hero: forest-light.jpg
 heroCaption: Life does not have to take a perfect shape to be profoundly beautiful.
 description: There are seasons in life when we long to be met in a different way.
 ---

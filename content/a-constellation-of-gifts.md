@@ -2,7 +2,7 @@
 title: A Constellation of Gifts
 subtitle: Delighting in the gifts of one another.
 eyebrow: An Extended Global Family
-hero: sunset-lake-trees.jpg
+hero: living-spiral.jpg
 heroCaption: There is room to be exactly as you are.
 description: An evolving gallery of human connections across cultures, continents, disciplines and traditions.
 ---
