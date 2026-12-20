@@ -308,3 +308,11 @@ body:has(.hero-band) :is(.figure figcaption, .hero-caption) {
   line-height: 1.35;
   text-wrap: balance;
 }
+
+/* The three personal invitations on the welcome page. */
+.flow:has(> .welcome) > .line,
+.welcome-text .line-big + p {
+  font-weight: 500;
+  color: #803e55;
+  text-wrap: balance;
+}
