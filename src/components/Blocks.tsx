@@ -12,7 +12,7 @@ function Special({ name }: { name: string }) {
       return (
         <>
           <div className="welcome">
-            <Photo src="dorota-portrait-hand-on-heart.jpg" alt="Dorota in her garden, one hand resting on her heart" sizesAttr="(max-width: 720px) 100vw, 480px" />
+            <Photo src="welcome.jpg" alt="Dorota smiling outdoors" sizesAttr="(max-width: 720px) 100vw, 480px" />
             <div className="welcome-text">
               <p className="line-big">Welcome.</p>
               <p>Whatever has brought you here, there is room for you.</p>

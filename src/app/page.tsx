@@ -8,7 +8,7 @@ export default function Home() {
   return (
     <>
       <section className="hero-home">
-        <FillPhoto src={meta.hero} alt="Sunset over a Muskoka lake, the sky reflected in still water" priority />
+        <FillPhoto src={meta.hero} alt="Wildflowers silhouetted against shimmering turquoise water" priority />
         <div className="hero-home-text gutter">
           <h1>{meta.title}</h1>
           <p className="hero-sub">{meta.subtitle}</p>

@@ -2,7 +2,7 @@
 title: Living from Wholeness
 subtitle: The Art of Human Connection
 eyebrow: Beauty · Joy · Delight · Enchantment
-hero: pink-sunset-lake.jpg
+hero: wildflowers.jpg
 description: A space for personal guidance, spiritual exploration, life transitions, meaningful connection and creative possibility.
 ---
 
