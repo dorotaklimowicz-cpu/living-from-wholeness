@@ -1,3 +1,4 @@
+import EmailOptions from "./EmailOptions";
 import Link from "next/link";
 import { nav, site } from "@/lib/site";
 
@@ -12,11 +13,11 @@ export default function Footer() {
           <Link key={item.href} href={item.href}>{item.label}</Link>
         ))}
       </nav>
-      <p className="f-small">
+      <div className="f-small">
         {site.name} · {site.role}
         <br />
-        <a href={`mailto:${site.email}`}>{site.email}</a>
-      </p>
+        <EmailOptions />
+      </div>
     </footer>
   );
 }

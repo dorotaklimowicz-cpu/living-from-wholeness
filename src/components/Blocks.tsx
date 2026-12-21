@@ -1,3 +1,4 @@
+import EmailOptions from "./EmailOptions";
 import fs from "node:fs";
 import path from "node:path";
 import Link from "next/link";
@@ -127,11 +128,7 @@ function Special({ name }: { name: string }) {
       );
 
     case "retreat-interest":
-      return (
-        <div className="button-row">
-          <a className="button" href={`mailto:${site.email}?subject=${encodeURIComponent("Retreat in Muskoka")}`}>Express your interest</a>
-        </div>
-      );
+      return <div className="contact-block"><EmailOptions retreat /></div>;
 
     case "constellation":
       return (
@@ -155,7 +152,7 @@ function Special({ name }: { name: string }) {
     case "contact":
       return (
         <div className="contact-block">
-          <a className="contact-email" href={`mailto:${site.email}`}>{site.email}</a>
+          <EmailOptions />
         </div>
       );
 

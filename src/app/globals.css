@@ -2,6 +2,9 @@
 
 /* Dorota's palette, exactly as she specified it, plus two deeper tones for readable text. */
 :root {
+  --sea-glass: #c7dfd9;
+  --teal: #365f60;
+  --deep-teal: #304f51;
   --ivory: #eadbd0;
   --rose-ink: #784f59;
   --linen: #cbb1a8;
@@ -62,7 +65,7 @@ a { color: inherit; }
 .wordmark-role {
   font-family: var(--serif); font-style: italic; font-weight: 500;
   font-size: clamp(1.125rem, 4.7vw, 1.375rem); line-height: 1.3;
-  letter-spacing: .015em; color: #934e64; text-wrap: balance;
+  letter-spacing: .015em; color: var(--teal); text-wrap: balance;
 }
 @media (max-width: 420px) {
   .wordmark-name { letter-spacing: .14em; padding-left: .14em; }
@@ -72,15 +75,15 @@ a { color: inherit; }
   margin: 1.25rem calc(-1 * var(--gutter-r)) 0 calc(-1 * var(--gutter-l));
   padding-inline: var(--gutter-l) var(--gutter-r);
   display: flex; justify-content: center; gap: clamp(.85rem, 1.45vw, 1.75rem);
-  background: #e8d4ce; border-top: 1px solid #d9beb7;
+  background: var(--sea-glass); border-top: 1px solid #accbc6;
 }
 .nav-desktop a {
   font-size: clamp(.875rem, 1.16vw, 1rem); letter-spacing: .025em;
   white-space: nowrap; text-decoration: none; line-height: 1.5;
-  color: #583e46; padding-block: .85rem;
+  color: var(--deep-teal); padding-block: .85rem;
 }
 .nav-desktop a:hover, .nav-desktop a[aria-current="page"] {
-  color: #803e55; text-decoration: underline;
+  color: var(--deep-teal); text-decoration: underline;
   text-underline-offset: .38em; text-decoration-thickness: 1px;
 }
 .menu-button, .nav-mobile { display: none; }
@@ -91,10 +94,10 @@ a { color: inherit; }
   .menu-button {
     display: flex; width: max-content; margin-inline: auto; align-items: center; gap: 0.6rem; margin-top: 1rem;
     font: inherit; font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase;
-    color: var(--ink); background: #e8d4ce; border: 1px solid var(--linen); border-radius: 999px;
+    color: var(--ink); background: var(--sea-glass); border: 1px solid var(--linen); border-radius: 999px;
     padding: 0.5rem 1.1rem; cursor: pointer;
   }
-  .nav-mobile[data-open="true"] { display: flex; flex-direction: column; gap: 0.15rem; margin-top: 1rem; padding-block: .5rem; background: #e8d4ce; }
+  .nav-mobile[data-open="true"] { display: flex; flex-direction: column; gap: 0.15rem; margin-top: 1rem; padding-block: .5rem; background: var(--sea-glass); }
   .nav-mobile a {
     font-family: var(--serif); font-size: 1.35rem; color: var(--ink); text-decoration: none; padding-block: 0.3rem;
   }
@@ -306,10 +309,10 @@ body:has(.hero-band), body:has(.hero-home) {
   --gold-text: #794b59;
   color: var(--taupe);
 }
-.page-title h1 { color: #653847; font-weight: 400; }
+.page-title h1 { color: var(--deep-teal); font-weight: 400; }
 .page-title .eyebrow { color: #824357; font-weight: 500; }
 .page-title .subtitle {
-  color: #773f50;
+  color: var(--teal);
   font-size: clamp(1.5rem, 2.85vw, 1.95rem);
   line-height: 1.35;
 }
@@ -336,6 +339,24 @@ body:has(.hero-band) :is(.figure figcaption, .hero-caption) {
   line-height: 1.35;
   text-wrap: balance;
 }
+
+/* Blue-green headings on warm linen, with rose retained for personal lines. */
+.flow > h2, .flow > h3, .session h3, .gift h3, .explore-card .note,
+body:has(.hero-band) .audio-card h2, .audio-card h2, .explore h2,
+.welcome-text .line-big, .site-footer .f-practice { color: var(--teal); }
+.flow > h2::after { background: #83aaa6; }
+.explore-card .label { color: var(--deep-teal); }
+.email-options { text-align: center; }
+.email-options summary { cursor: pointer; width: fit-content; max-width: 100%; margin-inline: auto; list-style: none; }
+.email-options summary::-webkit-details-marker { display: none; }
+.email-options summary::after { content: "⌄"; display: inline-block; margin-left: .45em; font-size: .75em; }
+.email-options[open] summary::after { transform: rotate(180deg); }
+.email-options .contact-email { color: var(--deep-teal); border-color: var(--teal); }
+.site-footer .contact-email { font: inherit; }
+.email-actions { display: flex; justify-content: center; gap: .5rem; flex-wrap: wrap; margin: 1rem auto .5rem; }
+.email-actions > * { border-radius: 2rem; padding: .6rem 1rem; min-height: 44px; cursor: pointer; color: var(--deep-teal); background: var(--sea-glass); font-size: 1rem; text-decoration: none; }
+.email-actions > *:hover { background: var(--deep-teal); color: white; }
+.email-options input { width: min(100%, 20rem); text-align: center; font-size: 1rem; user-select: all; }
 
 /* The three personal invitations on the welcome page. */
 .flow:has(> .welcome) > .line,
