@@ -339,7 +339,7 @@ body:has(.hero-band), body:has(.hero-home) {
   font-size: clamp(1.5rem, 2.85vw, 1.95rem);
   line-height: 1.35;
 }
-body:has(.hero-band) :is(.figure figcaption, .hero-caption, .signature, .audio-card h2) {
+body:has(.hero-band) :is(.signature, .audio-card h2) {
   color: var(--rose-ink);
   font-weight: 500;
 }
@@ -357,7 +357,9 @@ body:has(.hero-band) :is(.figure figcaption, .hero-caption, .signature, .audio-c
   object-position: center 35%;
 }
 
-body:has(.hero-band) :is(.figure figcaption, .hero-caption) {
+.figure figcaption, .hero-caption {
+  color: var(--rose-ink);
+  font-weight: 500;
   font-size: clamp(1.375rem, 2.15vw, 1.625rem);
   line-height: 1.35;
   text-wrap: balance;
