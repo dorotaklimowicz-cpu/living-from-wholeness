@@ -18,6 +18,8 @@ I am Dorota, and my offering arises from a lifelong love of being human, a devot
 
 > I welcome the fullness of who you are.
 
+I experience this as a prior unity. Even before we speak, we are already participating in the same life.
+
 For me, the sacred is as present at the kitchen table as it is in meditation. It is there in the breath before we answer a difficult question, in the unexpected kindness of a friend and in the sheer pleasure of being alive.
 
 What would it feel like to receive the love that is already given?

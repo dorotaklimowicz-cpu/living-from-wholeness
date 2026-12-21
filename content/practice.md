@@ -7,27 +7,21 @@ heroCaption: Life does not have to take a perfect shape to be profoundly beautif
 description: There are seasons in life when we long to be met in a different way.
 ---
 
-There are seasons in life when we long to be met in a different way.
+My offering arises from a devotion to the sacredness of existence.
 
-We may find ourselves navigating change, questioning familiar structures, experiencing loneliness or sensing that the life we have created no longer fully expresses who we are.
+I do not experience the sacred as separate from ordinary life. It is the ground from which I receive, relate, create, serve and participate in the world.
 
-We may be surrounded by people and still long for meaningful connection.
+Our relationships, our livelihoods, our creativity, our responsibilities and even our most challenging passages of life can become expressions of this living recognition.
 
-We may have accomplished much and yet feel drawn towards something more intimate, more authentic, more alive.
+I do not offer a belief system, a prescribed spiritual path or a doctrine to follow.
 
-Or we may simply be enchanted by the mystery of existence and feel moved to explore its deeper possibilities.
+I welcome those who feel drawn to exploring the sacred dimension of their own existence and discovering how that recognition may find expression in the actual circumstances of their lives.
 
-Living from Wholeness is an invitation to explore these experiences together.
+We need not share the same language, tradition or understanding. What matters is our openness to discovery, our willingness to participate and the resonance that naturally arises between us.
 
-My offering begins with the recognition of your inherent worth and wholeness. Your circumstances, struggles and uncertainties do not diminish the dignity of who you are.
+For me, spirituality is not something apart from living.
 
-> There is room for the fullness of your humanity.
-
-Our encounters offer a space for listening, reflection, feeling, spiritual exploration, discovery and creative possibility.
-
-A space where all the interconnected dimensions of your life are welcome — body, mind and spirit, relationships, intimacy, livelihood, aspirations, creativity, daily rhythms and inner orientation.
-
-Spirituality, as I experience it, is inseparable from the fullness of being human. It finds expression in how we love, relate, create, work, receive, give and inhabit our bodies.
+It is a way of receiving life, participating in its unfolding and offering ourselves in service to the flourishing of all beings.
 
 ## The Sacred Intelligence of the Human Body
 
@@ -67,7 +61,7 @@ You may have spent many years caring for others and now find yourself wondering 
 
 You may be longing for deeper intimacy, meaningful relationships, creative expression or a renewed sense of possibility.
 
-I welcome those who feel drawn to explore the sacred in everyday life. You may bring a lifelong devotional practice or a quiet curiosity for which you have yet to find words.
+You may bring a lifelong devotional practice or a quiet curiosity for which you have yet to find words.
 
 Perhaps your life is flourishing, and you simply feel drawn to explore its deeper possibilities.
 
@@ -77,7 +71,7 @@ You do not need to have a clearly defined problem or arrive with a particular go
 > Uncertainty is welcome.
 > The desire to live more fully is welcome.
 
-Our encounters are an invitation to discovery rather than adherence to any particular understanding.
+Your circumstances, struggles and uncertainties do not diminish the dignity of who you are.
 
 ![Change can become a source of creative energy.](bonfire.jpg)
 
