@@ -7,6 +7,39 @@ import styles from "./Music.module.css";
 type Track = { byMatt: boolean; title: string; url: string };
 
 export default function Music() {
+  const [remote, setRemote] = useState(false);
+  const [separate, setSeparate] = useState(false);
+  const [paused, setPaused] = useState(false);
+  useEffect(() => {
+    if (new URLSearchParams(location.search).get("listen") !== "private") return;
+    setSeparate(true);
+    const host = window.opener;
+    if (!host) return;
+    function receive(event: MessageEvent) {
+      if (event.source !== host || event.origin !== "null" || event.data?.type !== "lfw-state") return;
+      setRemote(true);
+      setPaused(Boolean(event.data.paused));
+    }
+    function quiet() { host.postMessage("lfw-pause", "*"); }
+    window.addEventListener("message", receive);
+    document.addEventListener("play", quiet, true);
+    host.postMessage("lfw-ready", "*");
+    return () => {
+      window.removeEventListener("message", receive);
+      document.removeEventListener("play", quiet, true);
+    };
+  }, []);
+  if (remote) return <aside className={styles.dock} aria-label="Music">
+    <div className={styles.bar}>
+      <button onClick={() => window.opener?.postMessage("lfw-toggle", "*")}>{paused ? "♪ Play music" : "Ⅱ Pause music"}</button>
+      <button onClick={() => window.opener?.postMessage("lfw-focus", "*")}>Tracks &amp; volume</button>
+    </div>
+  </aside>;
+  if (separate) return <aside className={styles.dock}><div className={styles.bar}><span style={{padding: "0.65rem 1rem"}}>♪ Music controls in the listening tab</span></div></aside>;
+  return <LocalMusic />;
+}
+
+function LocalMusic() {
   const audio = useRef<HTMLAudioElement>(null);
   const picker = useRef<HTMLInputElement>(null);
   const local = useRef<Track[]>([]);
