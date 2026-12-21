@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { readAlbum } from "./readAlbum";
 import styles from "./Music.module.css";
 
-type Track = { title: string; url: string };
+type Track = { byMatt: boolean; title: string; url: string };
 
 export default function Music() {
   const audio = useRef<HTMLAudioElement>(null);
@@ -14,6 +15,7 @@ export default function Music() {
   const [playing, setPlaying] = useState(false);
   const [expanded, setExpanded] = useState(false);
   const [error, setError] = useState("");
+  const [busy, setBusy] = useState(false);
   const [level, setLevel] = useState(12);
 
   useEffect(() => {
@@ -53,14 +55,26 @@ export default function Music() {
   }}>
     <audio ref={audio} onPlaying={() => setPlaying(true)} onPause={() => setPlaying(false)}
       onEnded={() => play((index + 1) % tracks.length)} loop={tracks.length === 1} />
-    <input hidden type="file" multiple accept="audio/*,.mp3,.m4a,.wav,.aac" ref={picker}
-      onChange={e => {
-        const files = Array.from(e.currentTarget.files ?? []);
+    <input hidden type="file" multiple accept=".zip,application/zip,audio/*,.mp3,.m4a,.wav,.aac" ref={picker}
+      onChange={async e => {
+        let files = Array.from(e.currentTarget.files ?? []);
         if (!files.length) return;
         e.currentTarget.value = "";
-        audio.current?.pause();
+        setBusy(true);
+        setError("");
+        try {
+          const groups = await Promise.all(files.map(f => /\.zip$/i.test(f.name) ? readAlbum(f) : [f]));
+          files = groups.flat();
+        } catch {
+          setError("Please double-click the ZIP in Finder, then choose the MP3 files inside.");
+          return;
+        } finally {
+          setBusy(false);
+        }
+        if (!audio.current) return;
+        audio.current.pause();
         local.current.forEach(t => URL.revokeObjectURL(t.url));
-        const list = files.map(f => ({title:f.name.replace(/\.[^.]+$/, ""),url:URL.createObjectURL(f)}));
+        const list = files.map(f => ({byMatt:/^Matthew Liam Nicholson - /i.test(f.name),title:f.name.replace(/^Matthew Liam Nicholson - /i, "").replace(/\.[^.]+$/, "").trim(),url:URL.createObjectURL(f)}));
         local.current = list;
         setTracks(list);
         setIndex(0);
@@ -69,6 +83,7 @@ export default function Music() {
       }} />
     <div id="music-options" hidden={!expanded} className={styles.panel}>
       <p>Music for this visit</p>
+      {tracks.length > 0 && tracks.every(t => t.byMatt) && <span>Matthew Liam Nicholson · {tracks.length} {tracks.length === 1 ? "track" : "tracks"}</span>}
       {tracks.length ? <>
         <select aria-label="Choose a track" value={index} onChange={e => play(Number(e.target.value))}>
           {tracks.map((t,i) => <option key={t.url} value={i}>{t.title}</option>)}
@@ -80,9 +95,9 @@ export default function Music() {
             if (audio.current) audio.current.volume = value / 100;
           }} />
         </label>
-      </> : <span>Choose one or more songs from your device. They stay on your device as you explore the site.</span>}
+      </> : <span>Choose Matt’s Soundtrackish ZIP or individual songs, then press Play music. Files stay on your device.</span>}
       {error && <span role="alert">{error}</span>}
-      <button onClick={() => picker.current?.click()}>{tracks.length ? "Change music" : "Choose music"}</button>
+      <button disabled={busy} onClick={() => picker.current?.click()}>{busy ? "Opening music…" : tracks.length ? "Change music" : "Choose music"}</button>
     </div>
     <div className={styles.bar}>
       {tracks.length > 0 && <button onClick={() => playing ? audio.current?.pause() : play(index)}>
