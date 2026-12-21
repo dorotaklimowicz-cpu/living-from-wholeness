@@ -258,12 +258,28 @@ a { color: inherit; }
 /* ---------- Footer ---------- */
 .site-footer { background: var(--linen-soft); padding-block: 4rem 3rem; text-align: center; }
 .site-footer .f-practice { font-family: var(--serif); font-weight: 300; color: var(--ink); font-size: 2rem; line-height: 1.1; }
-.site-footer .f-tagline { font-family: var(--serif); font-style: italic; font-size: 1.2rem; }
-.site-footer .f-overflow { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.15rem; margin-top: 1.6rem; }
+.site-footer .f-tagline, .site-footer .f-overflow {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.28;
+  text-wrap: balance;
+}
+.site-footer .f-tagline { margin-top: .4rem; font-size: clamp(1.375rem, 2.25vw, 1.5rem); }
+.site-footer .f-overflow { margin-top: .2rem; font-size: clamp(1.25rem, 2vw, 1.375rem); color: var(--gold-text); }
 .site-footer nav { margin-top: 2rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.3rem; }
 .site-footer nav a { font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; }
 .site-footer nav a:hover { color: var(--ink); }
-.site-footer .f-small { font-size: 0.8rem; margin-top: 2rem; }
+.site-footer .f-small {
+  font-size: clamp(1.0625rem, 1.65vw, 1.1875rem);
+  line-height: 1.5;
+  margin-top: 2rem;
+  text-wrap: balance;
+}
+.site-footer .email-options { margin-top: .35rem; }
+@media (max-width: 900px) {
+  .site-footer { padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px)); }
+}
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
@@ -359,7 +375,7 @@ body:has(.hero-band) .audio-card h2, .audio-card h2, .explore h2,
 .email-options summary::after { content: "⌄"; display: inline-block; margin-left: .45em; font-size: .75em; }
 .email-options[open] summary::after { transform: rotate(180deg); }
 .email-options .contact-email { color: var(--deep-teal); border-color: var(--teal); }
-.site-footer .contact-email { font: inherit; }
+.site-footer .contact-email { font: inherit; font-weight: 500; }
 .email-actions { display: flex; justify-content: center; gap: .5rem; flex-wrap: wrap; margin: 1rem auto .5rem; }
 .email-actions > * { border-radius: 2rem; padding: .6rem 1rem; min-height: 44px; cursor: pointer; color: var(--deep-teal); background: var(--sea-glass); font-size: 1rem; text-decoration: none; }
 .email-actions > *:hover { background: var(--deep-teal); color: white; }
