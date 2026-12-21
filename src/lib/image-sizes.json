@@ -1,4 +1,8 @@
 {
+ "love-club.webp": [
+  2048,
+  1537
+ ],
  "autumn-lake-reflection.jpg": [
   787,
   1400
@@ -19,9 +23,9 @@
   1050,
   1400
  ],
- "dorota-portrait-hand-on-heart.jpg": [
-  1400,
-  1051
+ "welcome.jpg": [
+  728,
+  1318
  ],
  "dorota-seated-garden.jpg": [
   1500,
@@ -90,5 +94,41 @@
  "dorota-seated-garden-close.jpg": [
   1125,
   1500
+ ],
+ "wildflowers.jpg": [
+  1600,
+  1083
+ ],
+ "birds-at-dusk.jpg": [
+  1600,
+  1200
+ ],
+ "forest-light.jpg": [
+  1200,
+  1600
+ ],
+ "sky-mirror.jpg": [
+  1600,
+  1386
+ ],
+ "ivory-rose.jpg": [
+  1161,
+  1146
+ ],
+ "leaf-detail.jpg": [
+  1253,
+  1600
+ ],
+ "living-spiral.jpg": [
+  1600,
+  1310
+ ],
+ "shoreline.jpg": [
+  1200,
+  1600
+ ],
+ "golden-motion.jpg": [
+  1600,
+  1200
  ]
 }

@@ -7,15 +7,17 @@ export default function PageView({ slug }: { slug: string }) {
   return (
     <>
       {meta.hero && (
-        <div className="hero-band">
-          <FillPhoto src={meta.hero} alt={meta.heroCaption ?? ""} priority />
-        </div>
+        <figure>
+          <div className="hero-band">
+            <FillPhoto src={meta.hero} alt="" priority />
+          </div>
+          {meta.heroCaption && <figcaption className="hero-caption gutter">{meta.heroCaption}</figcaption>}
+        </figure>
       )}
       <div className="page-title gutter">
         {meta.eyebrow && <p className="eyebrow">{meta.eyebrow}</p>}
         <h1>{meta.title}</h1>
         {meta.subtitle && <p className="subtitle">{meta.subtitle}</p>}
-        {meta.heroCaption && <p className="hero-caption">{meta.heroCaption}</p>}
         <div className="ornament" aria-hidden="true"><span /></div>
       </div>
       <Blocks blocks={blocks} />

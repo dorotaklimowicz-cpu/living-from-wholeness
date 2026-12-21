@@ -1,9 +1,10 @@
+import EmailOptions from "./EmailOptions";
 import fs from "node:fs";
 import path from "node:path";
 import Link from "next/link";
 import Image from "next/image";
 import type { Block } from "@/lib/content";
-import { nav, retreatPrices, sessions, site } from "@/lib/site";
+import { nav, series, immersionRates, retreatPrices, sessions, site } from "@/lib/site";
 import { Photo, isPortrait } from "./Photo";
 
 function Special({ name }: { name: string }) {
@@ -12,7 +13,7 @@ function Special({ name }: { name: string }) {
       return (
         <>
           <div className="welcome">
-            <Photo src="dorota-portrait-hand-on-heart.jpg" alt="Dorota in her garden, one hand resting on her heart" sizesAttr="(max-width: 720px) 100vw, 480px" />
+            <Photo src="welcome.jpg" alt="Dorota smiling outdoors" sizesAttr="(max-width: 720px) 100vw, 480px" />
             <div className="welcome-text">
               <p className="line-big">Welcome.</p>
               <p>Whatever has brought you here, there is room for you.</p>
@@ -57,6 +58,36 @@ function Special({ name }: { name: string }) {
         </section>
       );
 
+    case "guidance-link":
+      return <div className="button-row"><Link className="button" href="/working-together#encounters">Explore encounters &amp; fees</Link></div>;
+
+    case "first-encounter":
+      return <p className="line">{sessions[0].name} · {sessions[0].length} · {sessions[0].price} CAD</p>;
+
+    case "series":
+      return <>
+        <p className="currency-note">Proposed arrangements for review · Canadian dollars</p>
+        <div className="sessions">
+          {series.map(s => <article key={s.name} className="session">
+            <h3>{s.name}</h3>
+            <div className="meta"><span>Total</span><span className="price">{s.price}</span></div>
+            <p>{s.text}</p>
+          </article>)}
+        </div>
+      </>;
+
+    case "immersions":
+      return <div className="table-wrap">
+        <table className="price-table immersion-table">
+          <caption>Proposed totals for review · Canadian dollars</caption>
+          <thead><tr><th scope="col">Duration</th><th scope="col">Daily accompaniment</th><th scope="col">Deep private immersion</th></tr></thead>
+          <tbody>{immersionRates.map(([time, daily, deep]) => <tr key={time}><th scope="row">{time}</th><td>{daily}</td><td>{deep}</td></tr>)}</tbody>
+        </table>
+      </div>;
+
+    case "inquire":
+      return <div className="button-row"><Link className="button" href="/connect">Connect with Dorota</Link></div>;
+
     case "sessions":
       return (
         <>
@@ -97,11 +128,7 @@ function Special({ name }: { name: string }) {
       );
 
     case "retreat-interest":
-      return (
-        <div className="button-row">
-          <a className="button" href={`mailto:${site.email}?subject=${encodeURIComponent("Retreat in Muskoka")}`}>Express your interest</a>
-        </div>
-      );
+      return <div className="contact-block"><EmailOptions retreat /></div>;
 
     case "constellation":
       return (
@@ -125,7 +152,7 @@ function Special({ name }: { name: string }) {
     case "contact":
       return (
         <div className="contact-block">
-          <a className="contact-email" href={`mailto:${site.email}`}>{site.email}</a>
+          <EmailOptions />
         </div>
       );
 
@@ -150,7 +177,7 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
     <div className="flow gutter">
       {blocks.map((b, i) => {
         switch (b.type) {
-          case "h2": return <h2 key={i}>{b.text}</h2>;
+          case "h2": return <h2 key={i} id={b.text === "Individual Guidance" ? "encounters" : undefined}>{b.text}</h2>;
           case "h3": return <h3 key={i}>{b.text}</h3>;
           case "p": return <p key={i}>{b.text}</p>;
           case "line": return <p key={i} className="line">{b.text}</p>;

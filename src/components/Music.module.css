@@ -1,0 +1,15 @@
+.dock {
+ position:fixed; z-index:20; right:max(.85rem,env(safe-area-inset-right)); bottom:max(.85rem,env(safe-area-inset-bottom));
+ color:#653847; font-size:.97rem; line-height:1.45;
+}
+.panel,.bar {background:#fcf5f2; border:1px solid #ddc5c8; box-shadow:0 3px 18px #35202220;}
+.bar {display:flex; align-items:center; border-radius:2rem; width:fit-content; margin-left:auto;}
+.dock button {cursor:pointer; padding:.6rem .85rem; min-height:44px; border-radius:2rem;}
+.dock button:hover {background:#f0dee0;}
+.bar button + button {border-left:1px solid #ddc5c8;}
+.panel {width:min(19rem,90vw); max-height:65svh; overflow:auto; margin:0 0 .6rem auto; padding:1.15rem; border-radius:1rem;}
+.panel p {font:italic 500 1.45rem var(--serif); margin-bottom:.65rem;}
+.panel button {margin-top:.6rem;text-decoration:underline; text-underline-offset:.2em;}
+.panel select,.panel input,.panel label,.panel span {display:block; width:100%; margin-block:.45rem; accent-color:#85465b;}
+.panel select {padding:.45rem;border:1px solid #ddc5c8; border-radius:.4rem;}
+@media(max-width:360px){.bar button{padding-inline:.5rem;font-size:.875rem;}}

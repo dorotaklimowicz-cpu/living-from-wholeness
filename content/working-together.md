@@ -1,7 +1,7 @@
 ---
 title: The Art of Accompaniment
 eyebrow: Working Together
-hero: iridescent-clouds.jpg
+hero: sky-mirror.jpg
 heroCaption: Not everything needs to be understood to be welcomed.
 description: Every encounter is unique. My way of accompanying another is both tender and direct.
 ---
@@ -43,7 +43,7 @@ These resources are available whenever they resonate with you. They are invitati
 
 > Your own discernment and inner guidance remain central.
 
-![A warm welcome to our shared humanity.](dorota-smiling-selfie.jpg)
+![A warm welcome to our shared humanity.](dorota-portrait-hand-on-heart.jpg)
 
 ## The Rhythm of Accompaniment
 
@@ -59,7 +59,7 @@ The intention is not to create dependence upon another, but to discover the reso
 
 Every encounter is an invitation to meet life from the wholeness already present.
 
-We begin where you are, with room for your own rhythm, needs and possibilities.
+You may be grieving a loss, learning to live on your own again or facing a decision that affects an entire team. You can bring all of it. I offer the same private rates whether we meet around your personal life, your work or both.
 
 {{sessions}}
 
@@ -67,7 +67,39 @@ Individual sessions are offered online and in person in Richmond Hill, Barrie an
 
 Online appointments are available internationally, where appropriate.
 
-There is no commitment to a series of sessions. We find the rhythm that works for you.
+A single encounter may be enough. You are free to decide afterwards whether you would like to meet again.
+
+## A Continuing Conversation
+
+Perhaps in our first meeting you find the words for a conversation you have been avoiding. The next time we meet, we can begin with what happened when you spoke, what surprised you and what still asks for your attention.
+
+In a series, we reserve a regular time for you, with priority scheduling. Each encounter lasts 60 minutes. Between meetings, I offer a practice or reflection shaped by our conversation. A check-in is a brief exchange by text or voice note.
+
+{{series}}
+
+## When Life Asks for Closer Accompaniment
+
+There are weeks when a great deal happens between one meeting and the next. A marriage is ending. A parent is dying. Your children are leaving home. And on Monday morning, people still look to you for direction.
+
+I can walk alongside you through a time like this. We agree in advance on the days, hours and ways we will be in touch. Your choices remain your own.
+
+### Daily Accompaniment
+
+We meet for one 60-minute conversation each week. On each weekday, we also have up to 20 minutes for a short call, messages or voice notes. You might reach out before a difficult meeting and let me know later how it went.
+
+### Deep Private Immersion
+
+I reserve up to an hour for you each weekday. We can spend that hour together in conversation or use it in shorter exchanges throughout the day. Calls, reading, listening and responding all count towards that day's hour. This is the full time reserved for that day.
+
+{{immersions}}
+
+I accompany at most two people at a time across these two arrangements. If both places are filled, you are welcome to join the waiting list.
+
+We agree on response times and availability before we begin. These arrangements do not include round-the-clock access or crisis support.
+
+{{inquire}}
+
+## Time in Muskoka
 
 Private and intimate residential retreats are offered through The Art of Living in Muskoka.
 

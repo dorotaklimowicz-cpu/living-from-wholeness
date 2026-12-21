@@ -8,7 +8,7 @@ export default function Home() {
   return (
     <>
       <section className="hero-home">
-        <FillPhoto src={meta.hero} alt="Sunset over a Muskoka lake, the sky reflected in still water" priority />
+        <FillPhoto src={meta.hero} alt="Wildflowers silhouetted against shimmering turquoise water" priority />
         <div className="hero-home-text gutter">
           <h1>{meta.title}</h1>
           <p className="hero-sub">{meta.subtitle}</p>
@@ -19,9 +19,9 @@ export default function Home() {
       <div className="flow gutter" style={{ paddingBottom: 0 }}>
         <div className="home-intro">
           <p>{meta.description}</p>
-          <p className="meeting">Meeting life not from what is missing, but from the wholeness already present.</p>
+          <p className="meeting">We begin from wholeness. You are already part of the life that moves through each of us.</p>
           <div className="button-row">
-            <Link className="button" href="/connect">An Invitation to Connect</Link>
+            <Link className="button" href="/working-together">Explore working together</Link>
           </div>
         </div>
       </div>

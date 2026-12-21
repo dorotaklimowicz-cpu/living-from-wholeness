@@ -15,7 +15,7 @@ Here, wholeness is not something we study or seek to achieve. It is something we
 
 There is no prescribed programme, no predetermined experience and nothing we need to accomplish. Instead, we allow our days to unfold in natural rhythms, remaining receptive to what life invites us into next.
 
-There is an abundance of possibilities.
+Sometimes it takes a little while to remember what we enjoy when the day is ours. We might begin over breakfast, listening for what would give us delight.
 
 Contemplation, meditation, yoga and breathwork. Music and dance. Creative writing, journaling and poetry. Nourishing food prepared and enjoyed together. Walking among the trees, swimming in the lake, resting, gathering around the fire beneath the stars.
 
@@ -44,6 +44,12 @@ A weekend, four days or a longer immersion may offer the opportunity to discover
 > Welcome to the temple of life.
 
 ![wide|Life reflects the spaciousness we bring to it.](autumn-lake-reflection.jpg)
+
+## The Joy of Being Alive
+
+There is a place in us that remembers how to play, how to delight in the unexpected, how to fall in love with life all over again.
+
+![And perhaps celebration is one of the most natural expressions of our devotion to life itself.](love-club.webp)
 
 ## Retreat Investment
 
