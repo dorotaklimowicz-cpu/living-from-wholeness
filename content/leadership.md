@@ -1,6 +1,7 @@
 ---
 title: Leadership from Wholeness
 subtitle: The Energetics of Conscious Leadership
+eyebrow: Leadership
 hero: golden-motion.jpg
 heroCaption: Golden light in motion
 description: Personal guidance for leaders, entrepreneurs and small leadership teams with Dorota Klimowicz. Explore presence, discernment and business in service to life.

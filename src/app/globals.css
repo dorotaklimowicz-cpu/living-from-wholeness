@@ -133,14 +133,14 @@ a { color: inherit; }
   .hero-band img { object-position: var(--phone-x, 50%) 50%; }
 }
 
-.page-title { text-align: center; padding-block: 3.5rem 1rem; }
+.page-title { text-align: center; padding-block: clamp(2rem, 4vw, 3rem) 1rem; }
 .eyebrow { font-size: 0.74rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold-text); }
 .page-title h1 {
   font-family: var(--serif); font-weight: 300; color: var(--ink); line-height: 1.08;
   font-size: clamp(2.475rem, 6.2vw, 4.2rem); margin-top: 0.9rem; text-wrap: balance;
 }
 .page-title .subtitle { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.3rem, 2.6vw, 1.7rem); color: var(--rose-ink); margin-top: 0.4rem; }
-.hero-caption { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.1rem; margin-top: 1.4rem; }
+.hero-caption { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.1rem; margin-top: .8rem; text-align: center; }
 
 /* small ornament: a rose dot between two gold hairlines */
 .ornament { display: flex; align-items: center; justify-content: center; gap: 0.9rem; margin: 2.2rem auto; }
@@ -310,7 +310,14 @@ body:has(.hero-band), body:has(.hero-home) {
   color: var(--taupe);
 }
 .page-title h1 { color: var(--deep-teal); font-weight: 400; }
-.page-title .eyebrow { color: #74394d; font-weight: 500; }
+.page-title .eyebrow {
+  color: #74394d;
+  font-weight: 500;
+  font-size: clamp(.9375rem, 1.25vw, 1.0625rem);
+  letter-spacing: .2em;
+  line-height: 1.45;
+  text-wrap: balance;
+}
 .page-title .subtitle {
   color: var(--teal);
   font-size: clamp(1.5rem, 2.85vw, 1.95rem);
