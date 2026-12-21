@@ -2,9 +2,9 @@
 
 /* Dorota's palette, exactly as she specified it, plus two deeper tones for readable text. */
 :root {
-  --ivory: #f5eded;
+  --ivory: #eadbd0;
   --rose-ink: #784f59;
-  --linen: #d9c6c6;
+  --linen: #cbb1a8;
   --rose: #c89f9f;
   --sage: #8d9780;
   --gold: #b39a70;
@@ -12,7 +12,7 @@
 
   --ink: #3f3a33;        /* headings: taupe deepened for contrast */
   --gold-text: #735e42;  /* antique gold, deep enough to read as small text */
-  --linen-soft: #eddfdf; /* a quieter band between ivory and linen */
+  --linen-soft: #e3cec6; /* a quieter band between ivory and linen */
 
   --serif: var(--font-cormorant), "Cormorant Garamond", Garamond, "Times New Roman", serif;
   --sans: var(--font-jost), "Jost", "Helvetica Neue", Arial, sans-serif;
@@ -72,7 +72,7 @@ a { color: inherit; }
   margin: 1.25rem calc(-1 * var(--gutter-r)) 0 calc(-1 * var(--gutter-l));
   padding-inline: var(--gutter-l) var(--gutter-r);
   display: flex; justify-content: center; gap: clamp(.85rem, 1.45vw, 1.75rem);
-  background: #f1e2e3; border-top: 1px solid #e6d3d6;
+  background: #e8d4ce; border-top: 1px solid #d9beb7;
 }
 .nav-desktop a {
   font-size: clamp(.875rem, 1.16vw, 1rem); letter-spacing: .025em;
@@ -91,10 +91,10 @@ a { color: inherit; }
   .menu-button {
     display: flex; width: max-content; margin-inline: auto; align-items: center; gap: 0.6rem; margin-top: 1rem;
     font: inherit; font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase;
-    color: var(--ink); background: #f1e2e3; border: 1px solid var(--linen); border-radius: 999px;
+    color: var(--ink); background: #e8d4ce; border: 1px solid var(--linen); border-radius: 999px;
     padding: 0.5rem 1.1rem; cursor: pointer;
   }
-  .nav-mobile[data-open="true"] { display: flex; flex-direction: column; gap: 0.15rem; margin-top: 1rem; padding-block: .5rem; background: #f1e2e3; }
+  .nav-mobile[data-open="true"] { display: flex; flex-direction: column; gap: 0.15rem; margin-top: 1rem; padding-block: .5rem; background: #e8d4ce; }
   .nav-mobile a {
     font-family: var(--serif); font-size: 1.35rem; color: var(--ink); text-decoration: none; padding-block: 0.3rem;
   }
@@ -270,7 +270,29 @@ body, .site-footer, .audio-card, .session, .gift {
   background-blend-mode: overlay;
   background-size: 192px 192px;
 }
-.session, .gift { background-color: #faf3f2; }
+.session, .gift { background-color: #efe0d6; }
+body {
+  background-image: url("/linen-weave.png"),
+    repeating-linear-gradient(0deg, #71422f08 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(90deg, #fff9ea22 0 1px, transparent 1px 3px);
+  background-size: 192px 192px, 4px 4px, 3px 3px;
+  background-blend-mode: overlay, normal, normal;
+}
+.flow > .explore {
+  position: relative;
+  isolation: isolate;
+  padding-block: clamp(2rem, 5vw, 4rem);
+}
+.flow > .explore::before {
+  content: "";
+  position: absolute;
+  inset: 0 calc(50% - 50vw);
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(transparent, #ae6b5d20 10%, #ae6b5d20 92%, transparent);
+  clip-path: inset(0);
+}
+.flow:has(> .explore) { overflow-x: clip; }
 .flow > h2, .flow > h3, .session h3, .gift h3, .explore-card .note, .hero-caption {
   font-weight: 500;
   color: var(--rose-ink);
@@ -280,14 +302,14 @@ body, .site-footer, .audio-card, .session, .gift {
 body:has(.hero-band), body:has(.hero-home) {
   --ink: #653847;
   --taupe: #51454b;
-  --rose-ink: #88465b;
+  --rose-ink: #773f50;
   --gold-text: #794b59;
   color: var(--taupe);
 }
 .page-title h1 { color: #653847; font-weight: 400; }
 .page-title .eyebrow { color: #824357; font-weight: 500; }
 .page-title .subtitle {
-  color: #88465b;
+  color: #773f50;
   font-size: clamp(1.5rem, 2.85vw, 1.95rem);
   line-height: 1.35;
 }
@@ -321,4 +343,18 @@ body:has(.hero-band) :is(.figure figcaption, .hero-caption) {
   font-weight: 500;
   color: #803e55;
   text-wrap: balance;
+}
+
+#encounters { scroll-margin-top: 9rem; }
+.immersion-table { min-width: 0; table-layout: fixed; }
+.immersion-table caption { padding: 1rem 0; color: var(--ink); }
+.immersion-table thead th { text-transform: none; letter-spacing: normal; font-size: 1rem; line-height: 1.3; }
+.immersion-table th:first-child { width: 24%; }
+.immersion-table th { overflow-wrap: anywhere; }
+.immersion-table td, .immersion-table th { padding-inline: .35rem; }
+@media (max-width: 520px) {
+  .immersion-table thead th, .immersion-table tbody th { font-size: .9rem; }
+  .immersion-table thead th { hyphens: auto; }
+  .immersion-table td { font-size: 1.1rem; }
+  .session .meta { flex-wrap: wrap; gap: .35rem; }
 }

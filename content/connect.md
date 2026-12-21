@@ -8,7 +8,7 @@ description: If something here speaks to you, I would be delighted to meet you.
 
 > If something here speaks to you, I would be delighted to meet you.
 
-Perhaps you feel drawn to explore individual guidance, deepen your spiritual inquiry, experience an intimate retreat or simply discover what might become possible in our company.
+You may be writing about a change in your family, a question of leadership, a longing to deepen your spiritual life or a few quiet days in Muskoka.
 
 You do not need to arrive with a clearly defined intention or know precisely what you are looking for.
 
@@ -18,7 +18,11 @@ You do not need to arrive with a clearly defined intention or know precisely wha
 
 I offer our first individual encounter at a special introductory rate, allowing us the spaciousness to meet one another, explore what is moving in your life and discover whether there is a natural resonance.
 
-There is no obligation to continue.
+{{first-encounter}}
+
+There is no obligation to continue. If you are interested in ongoing guidance or a period of closer accompaniment, please ask about availability.
+
+{{guidance-link}}
 
 ## Wherever You Are
 

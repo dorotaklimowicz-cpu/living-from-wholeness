@@ -10,11 +10,11 @@ Throughout my life, I have been drawn to the mystery, beauty and possibility of 
 
 Guidance has been a natural expression of my life for as long as I can remember — listening deeply, recognizing gifts, illuminating possibilities and accompanying others through change.
 
-The spiritual and the practical have never been separate pursuits for me, but intimately interwoven dimensions of one living experience.
+Since 2002, my days have been shaped by devotion and esoteric practice. Meditation, contemplation, yoga and conscious breathing are ways I attune to the sacred. So are the ways I nourish my body, celebrate with others and give thanks.
 
-My lifelong education is rooted in spiritual inquiry, devotional practice and the exploration of human consciousness. Decades of meditation, contemplative practice, independent study, spiritual exploration and learning in the company of others have profoundly informed the way I participate in life.
+For fifteen years, I spent much of each day in the company of others, learning, receiving guidance and guiding in turn. Over the past nine years, extended retreats and sustained relationships with teachers and guides have drawn me more deeply into the study of energy, vibration, sacred geometry and shamanic traditions.
 
-My curiosity has taken me into diverse worlds — philosophy, human nature, psychology, art, technology, integrative wellbeing, ancient wisdom traditions and the evolving possibilities of human existence.
+I have explored the hero’s journey and shadow work, conscious relating and leadership, healthy living and technologies for longevity. What stays with me is what I can live.
 
 > Yet life itself has been my greatest teacher.
 
@@ -26,9 +26,9 @@ My formal education in teaching and business administration has been enriched by
 
 For many years, I devoted myself to developing collaborative environments, global networks, cooperative enterprise, participatory governance and spaces in which people could recognize and bring their gifts into expression.
 
-Throughout all these experiences, I have been both guiding and being guided.
+I live this devotion in the time I spend with my daughters and grandchildren, and in my life as a daughter, a sister and a niece. My friends, collaborators and soul family continue to surprise me with what we can create together.
 
-The forms have changed, but the underlying orientation has remained constant: a devotion to the wholeness of existence and a deep love of human connection.
+The same practice comes with me when I sit down to look at my finances, make a promise to someone I love or begin again without knowing how things will unfold. I make my own way, guided by life itself. I am still discovering gifts and passions I could never have imagined.
 
 I come alive in human company. I delight in discovering the uniqueness of another person, in the tenderness of authentic encounters, in laughter, meaningful conversation and the possibilities that emerge when we truly listen to one another.
 
@@ -42,7 +42,7 @@ I offer guidance while remaining open to being guided myself, trusting what may 
 
 My life continues to unfold. I remain a student of existence, devoted to its wholeness, enchanted by its beauty and grateful for the opportunity to participate in it.
 
-> Receiving and giving from the overflow.
+> Receiving first. Giving from the overflow.
 
 > Enjoying my own life while accompanying others in discovering how to more fully enjoy theirs.
 

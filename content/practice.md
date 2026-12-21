@@ -29,7 +29,19 @@ A space where all the interconnected dimensions of your life are welcome — bod
 
 Spirituality, as I experience it, is inseparable from the fullness of being human. It finds expression in how we love, relate, create, work, receive, give and inhabit our bodies.
 
-> Nothing is excluded.
+## The Sacred Intelligence of the Human Body
+
+For a moment, feel the breath that is already moving through you. Where do you notice it most easily? In your chest, in your throat, in the soft movement of your belly? As you sit here, can you also feel the length of your spine, the space behind your eyes?
+
+You may feel very little. We can begin there, too.
+
+> Life is already breathing us.
+
+When I speak of feeling, I include the quiet awareness of being here, alive, in relationship with everything around us. As I feel my feet on the ground, I can hear the birds outside and the person beside me a little more fully.
+
+For me, this is an intimacy with the sacred. I experience unconditional love as already given. Even when I need to say no, or when it is time to leave, I can listen for a way to act with love.
+
+## In Everyday Life
 
 Together, we explore what is meaningful to you, what is asking for your attention and what new possibilities may be emerging.
 
@@ -55,9 +67,7 @@ You may have spent many years caring for others and now find yourself wondering 
 
 You may be longing for deeper intimacy, meaningful relationships, creative expression or a renewed sense of possibility.
 
-You do not need to consider yourself a spiritual person to find a place here.
-
-You may come with a lifelong spiritual practice, a quiet curiosity about the deeper nature of existence or no particular spiritual orientation at all.
+I welcome those who feel drawn to explore the sacred in everyday life. You may bring a lifelong devotional practice or a quiet curiosity for which you have yet to find words.
 
 Perhaps your life is flourishing, and you simply feel drawn to explore its deeper possibilities.
 
@@ -77,8 +87,10 @@ Drawing upon decades of experience in entrepreneurship, executive leadership, go
 
 We may explore conscious decision-making, meaningful communication, relational intelligence, creative collaboration, professional transitions and the integration of personal and professional life.
 
-Not simply how to become a more effective leader, but how to remain fully human within the responsibilities of leadership.
+What happens to the people around us when we have the freedom to pause, listen and change our minds?
 
 In every dimension of our encounters, we begin from the recognition of wholeness.
 
 > We begin wherever you are.
+
+{{guidance-link}}

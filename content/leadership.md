@@ -28,6 +28,12 @@ In our time together, we slow down enough to explore moments like this. We becom
 
 For me, there is a quiet intimacy in this recognition. I experience it as a meeting of the human heart with the heart of the universe. I welcome your own language for that mystery, including the questions you may have about it.
 
+## The Signal Comes First
+
+Before I say a word, people may already sense whether I have time to hear them. I think of this quality of presence as a frequency. Its resonance can be felt in the room, in who feels free to speak and in what we are willing to hear.
+
+For me, coherence begins when what I feel, what I say and what I do come into agreement. Sometimes that means going back to someone and saying, “I gave you an answer too quickly. May we look at this again?”
+
 ## Business in Service to Life
 
 I often think of the people who work together as the nervous system of a business.
@@ -48,9 +54,15 @@ I offer individual guidance for entrepreneurs, business owners and organizationa
 
 Bring a situation that is alive for you. Through conversation, silence and attention to what you feel in your body, we explore what you are sensing, what you might need to learn and how you wish to respond. In an ongoing engagement, we return to what happened when you took that next step.
 
+I meet you first as a whole human being. The same fees and choices of individual encounters, continuing conversations and private immersion apply here as in every other area of your life.
+
+{{guidance-link}}
+
 ### Small leadership teams
 
 We begin with a question or decision you share. We make time for each person to speak and to hear what others are experiencing. Together we look for a practical next step and agree on how you will recognize its effects on the people involved.
+
+I prepare a separate proposal for each team once we have discussed the number of people, the time involved and what you hope to explore together.
 
 ## An Invitation to Connect
 

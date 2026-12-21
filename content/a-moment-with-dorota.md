@@ -30,7 +30,13 @@ Allow what speaks to you to become part of your own living experience.
 > Receive what resonates. Leave what does not.
 > Make it your own.
 
-Offered as inspiration arises.
+## A Moment to Receive
+
+Let your eyes rest on something beautiful nearby. Give yourself time to feel what happens as you look.
+
+As you breathe out, is there something you feel moved to offer back?
+
+It might be as simple as letting someone know what you love about them.
 
 {{signature}}
 

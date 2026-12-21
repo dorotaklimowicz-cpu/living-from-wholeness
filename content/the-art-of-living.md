@@ -15,7 +15,7 @@ Here, wholeness is not something we study or seek to achieve. It is something we
 
 There is no prescribed programme, no predetermined experience and nothing we need to accomplish. Instead, we allow our days to unfold in natural rhythms, remaining receptive to what life invites us into next.
 
-There is an abundance of possibilities.
+Sometimes it takes a little while to remember what we enjoy when the day is ours. We might begin over breakfast, listening for what would give us delight.
 
 Contemplation, meditation, yoga and breathwork. Music and dance. Creative writing, journaling and poetry. Nourishing food prepared and enjoyed together. Walking among the trees, swimming in the lake, resting, gathering around the fire beneath the stars.
 

@@ -23,11 +23,9 @@ Others are introduced here, inviting you to discover their unique expressions an
 
 What connects us is not a particular profession, philosophy or belief system, but a resonance with the wholeness of existence and an appreciation of beauty, love, creativity, joy and the flourishing of life.
 
-This is an evolving gallery of appreciation, connection and shared inspiration.
+Sometimes a friend sends me a photograph of the view from her window. What touches me is that I get to see, for a moment, through her eyes. I wonder what I might notice on my next walk.
 
-Not a formal collective or an organization, but a living constellation of human relationships.
-
-A place to discover one another, to celebrate our uniqueness and to delight in the richness of our interconnected lives.
+This is how I experience the circulation of a gift.
 
 > May we continue to discover the countless ways in which beauty, love and creativity enter the world through each of us.
 

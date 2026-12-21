@@ -3,7 +3,7 @@ title: Living from Wholeness
 subtitle: The Art of Human Connection
 eyebrow: Beauty · Joy · Delight · Enchantment
 hero: wildflowers.jpg
-description: A space for personal guidance, spiritual exploration, life transitions, meaningful connection and creative possibility.
+description: Personal and spiritual guidance for the life you live at home, in your work and in relationship with others.
 ---
 
 {{home-welcome}}
@@ -18,7 +18,11 @@ I am Dorota, and my offering arises from a lifelong love of being human, a devot
 
 > I welcome the fullness of who you are.
 
-Together, we can explore the possibilities of living with greater freedom, intimacy, creativity and joy — not by becoming someone else, but by discovering more fully the richness of who you already are.
+For me, the sacred is as present at the kitchen table as it is in meditation. It is there in the breath before we answer a difficult question, in the unexpected kindness of a friend and in the sheer pleasure of being alive.
+
+What would it feel like to receive the love that is already given?
+
+{{inquire}}
 
 ![wide|The sky and water meet in effortless harmony.](lake-sky-reflection.jpg)
 
