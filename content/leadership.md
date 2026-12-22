@@ -15,6 +15,12 @@ Perhaps you are carrying a decision that will touch the lives of people you care
 
 Through decades of business ownership and leadership, I have known the pleasure of bringing an idea to life with others. I have also known the quiet hours after everyone has gone home, when the decision is still mine to make.
 
+In more recent years, my participation in entrepreneurship has increasingly taken the form of accompanying others in the discovery and development of their own offerings.
+
+I find particular joy in sitting with a founder at the earliest stages of an idea, when something is felt but has not yet found its language, its form or its place in the world.
+
+Together, we can explore the essence of what wishes to be created, the people it might serve and the practical ways in which that vision can become a living reality.
+
 I have a particular delight in meeting people who are creating something new — whether they are at the beginning of their entrepreneurial journey or bringing decades of experience into a new expression.
 
 I love the meeting of generations, the exchange of perspectives and the discoveries that become possible when experience and fresh imagination come together.
