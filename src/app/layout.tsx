@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Jost } from "next/font/google";
+import { Cormorant_Garamond, Jost, Lora } from "next/font/google";
 import "./globals.css";
 import Music from "@/components/Music";
 import { site } from "@/lib/site";
@@ -11,6 +11,14 @@ const cormorant = Cormorant_Garamond({
   weight: ["300", "400", "500", "600"],
   style: ["normal", "italic"],
   variable: "--font-cormorant",
+  display: "swap",
+});
+
+const lora = Lora({
+  subsets: ["latin"],
+  weight: "400",
+  style: "italic",
+  variable: "--font-lora",
   display: "swap",
 });
 
@@ -75,7 +83,7 @@ export const viewport: Viewport = { themeColor: "#f6eeea" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-CA" className={`${cormorant.variable} ${jost.variable}`}>
+    <html lang="en-CA" className={`${cormorant.variable} ${jost.variable} ${lora.variable}`}>
       <body>
         {site.preview && <div className="preview-note">Private preview · first draft</div>}
         <Header />
