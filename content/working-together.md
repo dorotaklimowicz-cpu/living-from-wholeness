@@ -3,8 +3,22 @@ title: The Art of Accompaniment
 eyebrow: Working Together
 hero: sky-mirror.jpg
 heroCaption: Not everything needs to be understood to be welcomed.
-description: Every encounter is unique. My way of accompanying another is both tender and direct.
+description: Individual life and spiritual guidance, online and in person in Richmond Hill, Barrie and Muskoka Lakes. Explore sessions and ongoing accompaniment.
 ---
+
+If you were sitting with me over a cup of tea, I would love to know what has been moving in your life.
+
+What brings you joy? What has been asking for your attention? What would you love to experience more fully? Is there something you have been longing to do but have not yet found the courage, clarity or space to begin?
+
+We can begin anywhere.
+
+I bring my listening, my intuition, my lived experience and a genuine curiosity about who you are. Sometimes I may offer another perspective, ask a question you have not considered or invite you to experience something in a different way.
+
+Together, we may discover a practical next step — something you can bring into your relationships, your work or the simple rhythms of your day.
+
+When we meet again, we can explore what you discovered through actually living it.
+
+For me, the beauty of our encounters lies not only in what happens while we are together, but in what begins to unfold in your life afterwards.
 
 Every encounter is unique.
 
