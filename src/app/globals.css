@@ -183,14 +183,37 @@ a { color: inherit; }
 .signature small { display: block; font-family: var(--sans); font-style: normal; font-size: 0.85rem; letter-spacing: 0.05em; color: var(--taupe); margin-bottom: 0.2rem; }
 
 /* ---------- Home welcome ---------- */
-.welcome { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 4rem); align-items: center; max-width: var(--wide) !important; margin-top: 4rem; }
-.welcome img { width: 100%; height: auto; border-radius: 2px; }
+.welcome {
+  max-width: 55rem;
+  margin-top: clamp(2rem, 5vw, 4rem);
+}
+.welcome-text { text-align: center; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
+.welcome-intro {
+  display: grid;
+  grid-template-columns: 34% minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+.welcome img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  height: auto;
+  object-fit: cover;
+  object-position: center 24%;
+  border-radius: 2px;
+}
+.welcome-copy p { text-wrap: pretty; }
+.welcome-copy p + p { margin-top: 1.125rem; }
 .welcome-text .line-big { font-family: var(--serif); font-weight: 400; color: var(--teal); font-size: clamp(2.5rem, 5vw, 3.4rem); line-height: 1; }
 .welcome-text p { margin-top: 1rem; font-family: var(--serif); font-style: italic; font-size: clamp(1.35rem, 2.6vw, 1.7rem); line-height: 1.4; color: var(--ink); }
 .home-intro { text-align: center; max-width: 40rem !important; margin-top: 3.5rem; }
 .home-intro > p:first-child { font-size: clamp(1.3rem, 2.5vw, 1.4375rem); line-height: 1.5; color: var(--teal); text-wrap: balance; }
 .home-intro .meeting { font-family: var(--serif); font-style: italic; font-size: clamp(1.35rem, 2.85vw, 1.625rem); color: var(--ink); margin-top: 1.4rem; line-height: 1.35; }
-@media (max-width: 720px) { .welcome { grid-template-columns: 1fr; } }
+@media (max-width: 46rem) {
+  .welcome { max-width: var(--measure); }
+  .welcome-intro { grid-template-columns: 1fr; gap: 1.5rem; }
+  .welcome img { width: min(56vw, 15rem); justify-self: center; }
+}
 
 /* ---------- Buttons ---------- */
 .button {
