@@ -66,7 +66,7 @@ function Special({ name }: { name: string }) {
 
     case "series":
       return <>
-        <p className="currency-note">Proposed arrangements for review · Canadian dollars</p>
+        <p className="currency-note">All prices in Canadian dollars</p>
         <div className="sessions">
           {series.map(s => <article key={s.name} className="session">
             <h3>{s.name}</h3>
@@ -79,7 +79,7 @@ function Special({ name }: { name: string }) {
     case "immersions":
       return <div className="table-wrap">
         <table className="price-table immersion-table">
-          <caption>Proposed totals for review · Canadian dollars</caption>
+          <caption>Totals in Canadian dollars</caption>
           <thead><tr><th scope="col">Duration</th><th scope="col">Daily accompaniment</th><th scope="col">Deep private immersion</th></tr></thead>
           <tbody>{immersionRates.map(([time, daily, deep]) => <tr key={time}><th scope="row">{time}</th><td>{daily}</td><td>{deep}</td></tr>)}</tbody>
         </table>
