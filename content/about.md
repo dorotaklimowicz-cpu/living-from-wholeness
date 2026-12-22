@@ -36,6 +36,16 @@ Over the past nine years, this foundation has expanded through intensive retreat
 
 My explorations have embraced energy, frequency and vibration, sacred geometry, shamanic wisdom traditions, longevity, relational intelligence, the hero's journey, shadow work and the interconnectedness of body, mind and spirit.
 
+Throughout these years, receiving and giving have been inseparable movements of my life.
+
+Alongside my own explorations, I have had the pleasure of accompanying founders, entrepreneurs, emerging enterprises and communities in discovering, shaping and bringing their visions into expression.
+
+Sometimes this has meant helping someone recognize the distinctive gift they have to offer. Sometimes it has involved exploring the direction of a new enterprise, illuminating possibilities within an existing organization or discovering how a deeply held vision might find practical expression in the world.
+
+Much of this guidance has arisen naturally through friendship, collaboration and the relationships I have cultivated throughout my life. It has taken place around kitchen tables, in business conversations, within communities and through encounters with people from many different parts of the world.
+
+Living from Wholeness is a natural flowering of this lifelong participation. What has been an organic expression of my life now has a dedicated space through which I can extend it more intentionally to others.
+
 I have had the privilege of learning in the company of remarkable individuals whose lives are devoted to exploring and embodying different dimensions of human possibility.
 
 My teachers have taken many forms. Spiritual guides, my children and grandchildren, friends, neighbours, colleagues and people I have encountered throughout the world have all revealed something to me about the art of being human.
@@ -116,6 +126,12 @@ These are not intervals between the more meaningful parts of my life. They are t
 It informs my relationships with my daughters and grandchildren, my participation in family life as a daughter, sister and niece, and my relationships with friends, collaborators and the beautiful human beings I have come to recognize as my soul family.
 
 It informs the way I navigate my financial life, my responsibilities, my home, my livelihood and the practical realities of sustaining an independent life.
+
+My relationship with livelihood, prosperity and financial independence has also been a significant part of my living education.
+
+I have experienced the possibilities that financial freedom can open, as well as the uncertainty that accompanies changing financial circumstances. These experiences continue to invite me into a deeper discernment of what sustains me, what I value and how I wish to participate in life.
+
+They have enriched my capacity to accompany others through changes in their livelihood, financial circumstances and sense of security, while discovering new possibilities for creating a meaningful and sustainable life.
 
 It informs how I meet uncertainty, how I respond to change, how I make decisions and how I remain available to possibilities that have not yet revealed themselves.
 
