@@ -469,10 +469,10 @@ body:has(.hero-band) :is(.signature, .audio-card h2) {
 }
 
 .figure figcaption, .hero-caption {
-  color: var(--rose-ink);
-  font-weight: 500;
-  font-size: clamp(1.375rem, 2.15vw, 1.625rem);
-  line-height: 1.35;
+  color: #785e63;
+  font-weight: 400;
+  font-size: clamp(1.0625rem, 1rem + .25vw, 1.1875rem);
+  line-height: 1.45;
   text-wrap: balance;
 }
 
@@ -512,4 +512,16 @@ body:has(.hero-band) .audio-card h2, .audio-card h2, .explore h2 { color: var(--
   .immersion-table thead th { hyphens: auto; }
   .immersion-table td { font-size: 1.1rem; }
   .session .meta { flex-wrap: wrap; gap: .35rem; }
+}
+
+.explore .photography-credit {
+  margin: clamp(2rem, 4vw, 3rem) auto 0;
+  max-width: 30em;
+  color: var(--teal);
+  text-align: center;
+  text-wrap: balance;
+  font-size: clamp(1.325rem, 1.1rem + .4vw, 1.5rem);
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: normal;
 }
