@@ -20,7 +20,7 @@
   --gold-text: #735e42;  /* antique gold, deep enough to read as small text */
   --linen-soft: #faf5e9; /* a quieter band between ivory and linen */
 
-  --serif: var(--font-cormorant), "Cormorant Garamond", Garamond, "Times New Roman", serif;
+  --serif: var(--font-lora), Georgia, serif;
   --sans: var(--font-jost), "Jost", "Helvetica Neue", Arial, sans-serif;
 
   --measure: 36rem;
@@ -102,9 +102,9 @@ a { color: inherit; }
   }
   .nav-mobile[data-open="true"] { display: flex; flex-direction: column; gap: 0.15rem; margin-top: 1rem; padding-block: .5rem; background: var(--flax); }
   .nav-mobile a {
-    font-family: var(--serif); font-size: 1.35rem; color: var(--ink); text-decoration: none; padding-block: 0.3rem;
+    font-family: var(--sans); font-size: 1.35rem; color: var(--ink); text-decoration: none; padding-block: 0.3rem;
   }
-  .nav-mobile a[aria-current="page"] { font-style: italic; color: var(--gold-text); }
+  .nav-mobile a[aria-current="page"] { font-weight: 500; color: var(--gold-text); }
 }
 
 /* ---------- Hero ---------- */
@@ -148,7 +148,7 @@ a { color: inherit; }
 .page-title + .flow > :first-child { margin-top: 1.125rem; }
 .eyebrow { font-size: 0.74rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold-text); }
 .page-title h1, .welcome-text .line-big {
-  font-family: var(--font-lora), var(--serif);
+  font-family: var(--serif);
   font-size: clamp(1.875rem, 3.8vw, 2.5625rem);
   font-style: italic;
   font-weight: 400;
@@ -160,8 +160,8 @@ a { color: inherit; }
   margin-top: 0.9rem;
   color: var(--deep-teal);
 }
-.page-title .subtitle { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.3rem, 2.6vw, 1.7rem); color: var(--rose-ink); margin-top: 0.4rem; }
-.hero-caption { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.1rem; margin-top: .8rem; text-align: center; }
+.page-title .subtitle { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(1.3rem, 2.6vw, 1.7rem); color: var(--rose-ink); margin-top: 0.4rem; }
+.hero-caption { font-family: var(--serif); color: var(--gold-text); font-size: 1.1rem; margin-top: .8rem; text-align: center; }
 
 /* small ornament: a rose dot between two gold hairlines */
 .ornament { display: flex; align-items: center; justify-content: center; gap: 0.9rem; margin: 2.2rem auto; }
@@ -178,7 +178,7 @@ a { color: inherit; }
 .flow > * { width: 100%; max-width: var(--measure); }
 .flow > p { margin-top: 1.125rem; text-wrap: pretty; }
 .flow > h2 {
-  font-family: var(--serif); font-weight: 300; color: var(--ink); text-align: center;
+  font-family: var(--serif); font-weight: 400; color: var(--ink); text-align: center;
   font-size: clamp(2rem, 4.5vw, 2.8rem); line-height: 1.15; margin-top: clamp(3rem, 6vw, 4.75rem); text-wrap: balance;
 }
 .flow > h2::after { content: ""; display: block; width: 2.5rem; height: 1px; background: var(--rose); margin: 1.1rem auto 0.6rem; }
@@ -198,7 +198,7 @@ a { color: inherit; }
 .figure.wide { max-width: var(--wide); }
 .figure.portrait { max-width: 26rem; }
 .figure img { width: 100%; height: auto; display: block; border-radius: 2px; }
-.figure figcaption { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.15rem; text-align: center; margin-top: 0.9rem; }
+.figure figcaption { font-family: var(--serif); color: var(--gold-text); font-size: 1.15rem; text-align: center; margin-top: 0.9rem; }
 
 .signature { font-family: var(--serif); font-style: italic; font-size: 1.6rem; color: var(--ink); margin-top: 2rem; line-height: 1.3; }
 .signature small { display: block; font-family: var(--sans); font-style: normal; font-size: 0.85rem; letter-spacing: 0.05em; color: var(--taupe); margin-bottom: 0.2rem; }
@@ -256,7 +256,7 @@ a { color: inherit; }
   max-width: 33rem; margin-top: 2rem; background: var(--linen-soft); border-radius: 4px;
   padding: clamp(1rem, 3vw, 1.5rem); text-align: center;
 }
-.audio-card h2 { font-family: var(--serif); font-weight: 300; font-size: clamp(1.9rem, 4vw, 2.4rem); color: var(--ink); line-height: 1.15; margin-top: 0.6rem; }
+.audio-card h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.9rem, 4vw, 2.4rem); color: var(--ink); line-height: 1.15; margin-top: 0.6rem; }
 .audio-card p { margin-top: .45rem; line-height: 1.45; text-wrap: balance; }
 .audio-card .eyebrow { margin-top: 0; }
 .audio-card audio { display: block; width: 100%; margin-top: .875rem; }
@@ -283,7 +283,7 @@ a { color: inherit; }
 }
 .explore-card img { object-fit: cover; transition: transform 1.2s ease; }
 .explore-card:hover img { transform: scale(1.035); }
-.explore-card .label { font-family: var(--serif); font-size: clamp(1.55rem, 2.6vw, 1.75rem); font-weight: 500; color: var(--ink); line-height: 1.2; }
+.explore-card .label { font-family: var(--serif); font-size: clamp(1.55rem, 2.6vw, 1.75rem); font-weight: 400; color: var(--ink); line-height: 1.2; }
 .explore-card .note { font-size: .875rem; line-height: 1.5; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-text); }
 
 /* ---------- Sessions & prices ---------- */
@@ -429,7 +429,7 @@ body {
 }
 .flow:has(> .explore) { overflow-x: clip; }
 .flow > h2, .flow > h3, .session h3, .gift h3, .explore-card .note, .hero-caption {
-  font-weight: 500;
+  font-weight: 400;
   color: var(--rose-ink);
 }
 
@@ -456,7 +456,7 @@ body:has(.hero-band), body:has(.hero-home) {
 }
 body:has(.hero-band) :is(.signature, .audio-card h2) {
   color: var(--rose-ink);
-  font-weight: 500;
+  font-weight: 400;
 }
 
 /* Keep the doorway and face in frame while cropping at the waist. */
@@ -519,6 +519,8 @@ body:has(.hero-band) .audio-card h2, .audio-card h2, .explore h2 { color: var(--
 }
 
 .explore .photography-credit {
+  font-family: var(--serif);
+  font-style: normal;
   margin: clamp(2rem, 4vw, 3rem) auto 0;
   max-width: 30em;
   color: var(--teal);
