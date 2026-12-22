@@ -1,3 +1,4 @@
+import { Allura } from "next/font/google";
 import EmailOptions from "./EmailOptions";
 import fs from "node:fs";
 import path from "node:path";
@@ -6,6 +7,8 @@ import Image from "next/image";
 import type { Block } from "@/lib/content";
 import { nav, series, immersionRates, retreatPrices, sessions, site } from "@/lib/site";
 import { Photo, isPortrait } from "./Photo";
+
+const handwriting = Allura({ weight: "400", subsets: ["latin"], display: "swap", preload: false });
 
 function Special({ name }: { name: string }) {
   switch (name) {
@@ -55,6 +58,9 @@ function Special({ name }: { name: string }) {
               </Link>
             ))}
           </div>
+          <p className={`photography-credit ${handwriting.className}`}>
+            Much of the photography throughout this website has been lovingly offered by Anna Marie, whose eye for beauty is a gift in itself.
+          </p>
         </section>
       );
 

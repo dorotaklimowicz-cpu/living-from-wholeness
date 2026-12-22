@@ -456,3 +456,15 @@ body:has(.hero-band) .audio-card h2, .audio-card h2, .explore h2 { color: var(--
   .immersion-table td { font-size: 1.1rem; }
   .session .meta { flex-wrap: wrap; gap: .35rem; }
 }
+
+.explore .photography-credit {
+  margin: clamp(2rem, 4vw, 3rem) auto 0;
+  max-width: 30em;
+  color: var(--teal);
+  text-align: center;
+  text-wrap: balance;
+  font-size: clamp(1.325rem, 1.1rem + .4vw, 1.5rem);
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: normal;
+}
