@@ -7,8 +7,8 @@
   --deep-teal: #294648;
   /* Cream and flax tints from ivory-rose.jpg (#f7eecc and #e3d2ad). */
   --ivory: #f8efd9;
-  --page-linen: #f9f2e1;
-  --flax: #f1e5cc;
+  --page-linen: #fcf9f0;
+  --flax: #f8f2e6;
   --rose-ink: #784f59;
   --linen: #d5c39f;
   --rose: #c89f9f;
@@ -18,7 +18,7 @@
 
   --ink: #3f3a33;        /* headings: taupe deepened for contrast */
   --gold-text: #735e42;  /* antique gold, deep enough to read as small text */
-  --linen-soft: #f4ead3; /* a quieter band between ivory and linen */
+  --linen-soft: #faf5e9; /* a quieter band between ivory and linen */
 
   --serif: var(--font-cormorant), "Cormorant Garamond", Garamond, "Times New Roman", serif;
   --sans: var(--font-jost), "Jost", "Helvetica Neue", Arial, sans-serif;
@@ -392,7 +392,7 @@ body, .site-footer, .audio-card, .session, .gift {
   background-blend-mode: overlay;
   background-size: 192px 192px;
 }
-.session, .gift { background-color: #fdf8ec; }
+.session, .gift { background-color: #fefcf6; }
 body {
   background-image: url("/linen-weave.png"),
     repeating-linear-gradient(0deg, #525c5208 0 1px, transparent 1px 4px),
@@ -411,7 +411,7 @@ body {
   inset: 0 calc(50% - 50vw);
   z-index: -1;
   pointer-events: none;
-  background: linear-gradient(180deg, transparent, #f0e3c8 14%, #f5ebd0 85%, transparent);
+  background: linear-gradient(180deg, transparent, #f8f1e4 14%, #faf5e8 85%, transparent);
   clip-path: inset(0);
 }
 .flow:has(> .explore) { overflow-x: clip; }
