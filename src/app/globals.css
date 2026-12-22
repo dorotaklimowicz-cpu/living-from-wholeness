@@ -2,10 +2,13 @@
 
 /* Dorota's palette, exactly as she specified it, plus two deeper tones for readable text. */
 :root {
-  --sea-glass: #c7dfd9;
+  /* Successive golden-section tints of the original colours in white. */
+  --sea-glass: color-mix(in srgb, #c7dfd9 61.8%, white);
   --teal: #2d5556;
   --deep-teal: #294648;
-  --ivory: #eadbd0;
+  --warm-base: #eadbd0;
+  --ivory: color-mix(in srgb, var(--warm-base) 38.2%, white);
+  --card-linen: color-mix(in srgb, var(--warm-base) 23.6%, white);
   --rose-ink: #784f59;
   --linen: #cbb1a8;
   --rose: #c89f9f;
@@ -15,7 +18,7 @@
 
   --ink: #3f3a33;        /* headings: taupe deepened for contrast */
   --gold-text: #735e42;  /* antique gold, deep enough to read as small text */
-  --linen-soft: #e3cec6; /* a quieter band between ivory and linen */
+  --linen-soft: color-mix(in srgb, var(--warm-base) 61.8%, white); /* a quieter band between ivory and linen */
 
   --serif: var(--font-cormorant), "Cormorant Garamond", Garamond, "Times New Roman", serif;
   --sans: var(--font-jost), "Jost", "Helvetica Neue", Arial, sans-serif;
@@ -142,10 +145,22 @@ a { color: inherit; }
 .page-title .subtitle { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.3rem, 2.6vw, 1.7rem); color: var(--rose-ink); margin-top: 0.4rem; }
 .hero-caption { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.1rem; margin-top: .8rem; text-align: center; }
 
-/* small ornament: a rose dot between two gold hairlines */
+/* small ornament: two intersecting circles between two gold hairlines */
 .ornament { display: flex; align-items: center; justify-content: center; gap: 0.9rem; margin: 2.2rem auto; }
 .ornament::before, .ornament::after { content: ""; width: 3.5rem; height: 1px; background: var(--gold); opacity: .7; }
-.ornament span { width: 6px; height: 6px; border-radius: 50%; background: var(--rose); }
+.ornament span { position: relative; width: 24px; height: 6px; }
+.ornament span::before, .ornament span::after {
+  content: "";
+  position: absolute;
+  top: -5px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid var(--rose);
+  background: #c89f9f24;
+}
+.ornament span::before { left: 0; }
+.ornament span::after { right: 0; border-color: #83aaa6; background: #83aaa624; }
 
 /* ---------- Flowing content ---------- */
 .flow { display: flex; flex-direction: column; align-items: center; padding-block: 1.5rem 5rem; }
@@ -342,7 +357,7 @@ body, .site-footer, .audio-card, .session, .gift {
   background-blend-mode: overlay;
   background-size: 192px 192px;
 }
-.session, .gift { background-color: #efe0d6; }
+.session, .gift { background-color: var(--card-linen); }
 body {
   background-image: url("/linen-weave.png"),
     repeating-linear-gradient(0deg, #71422f08 0 1px, transparent 1px 4px),
@@ -361,7 +376,9 @@ body {
   inset: 0 calc(50% - 50vw);
   z-index: -1;
   pointer-events: none;
-  background: linear-gradient(transparent, #ae6b5d20 10%, #ae6b5d20 92%, transparent);
+  background: radial-gradient(ellipse at 38.2% 38.2%, #c89f9f1a, transparent 61.8%),
+              radial-gradient(ellipse at 61.8% 61.8%, #83aaa621, transparent 61.8%);
+  mask-image: linear-gradient(transparent, black 10% 90%, transparent);
   clip-path: inset(0);
 }
 .flow:has(> .explore) { overflow-x: clip; }
