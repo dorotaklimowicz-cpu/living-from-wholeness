@@ -24,17 +24,17 @@ function Special({ name }: { name: string }) {
       );
 
     case "audio": {
-      const file = "welcome.m4a";
+      const file = "the-warmth-of-the-cup.m4a";
       const hasAudio = fs.existsSync(path.join(process.cwd(), "public", "audio", file));
       return (
         <section className="audio-card" aria-labelledby="welcome-audio">
           <p className="eyebrow">A Moment with Dorota</p>
-          <h2 id="welcome-audio">You Are Welcome Here</h2>
-          <p>A spoken invitation to receive, listen and simply be.</p>
+          <h2 id="welcome-audio">The Warmth of the Cup</h2>
+          <p>A spoken invitation into the sacredness of ordinary life.</p>
           {hasAudio ? (
             <audio controls preload="none" src={`/audio/${file}`} />
           ) : (
-            <div className="draft-slot"><span className="play-dot" aria-hidden="true" />Spoken welcome · 2:11 · recording to be added</div>
+            <div className="draft-slot"><span className="play-dot" aria-hidden="true" />The Warmth of the Cup · 1:41</div>
           )}
         </section>
       );
