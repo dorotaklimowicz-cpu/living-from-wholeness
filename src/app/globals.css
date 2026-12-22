@@ -123,6 +123,12 @@ a { color: inherit; }
 
 .hero-band { position: relative; height: 72vh; height: 72svh; overflow: hidden; }
 .hero-band img { object-fit: cover; object-position: 50% var(--focus-y, 50%); }
+/* Keep the blue along the lower edge of the Leadership photograph in view. */
+.hero-band:has(img[src*="golden-motion.jpg"]) { height: 62vh; height: 62svh; }
+.hero-band img[src*="golden-motion.jpg"] { object-position: center bottom; }
+@media (max-width: 700px) and (orientation: portrait) {
+  .hero-band:has(img[src*="golden-motion.jpg"]) { height: min(106vw, 60svh); }
+}
 .hero-band img[src*="birds-at-dusk.jpg"] { --focus-y: 44%; --phone-x: 50%; }
 .hero-band img[src*="forest-light.jpg"] { --focus-y: 34%; --phone-x: 51%; }
 .hero-band img[src*="sky-mirror.jpg"] { --focus-y: 50%; --phone-x: 58%; }
