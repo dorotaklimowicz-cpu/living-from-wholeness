@@ -3,14 +3,20 @@ title: My Life, My Offering
 eyebrow: About Dorota
 hero: birds-at-dusk.jpg
 heroCaption: Nothing needs to be hurried.
-description: Throughout my life, I have been drawn to the mystery, beauty and possibility of being human.
+description: Meet Dorota Klimowicz, Integrative Life & Spiritual Guide, bringing lived experience in family, entrepreneurship, leadership and spiritual practice to individual guidance.
 ---
 
 Throughout my life, I have been drawn to the mystery, beauty and possibility of being human.
 
 Guidance has been a natural expression of my life for as long as I can remember — listening deeply, recognizing gifts, illuminating possibilities and accompanying others through change.
 
-Born in Poland, I made Canada my home. My journey has embraced motherhood, marriage, entrepreneurship, leadership, divorce after thirty years, personal and financial transitions, and the extraordinary creative possibilities of beginning again.
+Born in Poland, I made Canada my home as a young woman, discovering what it means to begin again in a new country and create a life of one's own.
+
+Over the years, I have been a wife, a mother, an entrepreneur, a business owner and a leader. Today, I also have the immense pleasure of being a grandmother.
+
+After thirty years of marriage, life invited me into another chapter of discovery. I began to explore what it meant to live independently, to rediscover my own company and to remain open to possibilities I had never imagined for myself.
+
+Today, I find myself creating something entirely new. There is a particular joy in discovering that life continues to reveal gifts within us, sometimes long after we thought we knew who we were.
 
 My formal education in teaching and business administration has been enriched by decades of experience as an entrepreneur, business owner, executive, board member and steward.
 
@@ -31,6 +37,10 @@ Over the past nine years, this foundation has expanded through intensive retreat
 My explorations have embraced energy, frequency and vibration, sacred geometry, shamanic wisdom traditions, longevity, relational intelligence, the hero's journey, shadow work and the interconnectedness of body, mind and spirit.
 
 I have had the privilege of learning in the company of remarkable individuals whose lives are devoted to exploring and embodying different dimensions of human possibility.
+
+My teachers have taken many forms. Spiritual guides, my children and grandchildren, friends, neighbours, colleagues and people I have encountered throughout the world have all revealed something to me about the art of being human.
+
+What I offer today has emerged through the meeting of all these influences with the particular circumstances of my own life. I continue to discover my own expression of what I have received, and there is great delight for me in that discovery.
 
 Rather than accumulating methodologies, my interest has been in their living integration — discovering how wisdom becomes embodied, how inner coherence finds expression in ordinary life, and how spiritual recognition informs the way we love, relate, create, lead and participate in the world.
 
@@ -54,6 +64,28 @@ Conscious relating, conscious leadership, creativity and spiritual inquiry are n
 
 My life is lived and discerned from the inside out, through an ongoing attunement to energy, frequency, coherence and resonance.
 
+For me, this begins in the most ordinary moments of my day.
+
+I check in with myself. Where is my attention? How am I breathing? What am I feeling in my body? What is moving through my emotions and my mind?
+
+And then I invite life in.
+
+I look out the window. I notice the weather, the quality of the light, the plants around me, the textures of my home and the music that may be playing. I allow my senses to open to the fullness of what is available to me in that very moment.
+
+I do not wish for the memories, concerns or unfinished matters of yesterday to be the only influences shaping the day ahead. There is so much more of life available to receive.
+
+As I breathe, I welcome this larger reality into my living experience. I allow myself to be touched, informed and guided by it.
+
+Something begins to shift. My attention expands beyond the familiar concerns of my personal world, and I find myself participating in a much greater fullness of life.
+
+There is no need to make my habitual ways of thinking, feeling or responding wrong. No praise, no blame. There is simply the freedom to invite something new.
+
+This is how I experience coherence — not as a state I must achieve, but as a living relationship with myself and the greater whole of which I am already a part.
+
+It is from here that I meet another human being, enter a conversation, make a decision, attend to my responsibilities and discover new possibilities for the life I am creating.
+
+Life itself becomes my guide.
+
 From this attunement arises a willingness to see beyond the familiar, to listen beyond what is immediately apparent, and to remain receptive to possibilities that may once have seemed impossible.
 
 It is an invitation to participate in life not solely through our accumulated knowledge or habitual ways of perceiving, but through intuition, receptivity, imagination and the living intelligence of existence itself.
@@ -74,6 +106,12 @@ This is the ground from which I meet another human being.
 ## The Roundness of My Life
 
 Living from wholeness is not a philosophy I reserve for particular moments of my day. It is how I participate in the entirety of my existence.
+
+I love the quiet of my mornings by the lake, the warmth of a cup of coffee, music filling my home, the freedom of dancing and the pleasure of discovering beauty in unexpected places.
+
+I love gathering around a table with people I cherish, conversations that take us somewhere we never anticipated, and those moments when laughter makes everything wonderfully simple again.
+
+These are not intervals between the more meaningful parts of my life. They are the very substance of it.
 
 It informs my relationships with my daughters and grandchildren, my participation in family life as a daughter, sister and niece, and my relationships with friends, collaborators and the beautiful human beings I have come to recognize as my soul family.
 

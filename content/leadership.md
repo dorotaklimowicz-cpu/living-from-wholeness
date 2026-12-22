@@ -1,6 +1,6 @@
 ---
 title: Leadership from Wholeness
-subtitle: The Energetics of Conscious Leadership
+subtitle: The Human Art of Conscious Leadership
 eyebrow: Leadership
 hero: golden-motion.jpg
 heroCaption: Golden light in motion
@@ -15,9 +15,15 @@ Perhaps you are carrying a decision that will touch the lives of people you care
 
 Through decades of business ownership and leadership, I have known the pleasure of bringing an idea to life with others. I have also known the quiet hours after everyone has gone home, when the decision is still mine to make.
 
+I have a particular delight in meeting people who are creating something new — whether they are at the beginning of their entrepreneurial journey or bringing decades of experience into a new expression.
+
+I love the meeting of generations, the exchange of perspectives and the discoveries that become possible when experience and fresh imagination come together.
+
+I also welcome the questions that arise beyond our work. How do we make time to enjoy our families, nurture meaningful relationships, remain creative and enjoy the fruits of what we have built, while honouring the responsibilities we carry?
+
 My devotional life and my work in business meet in a very ordinary place. In the way I listen when someone brings me difficult news. In the promises I make. In my willingness to be surprised by an idea that comes from someone else.
 
-## The Sacred Intelligence of the Human Body
+## Listening with Our Whole Being
 
 Imagine sitting across from someone whose words you find difficult to hear. You feel your throat tighten. You are already preparing your reply.
 
@@ -29,7 +35,7 @@ In our time together, we slow down enough to explore moments like this. We becom
 
 For me, there is a quiet intimacy in this recognition. I experience it as a meeting of the human heart with the heart of the universe. I welcome your own language for that mystery, including the questions you may have about it.
 
-## The Signal Comes First
+## The Presence We Bring
 
 Before I say a word, people may already sense whether I have time to hear them. I think of this quality of presence as a frequency. Its resonance can be felt in the room, in who feels free to speak and in what we are willing to hear.
 

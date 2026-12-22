@@ -4,8 +4,22 @@ subtitle: The Art of Human Connection
 eyebrow: The Practice
 hero: forest-light.jpg
 heroCaption: Life does not have to take a perfect shape to be profoundly beautiful.
-description: There are seasons in life when we long to be met in a different way.
+description: Personal growth and spiritual guidance through life transitions, separation, divorce, changing relationships and the discovery of new possibilities.
 ---
+
+There are times in our lives when we begin to wonder what else might be possible.
+
+Perhaps we have spent years caring for others and are only now discovering what brings us pleasure. Perhaps our relationships are changing, our bodies are changing, or the life we have created no longer reflects everything we are becoming.
+
+How do we begin again? How do we rediscover our vitality, our creativity and our enjoyment of being alive? How do we make choices that feel genuinely our own?
+
+These are some of the explorations I welcome into our time together.
+
+We can look at the actual circumstances of your life — your relationships, your work, your home, your daily rhythms, your responsibilities and your aspirations — and discover where there may be room for something new.
+
+Sometimes it begins with a conversation you have been longing to have. Sometimes with making space in your day for something you love. Sometimes with discovering a different way of meeting what is already present.
+
+There is no single way to live a beautiful and meaningful life. I would love to accompany you in discovering yours.
 
 My offering arises from a devotion to the sacredness of existence.
 
@@ -45,7 +59,7 @@ Sometimes it involves a different relationship with what is already present.
 
 Sometimes it begins simply with being heard.
 
-Beauty and joy are the sponsoring frequencies of this practice. They coexist with the full spectrum of human emotion, including grief, anger, uncertainty, tenderness and longing.
+Beauty and joy are at the heart of this practice. They inform the way I welcome you, the spaces I create and the possibilities we explore together. They coexist with the full spectrum of human emotion, including grief, anger, uncertainty, tenderness and longing.
 
 > All of you is welcome.
 
@@ -53,7 +67,7 @@ Beauty and joy are the sponsoring frequencies of this practice. They coexist wit
 
 ## Who I Welcome
 
-You may be navigating a personal or professional transition, rebuilding after separation or divorce, exploring a new vocation or reconsidering the architecture of your life.
+You may be navigating a personal or professional transition, separation or divorce, discovering a new way of relating, learning to live independently, exploring a new vocation or reimagining how you wish to live.
 
 You may be experiencing loneliness within solitude, a relationship, a family or a busy professional life.
 

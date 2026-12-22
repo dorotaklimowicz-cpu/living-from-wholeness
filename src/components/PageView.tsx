@@ -1,4 +1,5 @@
 import { loadPage } from "@/lib/content";
+import { site } from "@/lib/site";
 import Blocks from "./Blocks";
 import { FillPhoto } from "./Photo";
 
@@ -27,5 +28,16 @@ export default function PageView({ slug }: { slug: string }) {
 
 export function pageMetadata(slug: string) {
   const { meta } = loadPage(slug);
-  return { title: meta.eyebrow && meta.eyebrow !== meta.title ? `${meta.title}` : meta.title, description: meta.description };
+  const titles: Record<string, string> = {
+    about: "Dorota Klimowicz — Integrative Life & Spiritual Guide",
+    practice: "Life Transitions & Spiritual Guidance",
+    "working-together": "Individual Life Guidance — Online & In Person",
+    leadership: "Guidance for Entrepreneurs & Business Leaders",
+    "the-art-of-living": "Intimate Retreats for Women in Muskoka, Ontario",
+  };
+  return {
+    title: titles[slug] ?? meta.title,
+    description: meta.description,
+    alternates: { canonical: `${site.url}/${slug === "practice" ? "the-practice" : slug}` },
+  };
 }
