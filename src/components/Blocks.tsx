@@ -47,8 +47,7 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
 
     case "explore":
       return (
-        <section className="explore" aria-labelledby="explore-title">
-          <h2 id="explore-title">Explore</h2>
+        <section className="explore" aria-label="Website gallery">
           <div className="explore-grid">
             {nav.filter((n) => n.image).map((n) => (
               <Link key={n.href} href={n.href} className="explore-card">
@@ -203,7 +202,6 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
             return (
               <figure key={i} className={`figure${b.wide && !isPortrait(b.src) ? " wide" : ""}${isPortrait(b.src) ? " portrait" : ""}`}>
                 <Photo src={b.src} alt={b.caption} sizesAttr={b.wide ? "(max-width: 1100px) 100vw, 1024px" : undefined} />
-                {b.caption && <figcaption>{b.caption}</figcaption>}
               </figure>
             );
           case "special": return <Special key={i} name={b.name} intro={i === 0 ? intro : undefined} />;
