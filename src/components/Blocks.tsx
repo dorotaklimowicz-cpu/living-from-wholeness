@@ -7,18 +7,23 @@ import type { Block } from "@/lib/content";
 import { nav, series, immersionRates, retreatPrices, sessions, site } from "@/lib/site";
 import { Photo, isPortrait } from "./Photo";
 
-function Special({ name }: { name: string }) {
+function Special({ name, intro }: { name: string; intro?: Block[] }) {
   switch (name) {
     case "home-welcome":
       return (
         <>
-          <div className="welcome">
-            <Photo src="welcome.jpg" alt="Dorota smiling outdoors" sizesAttr="(max-width: 720px) 100vw, 480px" />
+          <section className="welcome" aria-labelledby="welcome-title">
             <div className="welcome-text">
-              <p className="line-big">Welcome.</p>
+              <h2 className="line-big" id="welcome-title">Welcome.</h2>
               <p>Whatever has brought you here, there is room for you.</p>
             </div>
-          </div>
+            <div className="welcome-intro">
+              <Photo src="welcome.jpg" alt="Dorota smiling outdoors" sizesAttr="(max-width: 428px) 56vw, (max-width: 736px) 240px, (max-width: 920px) 34vw, 300px" />
+              <div className="welcome-copy">
+                {intro?.map((block, i) => block.type === "p" && <p key={i}>{block.text}</p>)}
+              </div>
+            </div>
+          </section>
           <div className="ornament" aria-hidden="true"><span /></div>
         </>
       );
@@ -173,9 +178,18 @@ function Special({ name }: { name: string }) {
 }
 
 export default function Blocks({ blocks }: { blocks: Block[] }) {
+  // Keep the opening paragraphs in the editable homepage Markdown.
+  const intro: Block[] = [];
+  if (blocks[0]?.type === "special" && blocks[0].name === "home-welcome") {
+    for (const block of blocks.slice(1, 4)) {
+      if (block.type !== "p") break;
+      intro.push(block);
+    }
+  }
   return (
     <div className="flow gutter">
       {blocks.map((b, i) => {
+        if (i > 0 && i <= intro.length) return null;
         switch (b.type) {
           case "h2": return <h2 key={i} id={b.text === "Individual Guidance" ? "encounters" : undefined}>{b.text}</h2>;
           case "h3": return <h3 key={i}>{b.text}</h3>;
@@ -189,7 +203,7 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
                 {b.caption && <figcaption>{b.caption}</figcaption>}
               </figure>
             );
-          case "special": return <Special key={i} name={b.name} />;
+          case "special": return <Special key={i} name={b.name} intro={i === 0 ? intro : undefined} />;
         }
       })}
     </div>
