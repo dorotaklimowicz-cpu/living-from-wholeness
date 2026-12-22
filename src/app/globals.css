@@ -144,9 +144,18 @@ a { color: inherit; }
 
 .page-title { text-align: center; padding-block: clamp(2rem, 4vw, 3rem) 1rem; }
 .eyebrow { font-size: 0.74rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold-text); }
+.page-title h1, .welcome-text .line-big {
+  font-family: var(--font-lora), var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.22;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
 .page-title h1 {
-  font-family: var(--serif); font-weight: 300; color: var(--ink); line-height: 1.08;
-  font-size: clamp(2.475rem, 6.2vw, 4.2rem); margin-top: 0.9rem; text-wrap: balance;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  margin-top: 0.9rem;
+  color: var(--deep-teal);
 }
 .page-title .subtitle { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.3rem, 2.6vw, 1.7rem); color: var(--rose-ink); margin-top: 0.4rem; }
 .hero-caption { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.1rem; margin-top: .8rem; text-align: center; }
@@ -213,7 +222,7 @@ a { color: inherit; }
 }
 .welcome-copy p { text-wrap: pretty; }
 .welcome-copy p + p { margin-top: 1.125rem; }
-.welcome-text .line-big { font-family: var(--serif); font-weight: 400; color: var(--teal); font-size: clamp(2.5rem, 5vw, 3.4rem); line-height: 1; }
+.welcome-text .line-big { color: var(--teal); font-size: clamp(2.0625rem, 4.2vw, 2.8125rem); }
 .welcome-text p { margin-top: 1rem; font-family: var(--serif); font-style: italic; font-size: clamp(1.35rem, 2.6vw, 1.7rem); line-height: 1.4; color: var(--ink); }
 .home-intro { text-align: center; max-width: 40rem !important; margin-top: 3.5rem; }
 .home-intro > p:first-child { font-size: clamp(1.3rem, 2.5vw, 1.4375rem); line-height: 1.5; color: var(--teal); text-wrap: balance; }
@@ -428,7 +437,6 @@ body:has(.hero-band), body:has(.hero-home) {
   --gold-text: #67543c;
   color: var(--taupe);
 }
-.page-title h1 { color: var(--deep-teal); font-weight: 400; }
 .page-title .eyebrow {
   color: var(--rose-ink);
   font-weight: 500;
