@@ -163,7 +163,7 @@ a { color: inherit; }
 .flow > h2::after { content: ""; display: block; width: 2.5rem; height: 1px; background: var(--rose); margin: 1.1rem auto 0.6rem; }
 .flow > h3 { font-family: var(--serif); font-weight: 400; color: var(--ink); font-size: clamp(1.55rem, 3vw, 1.8rem); line-height: 1.25; margin-top: 2.5rem; text-align: center; text-wrap: balance; }
 .flow > .line {
-  font-family: var(--serif); font-style: italic; font-weight: 300; color: var(--ink);
+  font-family: var(--serif); font-style: italic; font-weight: 600; color: var(--rose-ink);
   font-size: clamp(1.45rem, 3vw, 1.85rem); line-height: 1.35; text-align: center; text-wrap: balance;
   margin-top: 2rem; margin-bottom: 0.8rem;
 }
@@ -476,10 +476,9 @@ body:has(.hero-band) .audio-card h2, .audio-card h2, .explore h2 { color: var(--
 .email-actions > *:hover { background: var(--deep-teal); color: white; }
 .email-options input { width: min(100%, 20rem); text-align: center; font-size: 1rem; user-select: all; }
 
-/* The three personal invitations on the welcome page. */
-.flow:has(> .welcome) > .line,
+/* Match the welcome invitation to the standalone lines. */
 .welcome-text .line-big + p {
-  font-weight: 500;
+  font-weight: 600;
   color: var(--rose-ink);
   text-wrap: balance;
 }
