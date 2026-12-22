@@ -109,10 +109,11 @@ a { color: inherit; }
 
 /* ---------- Hero ---------- */
 .hero-home { position: relative; isolation: isolate; min-height: min(80svh, 820px); display: grid; align-items: end; overflow: hidden; }
-.hero-home img { z-index: -2; object-fit: cover; }
-.hero-home::before {
-  content: ""; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(180deg, rgba(19,37,34,0) 18%, rgba(19,37,34,.52) 58%, rgba(19,37,34,.78) 100%);
+.hero-home img { z-index: -2; object-fit: cover; object-position: center bottom; }
+.hero-home-text { position: relative; }
+.hero-home-text::before {
+  content: ""; position: absolute; inset: -28% -50% -24%; z-index: -1;
+  background: radial-gradient(ellipse closest-side, #261912ad 0%, #26191299 56%, transparent 100%);
 }
 .hero-home-text { padding-block: 4rem max(5.5rem, 9svh); color: #fcf6f3; text-align: center; max-width: 46rem; margin-inline: auto; }
 .hero-home h1 {
@@ -124,11 +125,11 @@ a { color: inherit; }
 
 .hero-band { position: relative; height: 72vh; height: 72svh; overflow: hidden; }
 .hero-band img { object-fit: cover; object-position: 50% var(--focus-y, 50%); }
-/* Keep the blue along the lower edge of the Leadership photograph in view. */
-.hero-band:has(img[src*="golden-motion.jpg"]) { height: 62vh; height: 62svh; }
-.hero-band img[src*="golden-motion.jpg"] { object-position: center bottom; }
+/* Keep the shorter Leadership banner. */
+.hero-band:has(img[src*="wildflowers.jpg"]) { height: 62vh; height: 62svh; }
+.hero-band img[src*="wildflowers.jpg"] { object-position: center 60%; }
 @media (max-width: 700px) and (orientation: portrait) {
-  .hero-band:has(img[src*="golden-motion.jpg"]) { height: min(106vw, 60svh); }
+  .hero-band:has(img[src*="wildflowers.jpg"]) { height: min(106vw, 60svh); }
 }
 .hero-band img[src*="birds-at-dusk.jpg"] { --focus-y: 44%; --phone-x: 50%; }
 .hero-band img[src*="forest-light.jpg"] { --focus-y: 34%; --phone-x: 51%; }
@@ -184,7 +185,7 @@ a { color: inherit; }
 .flow > h3 { font-family: var(--serif); font-weight: 400; color: var(--ink); font-size: clamp(1.55rem, 3vw, 1.8rem); line-height: 1.25; margin-top: 2.5rem; text-align: center; text-wrap: balance; }
 .flow > .line {
   font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--rose-ink);
-  font-size: clamp(1.45rem, 3vw, 1.85rem); line-height: 1.35; text-align: center; text-wrap: balance;
+  font-size: clamp(1.25rem, 2.55vw, 1.55rem); line-height: 1.35; text-align: center; text-wrap: balance;
   margin-top: 2rem; margin-bottom: 0.8rem;
 }
 .flow > .line + .line { margin-top: 0.1rem; }
@@ -224,7 +225,7 @@ a { color: inherit; }
 .welcome-copy p { text-wrap: pretty; }
 .welcome-copy p + p { margin-top: 1.125rem; }
 .welcome-text .line-big { color: var(--teal); }
-.welcome-text p { margin-top: 1rem; font-family: var(--serif); font-style: italic; font-size: clamp(1.35rem, 2.6vw, 1.7rem); line-height: 1.4; color: var(--ink); }
+.welcome-text p { margin-top: 1rem; font-family: var(--serif); font-style: italic; font-size: clamp(1.2rem, 2.3vw, 1.45rem); line-height: 1.4; color: var(--ink); }
 .home-intro { text-align: center; max-width: 40rem !important; margin-top: 3.5rem; }
 .home-intro > p:first-child { font-size: clamp(1.3rem, 2.5vw, 1.4375rem); line-height: 1.5; color: var(--teal); text-wrap: balance; }
 .home-intro .meeting { font-family: var(--serif); font-style: italic; font-size: clamp(1.35rem, 2.85vw, 1.625rem); color: var(--ink); margin-top: 1.4rem; line-height: 1.35; }
