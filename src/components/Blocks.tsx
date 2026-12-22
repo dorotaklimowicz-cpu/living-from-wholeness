@@ -24,7 +24,7 @@ function Special({ name }: { name: string }) {
       );
 
     case "audio": {
-      const file = "the-warmth-of-the-cup.m4a";
+      const file = "the-warmth-of-the-cup-3.m4a";
       const hasAudio = fs.existsSync(path.join(process.cwd(), "public", "audio", file));
       return (
         <section className="audio-card" aria-labelledby="welcome-audio">
@@ -34,7 +34,7 @@ function Special({ name }: { name: string }) {
           {hasAudio ? (
             <audio controls preload="none" src={`/audio/${file}`} />
           ) : (
-            <div className="draft-slot"><span className="play-dot" aria-hidden="true" />The Warmth of the Cup · 1:41</div>
+            <div className="draft-slot"><span className="play-dot" aria-hidden="true" />The Warmth of the Cup · 1:27</div>
           )}
         </section>
       );
