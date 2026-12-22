@@ -21,6 +21,45 @@ const jost = Jost({
   display: "swap",
 });
 
+const playlist = [
+  {
+    "title": "Supra (Ascension & Transformation XXV)",
+    "url": "/audio/soundtrackish/01-supra-ascension-transformation-xxv.mp3"
+  },
+  {
+    "title": "Ancient Children",
+    "url": "/audio/soundtrackish/02-ancient-children.mp3"
+  },
+  {
+    "title": "After All Chips Fall",
+    "url": "/audio/soundtrackish/03-after-all-chips-fall.mp3"
+  },
+  {
+    "title": "Unscrupulous Geometries",
+    "url": "/audio/soundtrackish/04-unscrupulous-geometries.mp3"
+  },
+  {
+    "title": "Vimana Diaries",
+    "url": "/audio/soundtrackish/05-vimana-diaries.mp3"
+  },
+  {
+    "title": "Front Door",
+    "url": "/audio/soundtrackish/06-front-door.mp3"
+  },
+  {
+    "title": "Mad Light Three",
+    "url": "/audio/soundtrackish/07-mad-light-three.mp3"
+  },
+  {
+    "title": "Defying Empire (i)",
+    "url": "/audio/soundtrackish/08-defying-empire-i.mp3"
+  },
+  {
+    "title": "Serioustones",
+    "url": "/audio/soundtrackish/09-serioustones.mp3"
+  }
+];
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
@@ -42,7 +81,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main>{children}</main>
         <Footer />
-        {process.env.VERCEL_ENV !== "production" && <Music />}
+        <Music tracks={playlist} />
       </body>
     </html>
   );

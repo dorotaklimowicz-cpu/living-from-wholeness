@@ -13,3 +13,12 @@
 .panel select,.panel input,.panel label,.panel span {display:block; width:100%; margin-block:.45rem; accent-color:#85465b;}
 .panel select {padding:.45rem;border:1px solid #ddc5c8; border-radius:.4rem;}
 @media(max-width:360px){.bar button{padding-inline:.5rem;font-size:.875rem;}}
+
+.dock { max-width:calc(100vw - 2rem); color:var(--deep-teal); }
+.panel,.bar { background:var(--linen-soft,#fcf5f2); }
+.panel select { color:var(--deep-teal); font-size:1rem; }
+.panel input { min-height:2rem; accent-color:var(--teal); }
+.dock button:focus-visible { outline:2px solid var(--teal); outline-offset:2px; }
+@media(max-width:420px) {
+  .bar button { font-size:.91rem; padding-inline:.6rem; }
+}
