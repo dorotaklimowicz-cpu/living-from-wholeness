@@ -521,3 +521,28 @@ body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--indigo); }
   line-height: 1.4;
   letter-spacing: normal;
 }
+
+/* One shared gap around headings and standalone lines, even when adjacent. */
+[data-page="leadership"] + .flow {
+  --leadership-gap: 2rem;
+}
+[data-page="leadership"] + .flow > :is(h2, h3, .line) {
+  margin-block: var(--leadership-gap) 0;
+}
+[data-page="leadership"] + .flow > :is(h2, h3, .line) + * {
+  margin-top: var(--leadership-gap);
+}
+/* Keep the gold rule within the gap so it adds no height. */
+[data-page="leadership"] + .flow > h2 { position: relative; }
+[data-page="leadership"] + .flow > h2::after {
+  position: absolute;
+  inset-inline: 0;
+  top: calc(100% + var(--leadership-gap) / 2);
+  margin: 0 auto;
+}
+[data-page="leadership"] + .flow .contact-email {
+  font-family: var(--sans);
+  font-size: clamp(1.0625rem, .98rem + .25vw, 1.1875rem);
+  font-weight: 500;
+  line-height: 1.35;
+}
