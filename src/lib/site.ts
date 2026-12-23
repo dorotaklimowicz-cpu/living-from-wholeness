@@ -49,19 +49,3 @@ export const series = [
   { name: "Twelve encounters", price: "$2,400", text: "Two brief check-ins between each pair of sessions, one additional 30-minute conversation and a personal audio reflection to keep." },
 ];
 
-export const immersionRates = [
-  ["1 week", "$1,500", "$2,500"],
-  ["4 weeks", "$5,000", "$9,000"],
-  ["12 weeks", "$14,000", "$25,000"],
-  ["24 weeks", "$27,000", "$48,000"],
-];
-
-export const retreatPrices = {
-  columns: ["3 days / 2 nights", "4 days / 3 nights"],
-  rows: [
-    { size: "Private retreat — one guest", prices: ["$2,200", "$3,000"] },
-    { size: "Two guests", prices: ["$1,700 per person", "$2,300 per person"] },
-    { size: "Three guests", prices: ["$1,450 per person", "$1,950 per person"] },
-    { size: "Four guests", prices: ["$1,250 per person", "$1,700 per person"] },
-  ],
-};
