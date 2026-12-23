@@ -2,8 +2,8 @@
 title: Leadership from Wholeness
 subtitle: The Human Art of Conscious Leadership
 eyebrow: Leadership
-hero: golden-motion.jpg
-heroCaption: Golden light in motion
+hero: wildflowers.jpg
+heroCaption: Wildflowers silhouetted against shimmering turquoise water
 description: Personal guidance for leaders, entrepreneurs and small leadership teams with Dorota Klimowicz. Explore presence, discernment and business in service to life.
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: My Life, My Offering
 eyebrow: About Dorota
-hero: birds-at-dusk.jpg
-heroCaption: Nothing needs to be hurried.
+hero: sky-mirror.jpg
+heroCaption: Not everything needs to be understood to be welcomed.
 description: Meet Dorota Klimowicz, Integrative Life & Spiritual Guide, bringing lived experience in family, entrepreneurship, leadership and spiritual practice to individual guidance.
 ---
 
