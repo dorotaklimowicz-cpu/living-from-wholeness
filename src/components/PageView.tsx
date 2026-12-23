@@ -14,7 +14,7 @@ export default function PageView({ slug }: { slug: string }) {
           </div>
         </figure>
       )}
-      <div className="page-title gutter">
+      <div className="page-title gutter" data-page={slug}>
         {meta.eyebrow && <p className="eyebrow">{meta.eyebrow}</p>}
         <h1>{meta.title}</h1>
         {meta.subtitle && <p className="subtitle">{meta.subtitle}</p>}

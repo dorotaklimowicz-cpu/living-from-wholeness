@@ -580,3 +580,13 @@ body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--indigo); }
   letter-spacing: .055em;
   overflow-wrap: anywhere;
 }
+
+/* Read the three Creative Sanctuary invitations as one short passage. */
+.page-title[data-page="a-moment-with-dorota"] + .flow > p.line {
+  color: var(--rose-ink);
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+.page-title[data-page="a-moment-with-dorota"] + .flow > p.line + p.line {
+  margin-top: .375rem;
+}
