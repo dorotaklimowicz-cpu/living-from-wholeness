@@ -8,7 +8,7 @@ description: Individual life and spiritual guidance with Dorota Klimowicz, onlin
 
 {{home-welcome}}
 
-I offer life and spiritual guidance for those navigating change, rediscovering themselves or longing for greater joy, connection and meaning in their lives.
+I offer guidance for those navigating change, rediscovering themselves or longing for greater joy, connection and meaning in their lives.
 
 Together, we explore what matters to you, discover practical ways to meet the circumstances of your life and open to possibilities you may not yet have imagined.
 
