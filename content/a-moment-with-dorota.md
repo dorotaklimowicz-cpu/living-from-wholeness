@@ -23,9 +23,8 @@ Here you may encounter spoken word, poetry, guided contemplations, gentle breath
 
 There is no prescribed way to participate.
 
-Allow what speaks to you to become part of your own living experience.
+Allow what speaks to you to become part of your own living experience as you listen, breathe, dance, contemplate, write or rest.
 
-> Listen. Breathe. Dance. Contemplate. Write. Rest.
 > Receive what resonates. Leave what does not.
 > Make it your own.
 
