@@ -256,8 +256,7 @@ a { color: inherit; }
 .play-dot::after { content: ""; border-left: 9px solid var(--gold); border-top: 6px solid transparent; border-bottom: 6px solid transparent; margin-left: 3px; }
 
 /* Match the lake caption to player gap with the player to gallery gap. */
-.flow:has(> .welcome) > .figure:has(+ .audio-card) { margin-bottom: 0; }
-.flow:has(> .welcome) > .figure + .audio-card { margin-top: var(--home-section-gap); }
+.flow:has(> .welcome) > .audio-card { margin-top: var(--home-section-gap); }
 
 /* ---------- Explore ---------- */
 .explore { max-width: var(--wide) !important; margin-top: 0; }

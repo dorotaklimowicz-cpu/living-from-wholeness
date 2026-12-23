@@ -36,8 +36,6 @@ What would it feel like to receive the love that is already given?
 
 {{inquire}}
 
-![wide|The sky and water meet in effortless harmony.](lake-sky-reflection.jpg)
-
 {{audio}}
 
 {{explore}}

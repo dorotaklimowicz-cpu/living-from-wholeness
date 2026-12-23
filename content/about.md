@@ -105,14 +105,6 @@ It is an invitation to participate in life not solely through our accumulated kn
 > To create and co-create with life itself.
 > To celebrate the sacredness of existence in all its expressions.
 
-This is the ground upon which I walk.
-
-This is the ground from which I meet another human being.
-
-> And this is the offering.
-
-![Every doorway offers another way to meet life.](dorota-stone-doorway.jpg)
-
 ## The Roundness of My Life
 
 Living from wholeness is not a philosophy I reserve for particular moments of my day. It is how I participate in the entirety of my existence.
