@@ -2,7 +2,7 @@
 title: Living from Wholeness
 subtitle: The Art of Human Connection
 eyebrow: Beauty · Joy · Delight · Enchantment
-hero: wildflowers.jpg
+hero: golden-motion.jpg
 description: Individual life and spiritual guidance with Dorota Klimowicz, online and in Ontario, Canada. Navigate change, rediscover joy and explore meaningful connection.
 ---
 

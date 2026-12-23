@@ -1,8 +1,8 @@
 ---
 title: The Art of Accompaniment
 eyebrow: Working Together
-hero: sky-mirror.jpg
-heroCaption: Not everything needs to be understood to be welcomed.
+hero: birds-at-dusk.jpg
+heroCaption: Nothing needs to be hurried.
 description: Individual life and spiritual guidance, online and in person in Richmond Hill, Barrie and Muskoka Lakes. Explore sessions and ongoing accompaniment.
 ---
 
