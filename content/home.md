@@ -20,11 +20,7 @@ Perhaps you are rediscovering the pleasure of your own company, longing for deep
 
 Perhaps you are curious about the deeper nature of existence — about intuition, energy, consciousness and the extraordinary possibilities of being human. You may be wondering how these discoveries could enrich the way you love, relate, create and participate in everyday life.
 
-> Perhaps you simply wish to be met.
-
-I am Dorota, and my offering arises from a lifelong love of being human, a devotion to the wholeness of existence and a deep delight in human connection.
-
-> I welcome the fullness of who you are.
+I am Dorota, and my offering arises from a lifelong love of being human, a devotion to the wholeness of existence and a deep delight in human connection. I welcome the fullness of who you are.
 
 Even before we speak, before we know one another's stories, there is something we already share. The same life is breathing us both.
 
