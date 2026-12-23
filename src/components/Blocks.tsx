@@ -14,8 +14,7 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
         <>
           <section className="welcome" aria-labelledby="welcome-title">
             <div className="welcome-text">
-              <h2 className="line-big" id="welcome-title">Welcome.</h2>
-              <p>Whatever has brought you here, there is room for you.</p>
+              <h2 id="welcome-title">I welcome you — whatever has brought you here, there is room for you.</h2>
             </div>
             <div className="welcome-intro">
               <Photo src="welcome.jpg" alt="Dorota smiling outdoors" sizesAttr="(max-width: 428px) 56vw, (max-width: 736px) 240px, (max-width: 920px) 34vw, 300px" />
