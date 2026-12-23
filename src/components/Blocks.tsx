@@ -4,7 +4,7 @@ import path from "node:path";
 import Link from "next/link";
 import Image from "./SiteImage";
 import type { Block } from "@/lib/content";
-import { nav, series, immersionRates, retreatPrices, sessions, site } from "@/lib/site";
+import { nav, series, sessions, site } from "@/lib/site";
 import { Photo, isPortrait } from "./Photo";
 
 function Special({ name, intro }: { name: string; intro?: Block[] }) {
@@ -80,15 +80,6 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
         </div>
       </>;
 
-    case "immersions":
-      return <div className="table-wrap">
-        <table className="price-table immersion-table">
-          <caption>Totals in Canadian dollars</caption>
-          <thead><tr><th scope="col">Duration</th><th scope="col">Daily accompaniment</th><th scope="col">Deep private immersion</th></tr></thead>
-          <tbody>{immersionRates.map(([time, daily, deep]) => <tr key={time}><th scope="row">{time}</th><td>{daily}</td><td>{deep}</td></tr>)}</tbody>
-        </table>
-      </div>;
-
     case "inquire":
       return <div className="button-row"><Link className="button" href="/connect">Connect with Dorota</Link></div>;
 
@@ -106,29 +97,6 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
           </div>
           <p className="currency-note">Prices in Canadian dollars.</p>
         </>
-      );
-
-    case "retreat-prices":
-      return (
-        <div className="table-wrap">
-          <table className="price-table">
-            <caption className="sr-only">Retreat investment in Canadian dollars</caption>
-            <thead>
-              <tr><th scope="col">Retreat size</th>{retreatPrices.columns.map((c) => <th key={c} scope="col">{c}</th>)}</tr>
-            </thead>
-            <tbody>
-              {retreatPrices.rows.map((r) => (
-                <tr key={r.size}>
-                  <th scope="row">{r.size}</th>
-                  {r.prices.map((p, i) => {
-                    const [amount, ...rest] = p.split(" ");
-                    return <td key={i}>{amount}{rest.length > 0 && <small> {rest.join(" ")}</small>}</td>;
-                  })}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
       );
 
     case "retreat-interest":
