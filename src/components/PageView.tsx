@@ -12,7 +12,6 @@ export default function PageView({ slug }: { slug: string }) {
           <div className="hero-band">
             <FillPhoto src={meta.hero} alt="" priority />
           </div>
-          {meta.heroCaption && <figcaption className="hero-caption gutter">{meta.heroCaption}</figcaption>}
         </figure>
       )}
       <div className="page-title gutter" data-page={slug}>
