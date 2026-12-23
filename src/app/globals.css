@@ -514,7 +514,7 @@ body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--teal); }
   --section-gap: 1.25rem;
 }
 .page-title[data-page] { padding-block: var(--section-gap) 0; }
-.page-title[data-page] > h1 { margin-block: var(--section-gap); }
+.page-title[data-page] > h1 { margin-block: 0 var(--section-gap); }
 .page-title[data-page] > h1:has(+ .subtitle) { margin-bottom: 0; }
 .page-title[data-page] > .subtitle { margin-block: .4rem var(--section-gap); }
 .page-title[data-page] > .ornament { margin-block: 0; }
