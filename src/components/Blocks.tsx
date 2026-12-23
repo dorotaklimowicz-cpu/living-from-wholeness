@@ -2,7 +2,7 @@ import EmailOptions from "./EmailOptions";
 import fs from "node:fs";
 import path from "node:path";
 import Link from "next/link";
-import Image from "next/image";
+import Image from "./SiteImage";
 import type { Block } from "@/lib/content";
 import { nav, series, immersionRates, retreatPrices, sessions, site } from "@/lib/site";
 import { Photo, isPortrait } from "./Photo";
@@ -52,7 +52,7 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
             {nav.filter((n) => n.image).map((n) => (
               <Link key={n.href} href={n.href} className="explore-card">
                 <div className="frame">
-                  <Image src={`/images/${n.image}`} alt="" fill sizes="(max-width: 640px) 100vw, 340px" />
+                  <Image src={`/images/${n.image}`} alt="" fill sizes="(max-width: 607px) calc(100vw - 40px), (max-width: 1087px) calc(50vw - 33px), (max-width: 1256px) calc(25vw - 30px), 285px" />
                 </div>
                 <span className="label">{n.label}</span>
                 <span className="note">{n.note}</span>
