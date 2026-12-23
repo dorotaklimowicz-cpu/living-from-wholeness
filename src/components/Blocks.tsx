@@ -47,8 +47,7 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
 
     case "explore":
       return (
-        <section className="explore" aria-labelledby="explore-title">
-          <h2 id="explore-title">Explore</h2>
+        <section className="explore" aria-label="Website gallery">
           <div className="explore-grid">
             {nav.filter((n) => n.image).map((n) => (
               <Link key={n.href} href={n.href} className="explore-card">
