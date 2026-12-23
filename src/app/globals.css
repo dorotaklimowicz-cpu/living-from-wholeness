@@ -7,7 +7,7 @@
   --deep-teal: #364A34;
   --ivory: #FAF6ED;
   --page-linen: #FAF6ED;
-  --flax: #D8D9CC;
+  --flax: #D2D8C5;
   --rose-ink: #884E59;
   --linen: #DACBAD;
   --rose: #C49D9D;
@@ -18,7 +18,7 @@
   --gold-text: #715322;
   --linen-soft: #FAF6ED;
   --violet: #9C8BAF;
-  --lavender: color-mix(in srgb, var(--violet) 24%, var(--ivory));
+  --lavender: color-mix(in srgb, var(--violet) 36%, var(--ivory));
   --indigo: #614873;
 
   --serif: var(--font-lora), Georgia, serif;
@@ -143,14 +143,14 @@ a { color: inherit; }
   .hero-band img { object-position: var(--phone-x, 50%) 50%; }
 }
 
-.page-title { text-align: center; padding-block: clamp(2rem, 4vw, 3rem) .5rem; }
+.page-title { background: linear-gradient(#F4E5C9, transparent); text-align: center; padding-block: clamp(2rem, 4vw, 3rem) .5rem; }
 .page-title > .ornament { margin-block: 1.5rem .75rem; }
 .page-title + .flow { padding-top: .25rem; }
 .page-title + .flow > :first-child { margin-top: 1.125rem; }
 .eyebrow { font-size: 0.74rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold-text); }
 .page-title h1, .welcome-text .line-big {
   font-family: var(--serif);
-  font-size: clamp(1.625rem, 3.25vw, 2.1875rem);
+  font-size: clamp(1.5rem, 2.8vw, 1.875rem);
   font-style: italic;
   font-weight: 400;
   line-height: 1.22;
@@ -179,10 +179,10 @@ a { color: inherit; }
 .flow > p { margin-top: 1.125rem; text-wrap: pretty; }
 .flow > h2 {
   font-family: var(--serif); font-weight: 400; color: var(--ink); text-align: center;
-  font-size: clamp(2rem, 4.5vw, 2.8rem); line-height: 1.15; margin-top: clamp(3rem, 6vw, 4.75rem); text-wrap: balance;
+  font-size: clamp(1.375rem, 2.35vw, 1.625rem); line-height: 1.15; margin-top: clamp(3rem, 6vw, 4.75rem); text-wrap: balance;
 }
 .flow > h2::after { content: ""; display: block; width: 2.5rem; height: 1px; background: var(--rose); margin: 1.1rem auto 0.6rem; }
-.flow > h3 { font-family: var(--serif); font-weight: 400; color: var(--ink); font-size: clamp(1.55rem, 3vw, 1.8rem); line-height: 1.25; margin-top: 2.5rem; text-align: center; text-wrap: balance; }
+.flow > h3 { font-family: var(--serif); font-weight: 400; color: var(--ink); font-size: clamp(1.25rem, 2vw, 1.375rem); line-height: 1.25; margin-top: 2.5rem; text-align: center; text-wrap: balance; }
 .flow > .line {
   font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--rose-ink);
   font-size: clamp(1.25rem, 2.55vw, 1.55rem); line-height: 1.35; text-align: center; text-wrap: balance;
@@ -255,7 +255,7 @@ a { color: inherit; }
   max-width: 33rem; margin-top: 2rem; background: var(--lavender); border-radius: 4px;
   padding: clamp(1rem, 3vw, 1.5rem); text-align: center;
 }
-.audio-card h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.9rem, 4vw, 2.4rem); color: var(--ink); line-height: 1.15; margin-top: 0.6rem; }
+.audio-card h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.3125rem, 2.2vw, 1.5rem); color: var(--ink); line-height: 1.15; margin-top: 0.6rem; }
 .audio-card p { margin-top: .45rem; line-height: 1.45; text-wrap: balance; }
 .audio-card .eyebrow { margin-top: 0; }
 .audio-card audio { display: block; width: 100%; margin-top: .875rem; }
@@ -281,13 +281,13 @@ a { color: inherit; }
 }
 .explore-card img { object-fit: cover; transition: transform 1.2s ease; }
 .explore-card:hover img { transform: scale(1.035); }
-.explore-card .label { font-family: var(--serif); font-size: clamp(1.55rem, 2.6vw, 1.75rem); font-weight: 400; color: var(--ink); line-height: 1.2; }
+.explore-card .label { font-family: var(--serif); font-size: clamp(1.3125rem, 2.2vw, 1.5rem); font-weight: 400; color: var(--ink); line-height: 1.2; }
 .explore-card .note { font-size: .875rem; line-height: 1.5; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-text); }
 
 /* ---------- Sessions & prices ---------- */
 .sessions { max-width: var(--wide) !important; margin-top: 2.2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1.2rem; }
 .session { background: #fcf6f3; border: 1px solid var(--linen); border-radius: 4px; padding: 1.8rem 1.6rem; display: flex; flex-direction: column; gap: 0.7rem; }
-.session h3 { font-family: var(--serif); font-weight: 400; font-size: 1.65rem; color: var(--ink); line-height: 1.15; }
+.session h3 { font-family: var(--serif); font-weight: 400; font-size: 1.375rem; color: var(--ink); line-height: 1.15; }
 .session .meta { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; border-bottom: 1px solid var(--linen); padding-bottom: 0.7rem; font-variant-numeric: tabular-nums; }
 .session .meta span:first-child { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-text); }
 .session .price { font-family: var(--serif); font-size: 1.7rem; color: var(--ink); }
@@ -322,9 +322,9 @@ a { color: inherit; }
   border-top: 1px solid var(--linen);
   --phi: 1.618;
   --footer-type: clamp(1.0625rem, .98rem + .25vw, 1.1875rem);
-  --footer-subtitle: calc(var(--footer-type) * 1.272);
+  --footer-subtitle: calc(var(--footer-type) * 1.15);
   --footer-gap: calc(var(--footer-type) * var(--phi));
-  background: #E1E1D5;
+  background: #D5DDCC;
   text-align: center;
   padding-block: calc(var(--footer-gap) * var(--phi)) max(5.5rem, calc(4.5rem + env(safe-area-inset-bottom)));
 }
@@ -336,7 +336,7 @@ a { color: inherit; }
 }
 .footer-identity { font-family: var(--serif); line-height: 1.24; }
 .site-footer .f-practice {
-  font-size: calc(var(--footer-subtitle) * var(--phi));
+  font-size: clamp(1.5rem, 2.6vw, 1.8125rem);
   font-weight: 400;
   line-height: 1.12;
   color: var(--teal);
@@ -392,7 +392,7 @@ a { color: inherit; }
 }
 @media (max-width: 20rem) {
   .site-footer nav { grid-template-columns: 1fr; }
-  .site-footer .f-practice { font-size: 1.875rem; }
+  .site-footer .f-practice { font-size: 1.5rem; }
 }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
@@ -422,8 +422,15 @@ body {
   inset: 0 calc(50% - 50vw);
   z-index: -1;
   pointer-events: none;
-  background: linear-gradient(180deg, transparent, #EAE9DD 14%, #F3E8E3 85%, transparent);
+  background: linear-gradient(180deg, transparent, #DDE4D5 14%, #F1DED9 85%, transparent);
   clip-path: inset(0);
+}
+/* Translucent washes on the linen, clear of the photographs. */
+.flow:has(> .home-intro) {
+  background: linear-gradient(#F2DFBC, #F4E1D9);
+}
+.flow:has(> .welcome) {
+  background: linear-gradient(#F4E1D9, transparent min(48rem, 40%));
 }
 .flow:has(> .explore) { overflow-x: clip; }
 .flow > h2, .flow > h3, .session h3, .gift h3, .explore-card .note {
@@ -503,13 +510,13 @@ body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--indigo); }
 
 .explore .photography-credit {
   font-family: var(--serif);
-  font-style: normal;
+  font-style: italic;
   margin: clamp(2rem, 4vw, 3rem) auto 0;
   max-width: 30em;
   color: var(--teal);
   text-align: center;
   text-wrap: balance;
-  font-size: clamp(1.325rem, 1.1rem + .4vw, 1.5rem);
+  font-size: clamp(.9375rem, 1vw + .25rem, 1.0625rem);
   font-weight: 400;
   line-height: 1.4;
   letter-spacing: normal;
