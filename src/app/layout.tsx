@@ -16,7 +16,7 @@ const lora = Lora({
 
 const jost = Jost({
   subsets: ["latin", "latin-ext"],
-  weight: ["300", "400", "500"],
+  weight: ["300", "400", "500", "700"],
   variable: "--font-jost",
   display: "swap",
 });
