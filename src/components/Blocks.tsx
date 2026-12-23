@@ -167,7 +167,6 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
             return (
               <figure key={i} className={`figure${b.wide && !isPortrait(b.src) ? " wide" : ""}${isPortrait(b.src) ? " portrait" : ""}`}>
                 <Photo src={b.src} alt={b.caption} sizesAttr={b.wide ? "(max-width: 1100px) 100vw, 1024px" : undefined} />
-                {b.caption && <figcaption>{b.caption}</figcaption>}
               </figure>
             );
           case "special": return <Special key={i} name={b.name} intro={i === 0 ? intro : undefined} />;
