@@ -51,7 +51,7 @@ There is a place in us that remembers how to play, how to delight in the unexpec
 
 ![And perhaps celebration is one of the most natural expressions of our devotion to life itself.](love-club.webp)
 
-## Retreat Investment
+## Retreat Arrangements
 
 Hosted in my lakeside home in Muskoka, these intimate retreats for women welcome one to four guests.
 
@@ -59,15 +59,13 @@ Come on your own, with a friend, or with a small circle of women.
 
 The signature experience is four days and three nights, allowing two unhurried days to rest and simply be. A shorter weekend retreat is also available.
 
-{{retreat-prices}}
-
 Retreats are designed to include accommodation, nourishing meals, time in nature, personal and shared guidance, and contemplative and creative practices according to your interests.
 
 Specific inclusions, sleeping arrangements and dates are confirmed together before booking.
 
 Guests from further afield are welcome to inquire about a personalized or extended visit to Muskoka.
 
-All prices are in Canadian dollars. Any applicable taxes and final arrangements will be confirmed before booking.
+For availability, arrangements and retreat fees, I warmly invite you to connect with me. Fees are in Canadian dollars; any applicable taxes and final arrangements will be confirmed before booking.
 
 ## An Invitation
 

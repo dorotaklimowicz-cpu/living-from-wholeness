@@ -105,11 +105,11 @@ We meet for one 60-minute conversation each week. On each weekday, we also have 
 
 I reserve up to an hour for you each weekday. We can spend that hour together in conversation or use it in shorter exchanges throughout the day. Calls, reading, listening and responding all count towards that day's hour. This is the full time reserved for that day.
 
-{{immersions}}
-
 I accompany at most two people at a time across these two arrangements. If both places are filled, you are welcome to join the waiting list.
 
 We agree on response times and availability before we begin. These arrangements do not include round-the-clock access or crisis support.
+
+These arrangements are established through personal conversation, with consideration for the nature, rhythm and duration of our time together. Please contact me to explore the possibilities and associated fees.
 
 {{inquire}}
 
