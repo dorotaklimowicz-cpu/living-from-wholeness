@@ -69,7 +69,7 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
       return <div className="button-row"><Link className="button" href="/working-together#encounters">Explore encounters &amp; fees</Link></div>;
 
     case "first-encounter":
-      return <p className="line">{sessions[0].name} · {sessions[0].length} · {sessions[0].price} CAD</p>;
+      return <p className="line">{sessions[0].name} · <span className="encounter-fee">{sessions[0].length} · {sessions[0].price} CAD</span></p>;
 
     case "series":
       return <>
