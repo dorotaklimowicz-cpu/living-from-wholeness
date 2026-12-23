@@ -63,8 +63,6 @@ Beauty and joy are at the heart of this practice. They inform the way I welcome 
 
 > All of you is welcome.
 
-![wide|Even in darkness, light remains.](dusk-lake-dark.jpg)
-
 ## Who I Welcome
 
 You may be navigating a personal or professional transition, separation or divorce, discovering a new way of relating, learning to live independently, exploring a new vocation or reimagining how you wish to live.
@@ -86,8 +84,6 @@ You do not need to have a clearly defined problem or arrive with a particular go
 > The desire to live more fully is welcome.
 
 Your circumstances, struggles and uncertainties do not diminish the dignity of who you are.
-
-![Change can become a source of creative energy.](bonfire.jpg)
 
 ## The Human Dimension of Leadership
 
