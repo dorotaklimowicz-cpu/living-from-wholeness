@@ -43,7 +43,3 @@ It might be as simple as letting someone know what you love about them.
 {{audio}}
 
 ![Meet life at its living edge.](beach-between-posts.jpg)
-
-![wide|Life expresses itself in unexpected forms.](golden-motion.jpg)
-
-![The smallest details invite our attention.](white-berries.jpg)
