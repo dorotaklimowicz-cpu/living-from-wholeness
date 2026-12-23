@@ -49,8 +49,6 @@ A weekend, four days or a longer immersion may offer the opportunity to discover
 
 There is a place in us that remembers how to play, how to delight in the unexpected, how to fall in love with life all over again.
 
-![And perhaps celebration is one of the most natural expressions of our devotion to life itself.](love-club.webp)
-
 ## Retreat Arrangements
 
 Hosted in my lakeside home in Muskoka, these intimate retreats for women welcome one to four guests.
