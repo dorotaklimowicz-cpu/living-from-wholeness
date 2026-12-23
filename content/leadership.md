@@ -9,9 +9,7 @@ description: Personal guidance for leaders, entrepreneurs and small leadership t
 
 When so many people turn to you for direction, where do you go to be received?
 
-Perhaps you are carrying a decision that will touch the lives of people you care about. Perhaps the business you once dreamed of is flourishing, and you find yourself wondering what else life might be inviting you to create.
-
-> There is room here for the whole of you.
+Perhaps you are carrying a decision that will touch the lives of people you care about. Perhaps the business you once dreamed of is flourishing, and you find yourself wondering what else life might be inviting you to create. There is room here for the whole of you.
 
 Through decades of business ownership and leadership, I have known the pleasure of bringing an idea to life with others. I have also known the quiet hours after everyone has gone home, when the decision is still mine to make.
 
@@ -35,9 +33,7 @@ Imagine sitting across from someone whose words you find difficult to hear. You 
 
 Can you feel the movement of your breath and still hear the person speaking?
 
-In our time together, we slow down enough to explore moments like this. We become curious about the energy we bring into a room and how it changes as we listen. Sometimes a pause is enough to hear the question we had been too hurried to ask.
-
-> Life is already breathing us.
+In our time together, we slow down enough to explore moments like this. We become curious about the energy we bring into a room and how it changes as we listen. Sometimes a pause is enough to hear the question we had been too hurried to ask. Life is already breathing us.
 
 For me, there is a quiet intimacy in this recognition. I experience it as a meeting of the human heart with the heart of the universe. I welcome your own language for that mystery, including the questions you may have about it.
 
@@ -55,23 +51,17 @@ Consider the journey of a single promise made to a customer. Who was consulted b
 
 The way we lead lives in these details. It travels through the agreements we make, the way we share prosperity and the care we extend to the places and communities that sustain us.
 
-And there is the sheer delight of creating something beautiful together.
-
-> What would you love to create in service to life?
+And there is the sheer delight of creating something beautiful together. What would you love to create in service to life?
 
 ## Working Together
 
-I offer individual guidance for entrepreneurs, business owners and organizational leaders, as well as conversations with small leadership teams.
-
-### Individual guidance
-
-Bring a situation that is alive for you. Through conversation, silence and attention to what you feel in your body, we explore what you are sensing, what you might need to learn and how you wish to respond. In an ongoing engagement, we return to what happened when you took that next step.
+I offer individual guidance for entrepreneurs, business owners and organizational leaders, as well as conversations with small leadership teams. Bring a situation that is alive for you. Through conversation, silence and attention to what you feel in your body, we explore what you are sensing, what you might need to learn and how you wish to respond. In an ongoing engagement, we return to what happened when you took that next step.
 
 I meet you first as a whole human being. The same fees and choices of individual encounters, continuing conversations and private immersion apply here as in every other area of your life.
 
 {{guidance-link}}
 
-### Small leadership teams
+## Small Leadership Teams
 
 We begin with a question or decision you share. We make time for each person to speak and to hear what others are experiencing. Together we look for a practical next step and agree on how you will recognize its effects on the people involved.
 
