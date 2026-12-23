@@ -41,9 +41,7 @@ It is a way of receiving life, participating in its unfolding and offering ourse
 
 For a moment, feel the breath that is already moving through you. Where do you notice it most easily? In your chest, in your throat, in the soft movement of your belly? As you sit here, can you also feel the length of your spine, the space behind your eyes?
 
-You may feel very little. We can begin there, too.
-
-> Life is already breathing us.
+You may feel very little. We can begin there, too. Life is already breathing us.
 
 When I speak of feeling, I include the quiet awareness of being here, alive, in relationship with everything around us. As I feel my feet on the ground, I can hear the birds outside and the person beside me a little more fully.
 
@@ -75,11 +73,7 @@ You may bring a lifelong devotional practice or a quiet curiosity for which you 
 
 Perhaps your life is flourishing, and you simply feel drawn to explore its deeper possibilities.
 
-You do not need to have a clearly defined problem or arrive with a particular goal.
-
-> Curiosity is welcome.
-> Uncertainty is welcome.
-> The desire to live more fully is welcome.
+You do not need to have a clearly defined problem or arrive with a particular goal. Curiosity is welcome. Uncertainty is welcome. The desire to live more fully is welcome.
 
 Your circumstances, struggles and uncertainties do not diminish the dignity of who you are.
 
