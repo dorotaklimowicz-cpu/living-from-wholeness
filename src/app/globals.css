@@ -543,7 +543,7 @@ body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--indigo); }
   --title-gap: .75rem;
 }
 .page-title { padding-block: var(--section-gap) 0; }
-.page-title > :is(h1, .subtitle) { margin-block: var(--title-gap) 0; }
+.page-title > :is(h1, .subtitle) { margin-block: 0; }
 .page-title > .ornament { margin-block: 1rem; }
 .page-title + .flow { padding-top: 0; }
 .page-title + .flow > :first-child { margin-top: 0; }
@@ -561,7 +561,7 @@ body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--indigo); }
   top: calc(100% + var(--section-gap) / 2);
   margin: 0 auto;
 }
-.page-title + .flow .audio-card > h2,
+.flow .audio-card > .eyebrow + h2 { margin-top: 0; }
 .page-title + .flow .audio-card > h2 + p { margin-top: var(--title-gap); }
 .page-title + .flow :is(.gift, .session) { gap: var(--title-gap); }
 .page-title + .flow .contact-email {
@@ -571,7 +571,12 @@ body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--indigo); }
   line-height: 1.35;
 }
 
-/* One responsive size and ink for titles and subtitles across the inner pages. */
+/* One responsive size and ink for titles and subtitles on light surfaces. */
+.hero-home ~ .flow .welcome-text > :is(.line-big, p),
+.hero-home ~ .flow .home-intro > p,
+.hero-home ~ .flow > .line,
+.hero-home ~ .flow .audio-card > :is(.eyebrow, h2),
+.hero-home ~ .flow .explore-card > .label,
 .page-title > :is(.eyebrow, h1, .subtitle),
 .page-title + .flow > :is(h2, h3, .line),
 .page-title + .flow :is(.gift, .session) > h3,
@@ -585,18 +590,17 @@ body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--indigo); }
   overflow-wrap: anywhere;
 }
 
-/* Read the three Creative Sanctuary invitations as one short passage. */
-.page-title[data-page="a-moment-with-dorota"] + .flow > p.line {
-  color: var(--rose-ink);
-  font-size: 1.125rem;
-  line-height: 1.5;
+/* A sequence of invitations reads as a single stanza. */
+.flow > p.line + p.line,
+.page-title + .flow > p.line + p.line {
+  margin-top: 0;
 }
-.page-title[data-page="a-moment-with-dorota"] + .flow > p.line + p.line {
-  margin-top: .375rem;
+.flow > p.line {
+  line-height: 1.35;
 }
 
-/* One ink on the homepage, with light lettering over the photograph. */
-body:has(.hero-home) {
+/* Shared ink throughout the site, with light lettering on the hero photo. */
+body {
   --taupe: var(--deep-teal);
   --ink: var(--deep-teal);
   --teal: var(--deep-teal);
