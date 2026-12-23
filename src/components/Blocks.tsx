@@ -70,7 +70,6 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
 
     case "series":
       return <>
-        <p className="currency-note">All prices in Canadian dollars</p>
         <div className="sessions">
           {series.map(s => <article key={s.name} className="session">
             <h3>{s.name}</h3>
@@ -95,7 +94,6 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
               </article>
             ))}
           </div>
-          <p className="currency-note">Prices in Canadian dollars.</p>
         </>
       );
 
