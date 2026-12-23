@@ -32,9 +32,7 @@ Not every discovery requires words. Sometimes, in the simplicity of being togeth
 
 As our social, personal and even spiritual identities are held more lightly, we may discover a greater freedom to simply be.
 
-It is from this openness that new possibilities can emerge — in how we relate, love, create and participate in life.
-
-> This is the living alchemy of human connection.
+It is from this openness that new possibilities can emerge — in how we relate, love, create and participate in life. This is the living alchemy of human connection.
 
 ## The Nature of Our Encounters
 
@@ -53,9 +51,7 @@ Drawing upon my lifelong learning and lived experience, I may make available a r
 - Practical reflection on relationships, vocation, livelihood, creativity and the organization of everyday life.
 - Personalized mantras, poetic reflections or gentle invitations to explore new possibilities between our encounters.
 
-These resources are available whenever they resonate with you. They are invitations rather than requirements, symbolic reflections rather than predictions, and possibilities for discovery rather than prescriptions for how to live.
-
-> Your own discernment and inner guidance remain central.
+These resources are available whenever they resonate with you. They are invitations rather than requirements, symbolic reflections rather than predictions, and possibilities for discovery rather than prescriptions for how to live. Your own discernment and inner guidance remain central.
 
 ![A warm welcome to our shared humanity.](dorota-portrait-hand-on-heart.jpg)
 
@@ -75,13 +71,13 @@ Every encounter is an invitation to meet life from the wholeness already present
 
 You may be grieving a loss, learning to live on your own again or facing a decision that affects an entire team. You can bring all of it. I offer the same private rates whether we meet around your personal life, your work or both.
 
-{{sessions}}
-
 Individual sessions are offered online and in person in Richmond Hill, Barrie and Muskoka Lakes.
 
 Online appointments are available internationally, where appropriate.
 
 A single encounter may be enough. You are free to decide afterwards whether you would like to meet again.
+
+{{sessions}}
 
 ## A Continuing Conversation
 
