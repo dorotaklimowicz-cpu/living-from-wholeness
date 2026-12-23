@@ -8,7 +8,6 @@ export default function Footer() {
       <div className="footer-identity">
         <p className="f-practice">{site.practice}</p>
         <p className="f-tagline">{site.tagline}</p>
-        <p className="f-overflow">Receiving and giving from the overflow.</p>
       </div>
       <nav aria-label="Footer">
         {nav.map((item) => (

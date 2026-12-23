@@ -9,9 +9,7 @@ description: An evolving gallery of human connections across cultures, continent
 
 Throughout my life, I have had the privilege of encountering extraordinary human beings whose unique gifts illuminate different dimensions of existence.
 
-Artists, musicians, photographers, contemplatives, educators, architects, scientists, innovators, entrepreneurs and individuals devoted to the flourishing of life.
-
-> Each expresses something of the inexhaustible creativity of being human.
+Artists, musicians, photographers, contemplatives, educators, architects, scientists, innovators, entrepreneurs and individuals devoted to the flourishing of life. Each expresses something of the inexhaustible creativity of being human.
 
 I experience this constellation as an extended global family — human beings whose lives, gifts and creative expressions have touched my own.
 
@@ -25,8 +23,6 @@ What connects us is not a particular profession, philosophy or belief system, bu
 
 Sometimes a friend sends me a photograph of the view from her window. What touches me is that I get to see, for a moment, through her eyes. I wonder what I might notice on my next walk.
 
-This is how I experience the circulation of a gift.
-
-> May we continue to discover the countless ways in which beauty, love and creativity enter the world through each of us.
+This is how I experience the circulation of a gift. May we continue to discover the countless ways in which beauty, love and creativity enter the world through each of us.
 
 {{constellation}}

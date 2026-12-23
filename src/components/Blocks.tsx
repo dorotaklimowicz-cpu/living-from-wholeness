@@ -14,8 +14,7 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
         <>
           <section className="welcome" aria-labelledby="welcome-title">
             <div className="welcome-text">
-              <h2 className="line-big" id="welcome-title">Welcome.</h2>
-              <p>Whatever has brought you here, there is room for you.</p>
+              <h2 id="welcome-title">I welcome you — whatever has brought you here, there is room for you.</h2>
             </div>
             <div className="welcome-intro">
               <Photo src="welcome.jpg" alt="Dorota smiling outdoors" sizesAttr="(max-width: 428px) 56vw, (max-width: 736px) 240px, (max-width: 920px) 34vw, 300px" />
@@ -70,7 +69,6 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
 
     case "series":
       return <>
-        <p className="currency-note">All prices in Canadian dollars</p>
         <div className="sessions">
           {series.map(s => <article key={s.name} className="session">
             <h3>{s.name}</h3>
@@ -95,7 +93,6 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
               </article>
             ))}
           </div>
-          <p className="currency-note">Prices in Canadian dollars.</p>
         </>
       );
 
@@ -167,7 +164,6 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
             return (
               <figure key={i} className={`figure${b.wide && !isPortrait(b.src) ? " wide" : ""}${isPortrait(b.src) ? " portrait" : ""}`}>
                 <Photo src={b.src} alt={b.caption} sizesAttr={b.wide ? "(max-width: 1100px) 100vw, 1024px" : undefined} />
-                {b.caption && <figcaption>{b.caption}</figcaption>}
               </figure>
             );
           case "special": return <Special key={i} name={b.name} intro={i === 0 ? intro : undefined} />;

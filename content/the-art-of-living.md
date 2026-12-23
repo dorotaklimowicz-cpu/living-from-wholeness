@@ -21,8 +21,6 @@ Contemplation, meditation, yoga and breathwork. Music and dance. Creative writin
 
 Meaningful conversation and the beauty of silence. Laughter, solitude, bodily enjoyment and the simple delight of being alive.
 
-![wide|A space to arrive, just as you are.](garden-gate-night.jpg)
-
 For those who feel drawn to explore, there is also access to a rich constellation of ancient wisdom traditions and contemporary discoveries — the I Ching, astrology, numerology, tarot, sound practices, grounding practices and emerging wellbeing and longevity technologies.
 
 These are available as possibilities for exploration, reflection and enjoyment, never as requirements or prescriptions.
@@ -35,19 +33,9 @@ As your host and guide, I welcome you into my home, gently tend the space, make 
 
 These intimate retreats are available as private individual experiences or small gatherings of up to four guests, allowing for genuine human connection, personal spaciousness and the freedom to follow one's own rhythm.
 
-A weekend, four days or a longer immersion may offer the opportunity to discover what becomes possible when we give ourselves the spaciousness to simply live.
-
-> Nothing to prove.
-> Nothing to become.
-> Everything to participate in.
-
-> Welcome to the temple of life.
+A weekend, four days or a longer immersion may offer the opportunity to discover what becomes possible when we give ourselves the spaciousness to simply live. Nothing to prove, nothing to become, everything to participate in. Welcome to the temple of life. There is a place in us that remembers how to play, how to delight in the unexpected, how to fall in love with life all over again.
 
 ![wide|Life reflects the spaciousness we bring to it.](autumn-lake-reflection.jpg)
-
-## The Joy of Being Alive
-
-There is a place in us that remembers how to play, how to delight in the unexpected, how to fall in love with life all over again.
 
 ## Retreat Arrangements
 
