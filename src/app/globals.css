@@ -197,7 +197,7 @@ a { color: inherit; }
 .welcome {
   max-width: 55rem;
 }
-.welcome-text { text-align: center; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
+.home-intro > h2 { margin-top: 0.65rem; }
 .welcome-intro {
   display: grid;
   grid-template-columns: 34% minmax(0, 1fr);
@@ -215,7 +215,7 @@ a { color: inherit; }
 .welcome-copy p { text-wrap: pretty; }
 .welcome-copy p + p { margin-top: 1.125rem; }
 .home-intro { text-align: center; max-width: 40rem !important; margin-top: 3.5rem; }
-.home-intro > p:first-child, .welcome-text h2 { font-weight: 400; font-size: clamp(1.3rem, 2.5vw, 1.4375rem); line-height: 1.5; color: var(--teal); text-wrap: balance; }
+.home-intro > p:first-child, .home-intro > h2 { font-weight: 400; font-size: clamp(1.3rem, 2.5vw, 1.4375rem); line-height: 1.5; color: var(--teal); text-wrap: balance; }
 @media (max-width: 46rem) {
   .welcome { max-width: var(--measure); }
   .welcome-intro { grid-template-columns: 1fr; gap: 1.5rem; }
