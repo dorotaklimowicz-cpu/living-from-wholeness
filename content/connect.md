@@ -10,9 +10,7 @@ description: If something here speaks to you, I would be delighted to meet you.
 
 You may be writing about a change in your family, a question of leadership, a longing to deepen your spiritual life or a few quiet days in Muskoka.
 
-You do not need to arrive with a clearly defined intention or know precisely what you are looking for.
-
-> Sometimes a conversation is a beautiful beginning.
+You do not need to arrive with a clearly defined intention or know precisely what you are looking for. Sometimes a conversation is a beautiful beginning.
 
 ## A First Encounter
 
