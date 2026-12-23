@@ -13,13 +13,13 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
       return (
         <>
           <section className="welcome" aria-labelledby="welcome-title">
-            <div className="welcome-text">
-              <h2 id="welcome-title">I welcome you — whatever has brought you here, there is room for you.</h2>
-            </div>
             <div className="welcome-intro">
               <Photo src="welcome.jpg" alt="Dorota smiling outdoors" sizesAttr="(max-width: 428px) 56vw, (max-width: 736px) 240px, (max-width: 920px) 34vw, 300px" />
               <div className="welcome-copy">
                 {intro?.map((block, i) => block.type === "p" && <p key={i}>{block.text}</p>)}
+                <div className="button-row">
+                  <Link className="button" href="/working-together">Explore working together</Link>
+                </div>
               </div>
             </div>
           </section>

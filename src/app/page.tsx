@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { site } from "@/lib/site";
 import { loadPage } from "@/lib/content";
 import Blocks from "@/components/Blocks";
@@ -25,10 +24,8 @@ export default function Home() {
 
       <div className="flow gutter" style={{ paddingBottom: 0 }}>
         <div className="home-intro">
-          <p>Personal and spiritual guidance for the life you live at home, in your work and in relationship with others. We begin from wholeness. You are already part of the life that moves through each of us.</p>
-          <div className="button-row">
-            <Link className="button" href="/working-together">Explore working together</Link>
-          </div>
+          <p>We begin from wholeness. You are already part of the life that moves through each of us.</p>
+          <h2 id="welcome-title">Whatever has brought you here, I welcome you with all my heart.</h2>
         </div>
       </div>
 

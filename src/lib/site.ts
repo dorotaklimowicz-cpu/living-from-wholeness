@@ -1,6 +1,6 @@
 export const site = {
   name: "Dorota Klimowicz",
-  role: "Integrative Life & Spiritual Guide",
+  role: "Guidance in the Sacred Art of Living",
   practice: "Living from Wholeness",
   tagline: "The Art of Human Connection",
   email: "dorota@livingfromwholeness.ca",
