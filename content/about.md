@@ -56,13 +56,9 @@ Rather than accumulating methodologies, my interest has been in their living int
 
 These explorations are inseparable from my experiences as a mother, entrepreneur, business owner, organizational leader and woman continually discovering the possibilities of her own existence.
 
-> My life has been an ongoing apprenticeship in the art of being human.
-
 I have been guided throughout my life, and it is from this deeply lived place of receiving, integrating and participating that I extend guidance to others.
 
 I remain both a student and a guide, receptive to the wisdom that continues to reveal itself through life and through the uniqueness of every human encounter.
-
-> Receiving and giving from the overflow.
 
 ## The Ground Upon Which I Live
 
@@ -100,10 +96,7 @@ From this attunement arises a willingness to see beyond the familiar, to listen 
 
 It is an invitation to participate in life not solely through our accumulated knowledge or habitual ways of perceiving, but through intuition, receptivity, imagination and the living intelligence of existence itself.
 
-> To discover.
-> To receive.
-> To create and co-create with life itself.
-> To celebrate the sacredness of existence in all its expressions.
+I love to discover, to receive, to create and co-create with life itself, and to celebrate the sacredness of existence in all its expressions.
 
 ## The Roundness of My Life
 
@@ -135,15 +128,8 @@ There is an ongoing delight in discovering what becomes possible when we loosen 
 
 My life is not a finished creation. It is a living, unfolding participation in existence.
 
-> I am guided and guiding.
-> Receiving and giving.
-> Creating and co-creating.
-> Discovering and being discovered.
-
 This is the roundness of my life — the sacred and the ordinary, the practical and the mysterious, the intimate and the expansive, all belonging to one indivisible whole.
 
 It is from within this living experience that I extend my invitation to you.
-
-> Not to live as I live, but to discover the extraordinary possibilities inherent in your own existence.
 
 {{signature}}
