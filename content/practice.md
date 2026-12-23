@@ -61,8 +61,6 @@ Sometimes it begins simply with being heard.
 
 Beauty and joy are at the heart of this practice. They inform the way I welcome you, the spaces I create and the possibilities we explore together. They coexist with the full spectrum of human emotion, including grief, anger, uncertainty, tenderness and longing.
 
-> All of you is welcome.
-
 ## Who I Welcome
 
 You may be navigating a personal or professional transition, separation or divorce, discovering a new way of relating, learning to live independently, exploring a new vocation or reimagining how you wish to live.
