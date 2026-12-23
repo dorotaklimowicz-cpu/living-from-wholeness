@@ -1,24 +1,24 @@
 @import "tailwindcss";
 
-/* Dorota's palette, exactly as she specified it, plus two deeper tones for readable text. */
+/* Luminous Wholeness. Keep decorative colours separate from reading tones. */
 :root {
-  --sea-glass: #deece8;
-  --teal: #2d5556;
-  --deep-teal: #294648;
-  /* Cream and flax tints from ivory-rose.jpg (#f7eecc and #e3d2ad). */
-  --ivory: #f8efd9;
-  --page-linen: #fcf9f0;
-  --flax: #f8f2e6;
-  --rose-ink: #784f59;
-  --linen: #d5c39f;
-  --rose: #c89f9f;
-  --sage: #8d9780;
-  --gold: #b39a70;
-  --taupe: #625c52;
-
-  --ink: #3f3a33;        /* headings: taupe deepened for contrast */
-  --gold-text: #735e42;  /* antique gold, deep enough to read as small text */
-  --linen-soft: #faf5e9; /* a quieter band between ivory and linen */
+  --sea-glass: #dfe8db;
+  --teal: #4e5b45;
+  --deep-teal: #354739;
+  --ivory: #f7f2e8;
+  --page-linen: #fcfaf5;
+  --flax: #e1e8da;
+  --rose-ink: #854e55;
+  --linen: #d4cbb6;
+  --rose: #c49d94;
+  --sage: #a4ad96;
+  --gold: #c3a36b;
+  --taupe: #383630;
+  --ink: #383630;
+  --gold-text: #70552c;
+  --linen-soft: #f8f5ef;
+  --lavender: #eee9f2;
+  --indigo: #393c55;
 
   --serif: var(--font-lora), Georgia, serif;
   --sans: var(--font-jost), "Jost", "Helvetica Neue", Arial, sans-serif;
@@ -61,7 +61,7 @@ a { color: inherit; }
 .site-header { padding-block: 1.75rem 0; text-align: center; border-bottom: 1px solid color-mix(in srgb, var(--linen) 70%, transparent); }
 .wordmark { display: inline-flex; flex-direction: column; align-items: center; gap: 0.4rem; text-decoration: none; }
 .wordmark-name {
-  font-family: var(--serif); font-weight: 500; color: #583e46;
+  font-family: var(--serif); font-weight: 500; color: var(--deep-teal);
   font-size: clamp(1.25rem, 5.6vw, 1.875rem); line-height: 1.2;
   letter-spacing: .23em; padding-left: .23em; text-transform: uppercase;
 }
@@ -170,7 +170,7 @@ a { color: inherit; }
   content: ""; position: absolute; inset: 0 auto 0 0; width: 20px;
   border: 1px solid #ad7781; border-radius: 50%; background: #c89f9f24;
 }
-.ornament span::after { left: 10px; border-color: #57928b; background: #83aaa624; }
+.ornament span::after { left: 10px; border-color: #818e6c; background: #a4ad9633; }
 
 /* ---------- Flowing content ---------- */
 .flow { display: flex; flex-direction: column; align-items: center; padding-block: 1.5rem 5rem; }
@@ -251,7 +251,7 @@ a { color: inherit; }
 /* ---------- Audio ---------- */
 .audio-card {
   border-block: 1px solid var(--linen);
-  max-width: 33rem; margin-top: 2rem; background: var(--linen-soft); border-radius: 4px;
+  max-width: 33rem; margin-top: 2rem; background: var(--lavender); border-radius: 4px;
   padding: clamp(1rem, 3vw, 1.5rem); text-align: center;
 }
 .audio-card h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.9rem, 4vw, 2.4rem); color: var(--ink); line-height: 1.15; margin-top: 0.6rem; }
@@ -323,7 +323,7 @@ a { color: inherit; }
   --footer-type: clamp(1.0625rem, .98rem + .25vw, 1.1875rem);
   --footer-subtitle: calc(var(--footer-type) * 1.272);
   --footer-gap: calc(var(--footer-type) * var(--phi));
-  background: var(--linen-soft);
+  background: #e8ecdf;
   text-align: center;
   padding-block: calc(var(--footer-gap) * var(--phi)) max(5.5rem, calc(4.5rem + env(safe-area-inset-bottom)));
 }
@@ -421,7 +421,7 @@ body {
   inset: 0 calc(50% - 50vw);
   z-index: -1;
   pointer-events: none;
-  background: linear-gradient(180deg, transparent, #f8f1e4 14%, #faf5e8 85%, transparent);
+  background: linear-gradient(180deg, transparent, #edf1e6 14%, #f7f2e8 85%, transparent);
   clip-path: inset(0);
 }
 .flow:has(> .explore) { overflow-x: clip; }
@@ -430,14 +430,6 @@ body {
   color: var(--rose-ink);
 }
 
-/* Teal headings, rose personal lines and charcoal text on natural linen. */
-body:has(.hero-band), body:has(.hero-home) {
-  --ink: #583e46;
-  --taupe: #393f3c;
-  --rose-ink: #794858;
-  --gold-text: #67543c;
-  color: var(--taupe);
-}
 .page-title .eyebrow {
   color: var(--rose-ink);
   font-weight: 500;
@@ -470,10 +462,10 @@ body:has(.hero-band) :is(.signature, .audio-card h2) {
 }
 
 
-/* Blue-green headings on warm linen, with rose retained for personal lines. */
-.flow > h2, .flow > h3, .session h3, .gift h3, .explore-card .note,
-body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--teal); }
-.flow > h2::after { background: #83aaa6; }
+/* Olive headings and a quieter indigo for spoken word. */
+.flow > h2, .flow > h3, .session h3, .gift h3, .explore-card .note { color: var(--teal); }
+body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--indigo); }
+.flow > h2::after { background: var(--gold); }
 .explore-card .label { color: var(--deep-teal); }
 .email-options { text-align: center; }
 .email-options summary { cursor: pointer; width: fit-content; max-width: 100%; margin-inline: auto; list-style: none; }
