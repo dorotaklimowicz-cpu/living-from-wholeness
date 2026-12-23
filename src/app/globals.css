@@ -555,3 +555,17 @@ body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--indigo); }
   font-weight: 500;
   line-height: 1.35;
 }
+
+/* One responsive size and ink for titles and subtitles across the inner pages. */
+.page-title > :is(.eyebrow, h1, .subtitle),
+.page-title + .flow > :is(h2, h3, .line),
+.page-title + .flow :is(.gift, .session) > h3,
+.page-title + .flow .audio-card > :is(.eyebrow, h2) {
+  font-size: clamp(1.25rem, 1.15rem + .45vw, 1.4375rem);
+  color: var(--deep-teal);
+}
+.page-title > .eyebrow,
+.page-title + .flow .audio-card > .eyebrow {
+  letter-spacing: .055em;
+  overflow-wrap: anywhere;
+}
