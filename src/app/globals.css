@@ -257,7 +257,7 @@ a { color: inherit; }
 
 /* Match the lake caption to player gap with the player to gallery gap. */
 .flow:has(> .welcome) > .figure:has(+ .audio-card) { margin-bottom: 0; }
-.flow:has(> .welcome) > .figure + .audio-card { margin-top: var(--home-section-gap); }
+.flow:has(> .welcome) > .audio-card { margin-top: var(--home-section-gap); }
 
 /* ---------- Explore ---------- */
 .explore { max-width: var(--wide) !important; margin-top: 0; }
