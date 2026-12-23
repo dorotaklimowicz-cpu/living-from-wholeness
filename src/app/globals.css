@@ -538,3 +538,7 @@ body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--teal); }
 .page-title[data-page="a-moment-with-dorota"] + .flow > .audio-card + .figure {
   margin-top: var(--section-gap);
 }
+
+.page-title[data-page="connect"] + .flow > .contact-block + p:has(+ .signature) {
+  text-align: center;
+}
