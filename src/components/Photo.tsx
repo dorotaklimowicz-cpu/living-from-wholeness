@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "./SiteImage";
 import sizes from "@/lib/image-sizes.json";
 
 export const dims = sizes as unknown as Record<string, [number, number]>;
@@ -15,6 +15,8 @@ export function Photo({ src, alt, sizesAttr, priority, className }: {
       width={w}
       height={h}
       sizes={sizesAttr ?? "(max-width: 700px) 100vw, 640px"}
+      loading={priority ? undefined : "eager"}
+      fetchPriority={priority ? "high" : "low"}
       priority={priority}
       className={className}
     />

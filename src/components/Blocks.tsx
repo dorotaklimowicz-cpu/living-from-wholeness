@@ -2,7 +2,7 @@ import EmailOptions from "./EmailOptions";
 import fs from "node:fs";
 import path from "node:path";
 import Link from "next/link";
-import Image from "next/image";
+import Image from "./SiteImage";
 import type { Block } from "@/lib/content";
 import { nav, series, immersionRates, retreatPrices, sessions, site } from "@/lib/site";
 import { Photo, isPortrait } from "./Photo";
@@ -47,13 +47,12 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
 
     case "explore":
       return (
-        <section className="explore" aria-labelledby="explore-title">
-          <h2 id="explore-title">Explore</h2>
+        <section className="explore" aria-label="Website gallery">
           <div className="explore-grid">
             {nav.filter((n) => n.image).map((n) => (
               <Link key={n.href} href={n.href} className="explore-card">
                 <div className="frame">
-                  <Image src={`/images/${n.image}`} alt="" fill sizes="(max-width: 640px) 100vw, 340px" />
+                  <Image src={`/images/${n.image}`} alt="" fill sizes="(max-width: 607px) calc(100vw - 40px), (max-width: 1087px) calc(50vw - 33px), (max-width: 1256px) calc(25vw - 30px), 285px" />
                 </div>
                 <span className="label">{n.label}</span>
                 <span className="note">{n.note}</span>
@@ -67,7 +66,7 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
       return <div className="button-row"><Link className="button" href="/working-together#encounters">Explore encounters &amp; fees</Link></div>;
 
     case "first-encounter":
-      return <p className="line">{sessions[0].name} · {sessions[0].length} · {sessions[0].price} CAD</p>;
+      return <p className="line">{sessions[0].name} · {sessions[0].length} · <span className="price">{sessions[0].price}</span> CAD</p>;
 
     case "series":
       return <>

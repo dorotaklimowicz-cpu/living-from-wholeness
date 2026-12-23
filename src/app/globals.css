@@ -2,6 +2,8 @@
 
 /* Dorota's palette, exactly as she specified it, plus two deeper tones for readable text. */
 :root {
+  --page-heading-size: clamp(2rem, 1.65rem + 1.8vw, 2.8125rem);
+  --home-section-gap: clamp(2.5rem, 4vw, 3.5rem);
   --sea-glass: #deece8;
   --teal: #2d5556;
   --deep-teal: #294648;
@@ -145,7 +147,7 @@ a { color: inherit; }
 .eyebrow { font-size: 0.74rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold-text); }
 .page-title h1 {
   font-family: var(--serif); font-weight: 300; color: var(--ink); line-height: 1.08;
-  font-size: clamp(2.475rem, 6.2vw, 4.2rem); margin-top: 0.9rem; text-wrap: balance;
+  font-size: var(--page-heading-size); margin-top: 0.9rem; text-wrap: balance;
 }
 .page-title .subtitle { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.3rem, 2.6vw, 1.7rem); color: var(--rose-ink); margin-top: 0.4rem; }
 .hero-caption { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.1rem; margin-top: .8rem; text-align: center; }
@@ -166,7 +168,7 @@ a { color: inherit; }
 .flow > p { margin-top: 1.125rem; text-wrap: pretty; }
 .flow > h2 {
   font-family: var(--serif); font-weight: 300; color: var(--ink); text-align: center;
-  font-size: clamp(2rem, 4.5vw, 2.8rem); line-height: 1.15; margin-top: clamp(3rem, 6vw, 4.75rem); text-wrap: balance;
+  font-size: clamp(1.75rem, 1.5rem + 1.25vw, 2.375rem); line-height: 1.15; margin-top: clamp(3rem, 6vw, 4.75rem); text-wrap: balance;
 }
 .flow > h2::after { content: ""; display: block; width: 2.5rem; height: 1px; background: var(--rose); margin: 1.1rem auto 0.6rem; }
 .flow > h3 { font-family: var(--serif); font-weight: 400; color: var(--ink); font-size: clamp(1.55rem, 3vw, 1.8rem); line-height: 1.25; margin-top: 2.5rem; text-align: center; text-wrap: balance; }
@@ -191,9 +193,9 @@ a { color: inherit; }
 .signature small { display: block; font-family: var(--sans); font-style: normal; font-size: 0.85rem; letter-spacing: 0.05em; color: var(--taupe); margin-bottom: 0.2rem; }
 
 /* ---------- Home welcome ---------- */
+.flow:has(> .welcome) { padding-top: var(--home-section-gap); }
 .welcome {
   max-width: 55rem;
-  margin-top: clamp(2rem, 5vw, 4rem);
 }
 .welcome-text { text-align: center; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
 .welcome-intro {
@@ -212,7 +214,7 @@ a { color: inherit; }
 }
 .welcome-copy p { text-wrap: pretty; }
 .welcome-copy p + p { margin-top: 1.125rem; }
-.welcome-text .line-big { font-family: var(--serif); font-weight: 400; color: var(--teal); font-size: clamp(2.5rem, 5vw, 3.4rem); line-height: 1; }
+.welcome-text .line-big { font-family: var(--serif); font-weight: 400; color: var(--teal); font-size: var(--page-heading-size); line-height: 1; }
 .welcome-text p { margin-top: 1rem; font-family: var(--serif); font-style: italic; font-size: clamp(1.35rem, 2.6vw, 1.7rem); line-height: 1.4; color: var(--ink); }
 .home-intro { text-align: center; max-width: 40rem !important; margin-top: 3.5rem; }
 .home-intro > p:first-child { font-size: clamp(1.3rem, 2.5vw, 1.4375rem); line-height: 1.5; color: var(--teal); text-wrap: balance; }
@@ -253,17 +255,19 @@ a { color: inherit; }
 .play-dot { width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 1px solid var(--gold); display: inline-grid; place-items: center; flex: none; }
 .play-dot::after { content: ""; border-left: 9px solid var(--gold); border-top: 6px solid transparent; border-bottom: 6px solid transparent; margin-left: 3px; }
 
+/* Match the lake caption to player gap with the player to gallery gap. */
+.flow:has(> .welcome) > .figure:has(+ .audio-card) { margin-bottom: 0; }
+.flow:has(> .welcome) > .figure + .audio-card { margin-top: var(--home-section-gap); }
+
 /* ---------- Explore ---------- */
-.explore { max-width: var(--wide) !important; margin-top: 5rem; }
-.explore h2 { font-family: var(--serif); font-weight: 400; text-align: center; color: var(--ink); font-size: clamp(2rem, 4.5vw, 2.8rem); }
-.explore-grid { margin-top: 2.2rem; display: grid; grid-template-columns: 1fr; gap: 2.2rem 1.6rem; }
-.explore-card { text-decoration: none; display: flex; flex-direction: column; gap: .45rem; text-align: center; text-wrap: balance; }
-.explore-card .frame { margin-bottom: .55rem; position: relative; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 2px; background: var(--linen-soft); }
+.explore { max-width: var(--wide) !important; margin-top: 0; }
+.explore-grid { display: grid; grid-template-columns: 1fr; gap: 2.2rem 1.6rem; }
+.explore-card { text-decoration: none; display: flex; flex-direction: column; gap: 0; min-width: 0; text-align: center; text-wrap: balance; }
+.explore-card .frame { margin-bottom: .5rem; position: relative; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 2px; background: var(--linen-soft); }
 @media (min-width: 38rem) {
   .explore-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 68rem) {
-  .explore-card .label { min-height: 2.4em; display: grid; align-items: center; }
   .explore { max-width: 76rem !important; }
   .explore-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 3rem; }
 }
@@ -278,17 +282,30 @@ a { color: inherit; }
 .session h3 { font-family: var(--serif); font-weight: 400; font-size: 1.65rem; color: var(--ink); line-height: 1.15; }
 .session .meta { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; border-bottom: 1px solid var(--linen); padding-bottom: 0.7rem; font-variant-numeric: tabular-nums; }
 .session .meta span:first-child { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-text); }
-.session .price { font-family: var(--serif); font-size: 1.7rem; color: var(--ink); }
+.session .price, .price-table td, .flow .line .price {
+  font-family: var(--serif);
+  font-size: clamp(1.25rem, 1rem + 1vw, 1.5rem);
+  font-weight: 600;
+  font-style: normal;
+  color: var(--ink);
+  white-space: nowrap;
+}
 .session p { font-size: 1rem; line-height: 1.7; }
 .currency-note { font-size: 0.85rem !important; color: var(--gold-text); text-align: center; }
 
 .table-wrap { max-width: 44rem !important; margin-top: 2rem; overflow-x: auto; }
 .price-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; min-width: 30rem; }
 .price-table th, .price-table td { padding: 0.95rem 0.8rem; text-align: left; border-bottom: 1px solid var(--linen); vertical-align: top; }
-.price-table thead th { font-size: 0.74rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-text); font-weight: 400; }
+.price-table thead th {
+  font-family: var(--serif);
+  font-size: clamp(1.125rem, 1rem + .7vw, 1.35rem);
+  line-height: 1.25;
+  font-weight: 600;
+  color: var(--rose-ink);
+  text-wrap: balance;
+}
 .price-table tbody th { font-weight: 400; color: var(--ink); }
-.price-table td { font-family: var(--serif); font-size: 1.25rem; color: var(--ink); white-space: nowrap; }
-.price-table td small { font-family: var(--sans); font-size: 0.8rem; color: var(--taupe); }
+.price-table td small { font-weight: 400; font-family: var(--sans); font-size: 0.8rem; color: var(--taupe); }
 
 /* ---------- Constellation ---------- */
 .constellation { max-width: var(--wide) !important; margin-top: 3.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1.2rem; }
@@ -402,7 +419,7 @@ body {
 .flow > .explore {
   position: relative;
   isolation: isolate;
-  padding-block: clamp(2rem, 5vw, 4rem);
+  padding-block: var(--home-section-gap);
 }
 .flow > .explore::before {
   content: "";
@@ -413,7 +430,7 @@ body {
   background: linear-gradient(180deg, transparent, #ecdcba 14%, #f3e6c4 85%, transparent);
   clip-path: inset(0);
 }
-.flow:has(> .explore) { overflow-x: clip; }
+.flow:has(> .explore) { overflow-x: clip; padding-bottom: 0; }
 .flow > h2, .flow > h3, .session h3, .gift h3, .explore-card .note, .hero-caption {
   font-weight: 500;
   color: var(--rose-ink);
@@ -462,14 +479,14 @@ body:has(.hero-band) :is(.signature, .audio-card h2) {
 .figure figcaption, .hero-caption {
   color: var(--rose-ink);
   font-weight: 500;
-  font-size: clamp(1.375rem, 2.15vw, 1.625rem);
+  font-size: clamp(1rem, .95rem + .25vw, 1.125rem);
   line-height: 1.35;
   text-wrap: balance;
 }
 
 /* Blue-green headings on warm linen, with rose retained for personal lines. */
 .flow > h2, .flow > h3, .session h3, .gift h3, .explore-card .note,
-body:has(.hero-band) .audio-card h2, .audio-card h2, .explore h2 { color: var(--teal); }
+body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--teal); }
 .flow > h2::after { background: #83aaa6; }
 .explore-card .label { color: var(--deep-teal); }
 .email-options { text-align: center; }
@@ -494,13 +511,49 @@ body:has(.hero-band) .audio-card h2, .audio-card h2, .explore h2 { color: var(--
 #encounters { scroll-margin-top: 9rem; }
 .immersion-table { min-width: 0; table-layout: fixed; }
 .immersion-table caption { padding: 1rem 0; color: var(--ink); }
-.immersion-table thead th { text-transform: none; letter-spacing: normal; font-size: 1rem; line-height: 1.3; }
 .immersion-table th:first-child { width: 24%; }
 .immersion-table th { overflow-wrap: anywhere; }
 .immersion-table td, .immersion-table th { padding-inline: .35rem; }
 @media (max-width: 520px) {
-  .immersion-table thead th, .immersion-table tbody th { font-size: .9rem; }
+  .immersion-table tbody th { font-size: .9rem; }
   .immersion-table thead th { hyphens: auto; }
-  .immersion-table td { font-size: 1.1rem; }
+  .price-table:not(.immersion-table) { min-width: 0; table-layout: fixed; }
+  .price-table:not(.immersion-table) :is(th, td) { padding-inline: .25rem; }
+  .price-table:not(.immersion-table) tbody th { font-size: .95rem; }
+  .price-table td small { display: block; line-height: 1.25; white-space: normal; }
   .session .meta { flex-wrap: wrap; gap: .35rem; }
+}
+
+/* All inner pages. Count the space between neighbours just once. */
+.page-title[data-page], .page-title[data-page] + .flow {
+  --section-gap: 1.25rem;
+}
+.page-title[data-page] { padding-block: var(--section-gap) 0; }
+.page-title[data-page] > h1 { margin-block: 0 var(--section-gap); }
+.page-title[data-page] > h1:has(+ .subtitle) { margin-bottom: 0; }
+.page-title[data-page] > .subtitle { margin-block: .4rem var(--section-gap); }
+.page-title[data-page] > .ornament { margin-block: 0; }
+.page-title[data-page] + .flow { padding-top: 0; }
+.page-title[data-page] + .flow > :first-child,
+.page-title[data-page] + .flow > :is(.figure, h2, h3, .line),
+.page-title[data-page] + .flow > :is(.figure, h2, h3, .line) + * {
+  margin-block: var(--section-gap) 0;
+}
+.page-title[data-page] + .flow > .line + .line { margin-top: 0; }
+.page-title[data-page] + .flow > h2 { position: relative; }
+.page-title[data-page] + .flow > h2::after {
+  position: absolute;
+  top: calc(100% + var(--section-gap) / 2);
+  inset-inline: 0;
+  margin: 0 auto;
+}
+
+/* Match the space from the signature to the recording and from there to the beach. */
+.page-title[data-page="a-moment-with-dorota"] + .flow > .signature + .audio-card,
+.page-title[data-page="a-moment-with-dorota"] + .flow > .audio-card + .figure {
+  margin-top: var(--section-gap);
+}
+
+.page-title[data-page="connect"] + .flow > .contact-block + p:has(+ .signature) {
+  text-align: center;
 }
