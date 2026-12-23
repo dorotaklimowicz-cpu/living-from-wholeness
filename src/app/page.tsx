@@ -25,7 +25,7 @@ export default function Home() {
 
       <div className="flow gutter" style={{ paddingBottom: 0 }}>
         <div className="home-intro">
-          <p>Personal and spiritual guidance for the life you live at home, in your work and in relationship with others. We begin from wholeness. You are already part of the life that moves through each of us.</p>
+          <p>We begin from wholeness. You are already part of the life that moves through each of us.</p>
           <div className="button-row">
             <Link className="button" href="/working-together">Explore working together</Link>
           </div>
