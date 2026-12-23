@@ -214,11 +214,8 @@ a { color: inherit; }
 }
 .welcome-copy p { text-wrap: pretty; }
 .welcome-copy p + p { margin-top: 1.125rem; }
-.welcome-text .line-big { font-family: var(--serif); font-weight: 400; color: var(--teal); font-size: var(--page-heading-size); line-height: 1; }
-.welcome-text p { margin-top: 1rem; font-family: var(--serif); font-style: italic; font-size: clamp(1.35rem, 2.6vw, 1.7rem); line-height: 1.4; color: var(--ink); }
 .home-intro { text-align: center; max-width: 40rem !important; margin-top: 3.5rem; }
-.home-intro > p:first-child { font-size: clamp(1.3rem, 2.5vw, 1.4375rem); line-height: 1.5; color: var(--teal); text-wrap: balance; }
-.home-intro .meeting { font-family: var(--serif); font-style: italic; font-size: clamp(1.35rem, 2.85vw, 1.625rem); color: var(--ink); margin-top: 1.4rem; line-height: 1.35; }
+.home-intro > p:first-child, .welcome-text h2 { font-weight: 400; font-size: clamp(1.3rem, 2.5vw, 1.4375rem); line-height: 1.5; color: var(--teal); text-wrap: balance; }
 @media (max-width: 46rem) {
   .welcome { max-width: var(--measure); }
   .welcome-intro { grid-template-columns: 1fr; gap: 1.5rem; }
@@ -499,13 +496,6 @@ body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--teal); }
 .email-actions > * { border-radius: 2rem; padding: .6rem 1rem; min-height: 44px; cursor: pointer; color: var(--deep-teal); background: var(--sea-glass); font-size: 1rem; text-decoration: none; }
 .email-actions > *:hover { background: var(--deep-teal); color: white; }
 .email-options input { width: min(100%, 20rem); text-align: center; font-size: 1rem; user-select: all; }
-
-/* Match the welcome invitation to the standalone lines. */
-.welcome-text .line-big + p {
-  font-weight: 600;
-  color: var(--rose-ink);
-  text-wrap: balance;
-}
 
 #encounters { scroll-margin-top: 9rem; }
 .immersion-table { min-width: 0; table-layout: fixed; }
