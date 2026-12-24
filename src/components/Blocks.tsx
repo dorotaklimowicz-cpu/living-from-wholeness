@@ -129,8 +129,8 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
 <h2 id="delight-title">The Art of Being Delighted by Life</h2>
 <p className="wonder">What have you forgotten that you love?</p>
 <p>And there I was, a little girl in Poland, walking along the river, singing into the handle of my skipping rope. I thought I was imagining the year ahead. I had forgotten how much I loved to sing.</p>
-<div className="pair"><a href="/booklets/delighted.html" aria-label="Read my little book (20 pages)"><img src="/booklets/delighted.png" alt="" width="612" height="792"/>Read my little book</a><a href="/booklets/questions.html" aria-label="Explore the questions (16 pages)"><img src="/booklets/questions.png" alt="" width="612" height="792"/>Explore the questions</a></div>
-<p style={{fontSize:"0.9rem",margin:"-0.8rem auto 1.8rem",textAlign:"center"}}><a href="/booklets/questions.pdf" download="The_Art_of_Being_Delighted_by_Life_Guiding_Questions.pdf" style={{color:"var(--teal)",textDecoration:"underline",textUnderlineOffset:"4px"}}>Download the guiding questions to print</a></p>
+<div className="pair"><a href="/booklets/delighted.html" aria-label="Explore my booklet (20 pages)"><img src="/booklets/delighted.png" alt="" width="612" height="792"/>Explore my booklet</a><a href="/booklets/questions.html" aria-label="Explore the workbook (16 pages)"><img src="/booklets/questions.png" alt="" width="612" height="792"/>Explore the workbook</a></div>
+<p style={{fontSize:"0.9rem",margin:"-0.8rem auto 1.8rem",textAlign:"center"}}><a href="/booklets/questions.pdf" download="The_Art_of_Being_Delighted_by_Life_Guiding_Questions.pdf" style={{color:"var(--teal)",textDecoration:"underline",textUnderlineOffset:"4px"}}>Download the workbook to print</a></p>
 <p>Take a question for a walk. Or bring one with you when we meet. Perhaps we’ll find the first page of your own little book together.</p></section>);
     case "signature":
       return <p className="signature"><small>With love,</small>Dorota</p>;
