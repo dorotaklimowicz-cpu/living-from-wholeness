@@ -106,6 +106,7 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
             ["Photographic expression", "Images that invite us to see differently."],
             ["Music and sound", "Music that accompanies a moment of contemplation."],
             ["Artistic expression", "Art from those whose gifts I cherish."],
+            ["The Healing Arts", "Honouring the innate intelligence of life."],
             ["Wisdom and innovation", "Contemplatives, educators and innovators devoted to the flourishing of life."],
           ].map(([title, text]) => (
             <div key={title} className="gift">

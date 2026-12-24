@@ -9,7 +9,7 @@ description: An evolving gallery of human connections across cultures, continent
 
 Throughout my life, I have had the privilege of encountering extraordinary human beings whose unique gifts illuminate different dimensions of existence.
 
-Artists, musicians, photographers, contemplatives, educators, architects, scientists, innovators, entrepreneurs and individuals devoted to the flourishing of life. Each expresses something of the inexhaustible creativity of being human.
+Artists, musicians, photographers, contemplatives, practitioners of the healing arts, educators, architects, scientists, innovators, entrepreneurs and individuals devoted to the flourishing of life. Each expresses something of the inexhaustible creativity of being human.
 
 I experience this constellation as an extended global family — human beings whose lives, gifts and creative expressions have touched my own.
 
