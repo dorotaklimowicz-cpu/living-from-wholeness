@@ -27,7 +27,7 @@ Allow what speaks to you to become part of your own living experience as you lis
 
 ## A Moment to Receive
 
-Let your eyes rest on something beautiful nearby. Give yourself time to feel what happens as you look.
+Let your eyes rest on something beautiful nearby. Give yourself time to feel what happens as you look. Take a slow, deep breath in and let yourself receive all that beauty.
 
 As you breathe out, is there something you feel moved to offer back?
 
