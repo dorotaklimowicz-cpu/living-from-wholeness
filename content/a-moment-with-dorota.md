@@ -36,3 +36,5 @@ It might be as simple as letting someone know what you love about them.
 {{signature}}
 
 {{audio}}
+
+{{delight}}

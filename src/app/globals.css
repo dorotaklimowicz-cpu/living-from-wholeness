@@ -546,3 +546,13 @@ body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--teal); }
 .page-title[data-page="connect"] + .flow > .contact-block + p:has(+ .signature) {
   text-align: center;
 }
+
+.flow > .delight{margin-top:clamp(36px,5vw,64px);text-align:center;max-width:39rem;text-wrap:pretty}
+.delight h2{font:400 clamp(2rem,4vw,2.55rem)/1.09 var(--serif);color:var(--teal);text-wrap:balance}
+.delight .wonder{font:italic 400 clamp(1.45rem,3vw,1.75rem)/1.2 var(--serif);color:var(--rose-ink);margin:1.2rem auto}
+.delight .pair{display:flex;justify-content:center;gap:clamp(12px,6vw,62px);margin:2.1rem auto}
+.delight .pair a{width:min(47%,190px);color:var(--teal);font:italic 400 clamp(1.1rem,4.8vw,1.4rem)/1.25 var(--serif);text-underline-offset:6px;text-decoration:underline var(--gold) 1px}
+.delight img{width:92%;height:auto;display:block;margin:0 auto 1rem;box-shadow:0 5px 16px #634e2821}
+.delight a:hover img{box-shadow:0 5px 20px #634e2840}
+.delight .sunrise{width:60px;height:60px;margin:0 auto 18px;display:block}
+.delight p{margin-inline:auto;max-width:34rem;line-height:1.6}
