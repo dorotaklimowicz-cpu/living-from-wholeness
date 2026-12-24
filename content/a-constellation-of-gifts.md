@@ -23,6 +23,6 @@ What connects us is not a particular profession, philosophy or belief system, bu
 
 Sometimes a friend sends me a photograph of the view from her window. What touches me is that I get to see, for a moment, through her eyes. I wonder what I might notice on my next walk.
 
-This is how I experience the circulation of a gift. May we continue to discover the countless ways in which beauty, love and creativity enter the world through each of us.
+May we continue to discover the countless ways in which beauty, love and creativity enter the world through each of us.
 
 {{constellation}}
