@@ -129,7 +129,7 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
 <h2 id="delight-title">The Art of Being Delighted by Life</h2>
 <p className="wonder">What have you forgotten that you love?</p>
 <p>And there I was, a little girl in Poland, walking along the river, singing into the handle of my skipping rope. I thought I was imagining the year ahead. I had forgotten how much I loved to sing.</p>
-<div className="pair"><a href="/booklets/delighted.pdf" target="_blank" rel="noopener" aria-label="Read my little book (PDF, 20 pages)"><img src="/booklets/delighted.png" alt="" width="612" height="792"/>Read my little book</a><a href="/booklets/questions.pdf" target="_blank" rel="noopener" aria-label="Explore the questions (PDF, 16 pages)"><img src="/booklets/questions.png" alt="" width="612" height="792"/>Explore the questions</a></div>
+<div className="pair"><a href="/booklets/delighted.pdf" aria-label="Read my little book (PDF, 20 pages)"><img src="/booklets/delighted.png" alt="" width="612" height="792"/>Read my little book</a><a href="/booklets/questions.pdf" aria-label="Explore the questions (PDF, 16 pages)"><img src="/booklets/questions.png" alt="" width="612" height="792"/>Explore the questions</a></div>
 <p>Take a question for a walk. Or bring one with you when we meet. Perhaps we’ll find the first page of your own little book together.</p></section>);
     case "signature":
       return <p className="signature"><small>With love,</small>Dorota</p>;
