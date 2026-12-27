@@ -9,21 +9,15 @@ description: Words, poetry, music and contemplations, offered freely to accompan
 
 The words, poetry and contemplations offered here have been born in the crucible of my own life — through profound discoveries, intimate transformations and a deep devotion to life and the Divine.
 
-They are expressions of my heart and spirit, captured in words, sound and creative form.
-
 I offer them freely, to accompany you whenever you feel moved to receive them.
 
-Perhaps a single sentence will become your mantra for the day.
+Perhaps a sentence will become your mantra for the day, a poem will invite you into silence or a piece of music will move you to dance and remember the delight of being alive.
 
-Perhaps a poem will invite you into silence, a deeper breath or a new recognition.
+Here you may encounter spoken word, poetry, guided contemplations, gentle breathwork, music, movement and explorations inspired by ancient wisdom and divinatory traditions.
 
-Perhaps a piece of music will move you to dance, to feel, to remember the delight of being alive.
+There is no prescribed way to participate. Allow what speaks to you to become part of your own living experience as you listen, breathe, dance, contemplate, write or rest.
 
-Here you may encounter spoken word, poetry, guided contemplations, gentle breathwork, music, invitations into movement and explorations inspired by ancient wisdom and divinatory traditions.
-
-There is no prescribed way to participate.
-
-Allow what speaks to you to become part of your own living experience as you listen, breathe, dance, contemplate, write or rest. Receive what resonates. Leave what does not. Make it your own.
+Receive what resonates. Leave what does not. Make it your own.
 
 ## A Moment to Receive
 

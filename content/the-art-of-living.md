@@ -11,47 +11,31 @@ description: An invitation to rest, reconnect and rediscover the enchantment of 
 
 Nestled among the trees, ancient granite and waters of Muskoka, my lake home is a living sanctuary — a place where the sacred and the ordinary meet.
 
-Here, wholeness is not something we study or seek to achieve. It is something we are invited to live.
+There is no prescribed programme, no predetermined experience and nothing we need to accomplish. We allow our days to unfold in natural rhythms, remaining receptive to what brings us delight.
 
-There is no prescribed programme, no predetermined experience and nothing we need to accomplish. Instead, we allow our days to unfold in natural rhythms, remaining receptive to what life invites us into next.
-
-Sometimes it takes a little while to remember what we enjoy when the day is ours. We might begin over breakfast, listening for what would give us delight.
+Perhaps we begin over breakfast, listening for what we would enjoy that day.
 
 Contemplation, meditation, yoga and breathwork. Music and dance. Creative writing, journaling and poetry. Nourishing food prepared and enjoyed together. Walking among the trees, swimming in the lake, resting, gathering around the fire beneath the stars.
 
-Meaningful conversation and the beauty of silence. Laughter, solitude, bodily enjoyment and the simple delight of being alive.
+Meaningful conversation and the beauty of silence. Laughter, solitude and the simple delight of being alive.
 
-For those who feel drawn to explore, there is also access to a rich constellation of ancient wisdom traditions and contemporary discoveries — the I Ching, astrology, numerology, tarot, sound practices, grounding practices and emerging wellbeing and longevity technologies.
+For those who feel drawn to explore, ancient wisdom traditions and contemporary discoveries are also available — the I Ching, astrology, numerology, tarot, sound and grounding practices, and emerging wellbeing and longevity technologies. These are possibilities for exploration, never requirements or prescriptions.
 
-These are available as possibilities for exploration, reflection and enjoyment, never as requirements or prescriptions.
+As your host and guide, I welcome you into my home, gently tend the space and participate alongside you. Nature is our companion, and we are free to follow our own rhythm.
 
-Nature is our companion. The water, the trees, the ancient granite, the changing light and the presence of wildlife all participate in the experience.
-
-Whether you have already explored living from wholeness in individual encounters with me or are discovering this invitation for the first time, you are welcome to immerse yourself in the richness of life itself.
-
-As your host and guide, I welcome you into my home, gently tend the space, make these possibilities available and participate alongside you. I remain receptive to what unfolds, trusting the living intelligence of life and the guidance of the Divine.
-
-These intimate retreats are available as private individual experiences or small gatherings of up to four guests, allowing for genuine human connection, personal spaciousness and the freedom to follow one's own rhythm.
-
-A weekend, four days or a longer immersion may offer the opportunity to discover what becomes possible when we give ourselves the spaciousness to simply live. Nothing to prove, nothing to become, everything to participate in. Welcome to the temple of life. There is a place in us that remembers how to play, how to delight in the unexpected, how to fall in love with life all over again.
+There is a place in us that remembers how to play, how to delight in the unexpected, how to fall in love with life all over again. Nothing to prove, nothing to become, everything to participate in.
 
 ![wide|Life reflects the spaciousness we bring to it.](autumn-lake-reflection.jpg)
 
 ## Retreat Arrangements
 
-Hosted in my lakeside home in Muskoka, these intimate retreats for women welcome one to four guests.
+These intimate residential retreats for women welcome one to four guests. Come on your own, with a friend or with a small circle of women.
 
-Come on your own, with a friend, or with a small circle of women.
-
-The signature experience is four days and three nights, allowing two unhurried days to rest and simply be. A shorter weekend retreat is also available.
+The signature experience is four days and three nights, allowing two unhurried days to rest and simply be. A shorter weekend retreat is also available. Guests from further afield are welcome to inquire about a personalized or extended visit.
 
 Retreats are designed to include accommodation, nourishing meals, time in nature, personal and shared guidance, and contemplative and creative practices according to your interests.
 
-Specific inclusions, sleeping arrangements and dates are confirmed together before booking.
-
-Guests from further afield are welcome to inquire about a personalized or extended visit to Muskoka.
-
-For availability, arrangements and retreat fees, I warmly invite you to connect with me. Fees are in Canadian dollars; any applicable taxes and final arrangements will be confirmed before booking.
+Specific inclusions, sleeping arrangements, dates and fees are confirmed together before booking. Fees are in Canadian dollars, with any applicable taxes confirmed in advance.
 
 ## An Invitation
 
