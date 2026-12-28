@@ -18,11 +18,23 @@ There is room for laughter and tears, for honest conversation and the eloquence 
 
 For me, the beauty of our encounters lies not only in what happens while we are together, but in what begins to unfold in your life afterwards.
 
+{{columns}}
+
 ## The Nature of Our Encounters
 
 My approach is relational, intuitive, contemplative and practical. Our time together unfolds in response to who you are, what you bring and what is meaningful to you, rather than following a predetermined programme.
 
 We may begin with a moment of quiet, gentle breathing, a shared intention or simply a conversation.
+
+{{next-column}}
+
+## The Rhythm of Accompaniment
+
+Some encounters may be complete in themselves. Others may unfold into an ongoing relationship through a particular season of life.
+
+Together, we establish a rhythm that honours your circumstances, resources, preferences and capacity to participate. The intention is not to create dependence but to discover the resources and possibilities available within your own life.
+
+{{end-columns}}
 
 Drawing upon my lifelong learning and lived experience, I may make available a rich constellation of resources:
 
@@ -34,12 +46,6 @@ Drawing upon my lifelong learning and lived experience, I may make available a r
 - Personalized mantras, poetic reflections or gentle invitations to explore new possibilities between our encounters.
 
 These are invitations rather than requirements, symbolic reflections rather than predictions, and possibilities for discovery rather than prescriptions for how to live. Your own discernment and inner guidance remain central.
-
-## The Rhythm of Accompaniment
-
-Some encounters may be complete in themselves. Others may unfold into an ongoing relationship through a particular season of life.
-
-Together, we establish a rhythm that honours your circumstances, resources, preferences and capacity to participate. The intention is not to create dependence but to discover the resources and possibilities available within your own life.
 
 ## Individual Guidance
 
@@ -59,28 +65,38 @@ In a series, we reserve a regular time for you, with priority scheduling. Each e
 
 There are times when a great deal happens between one meeting and the next. I can walk alongside you through a period of change with more frequent contact, while your choices remain your own.
 
+{{columns}}
+
 ### Daily Accompaniment
 
 We meet for one 60-minute conversation each week. On each weekday, we also have up to 20 minutes for a short call, messages or voice notes.
+
+{{next-column}}
 
 ### Deep Private Immersion
 
 I reserve up to an hour for you each weekday. We can spend that hour together in conversation or use it in shorter exchanges throughout the day. Calls, reading, listening and responding all count towards the hour.
 
+{{end-columns}}
+
 I accompany at most two people at a time across these two arrangements. If both places are filled, you are welcome to join the waiting list.
 
 We agree in advance on availability, response times, duration and fees. These arrangements do not include round-the-clock access or crisis support. Please contact me to explore the possibilities.
 
-{{inquire}}
-
-## Time in Muskoka
+## An Invitation to Connect
 
 Private and intimate residential retreats are offered through The Art of Living in Muskoka.
 
-## Professional Orientation
+{{muskoka-link}}
+
+{{inquire}}
 
 Living from Wholeness is an independent, non-clinical practice offering personal guidance and spiritual accompaniment.
+
+{{orientation}}
 
 It is not psychotherapy, psychological assessment, medical treatment or a substitute for professional healthcare, nor does it provide regulated financial or legal advice.
 
 All practices are optional. No particular spiritual belief or religious affiliation is required. Your autonomy, dignity, discernment and freedom of choice are honoured throughout our encounters.
+
+{{end-orientation}}
