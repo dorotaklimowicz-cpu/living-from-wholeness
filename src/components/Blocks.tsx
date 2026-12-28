@@ -17,6 +17,7 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
               <Photo src="welcome.jpg" alt="Dorota smiling outdoors" sizesAttr="(max-width: 428px) 42vw, (max-width: 736px) 180px, (max-width: 920px) 25vw, 220px" />
               <div className="welcome-copy">
                 {intro?.map((block, i) => block.type === "p" && <p key={i}>{block.text}</p>)}
+                <h2 id="welcome-title">I welcome you with all my heart.</h2>
               </div>
             </div>
           </section>
