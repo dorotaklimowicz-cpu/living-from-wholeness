@@ -3,7 +3,7 @@
 /* Dorota's palette, exactly as she specified it, plus two deeper tones for readable text. */
 :root {
   --page-heading-size: clamp(2rem, 1.65rem + 1.8vw, 2.8125rem);
-  --home-section-gap: clamp(2.5rem, 4vw, 3.5rem);
+  --home-section-gap: clamp(1.5rem, 2.5vw, 2rem);
   --sea-glass: #deece8;
   --teal: #2d5556;
   --deep-teal: #294648;
@@ -156,11 +156,12 @@ a { color: inherit; }
 .ornament span::after { left: 10px; border-color: #57928b; background: #83aaa624; }
 
 /* ---------- Flowing content ---------- */
-.flow { display: flex; flex-direction: column; align-items: center; padding-block: 1.5rem 5rem; }
+.flow { display: flex; flex-direction: column; align-items: center; padding-block: 1.5rem 2.75rem; }
+.flow > p:not([class]), .flow > ul, .welcome-copy p, .reading-pair p { line-height: 1.6; }
 .flow > * { width: 100%; max-width: var(--measure); }
 /* Widen only reading paragraphs and lists, leaving feature blocks and headings alone. */
 .flow > p:not([class]), .flow > ul { max-width: 54rem; }
-.flow > p { margin-top: 1.125rem; text-wrap: pretty; }
+.flow > p { margin-top: .875rem; text-wrap: pretty; }
 .flow > h2 {
   font-family: var(--serif); font-weight: 300; color: var(--ink); text-align: center;
   font-size: clamp(1.75rem, 1.5rem + 1.25vw, 2.375rem); line-height: 1.15; margin-top: clamp(3rem, 6vw, 4.75rem); text-wrap: balance;
@@ -172,7 +173,7 @@ a { color: inherit; }
   margin-top: 2rem; margin-bottom: 0.8rem;
 }
 .flow > .line + .line { margin-top: 0.1rem; }
-.flow > ul { margin-top: 1.3rem; display: flex; flex-direction: column; gap: 0.7rem; }
+.flow > ul { margin-top: 1rem; display: flex; flex-direction: column; gap: .45rem; }
 .flow > ul li { padding-left: 1.6rem; position: relative; }
 .flow > ul li::before { content: ""; position: absolute; left: 0.2rem; top: 0.78em; width: 0.55rem; height: 1px; background: var(--gold); }
 
@@ -187,6 +188,8 @@ a { color: inherit; }
 .signature small { display: block; font-family: var(--sans); font-style: normal; font-size: 0.85rem; letter-spacing: 0.05em; color: var(--taupe); margin-bottom: 0.2rem; }
 
 /* ---------- Home welcome ---------- */
+.flow:has(> .home-intro) { padding-top: var(--home-section-gap); }
+.flow > .welcome + .ornament { margin-block: 1.5rem .5rem; }
 .flow:has(> .welcome) { padding-top: var(--home-section-gap); }
 .welcome {
   max-width: 55rem;
@@ -194,8 +197,8 @@ a { color: inherit; }
 .home-intro > h2 { margin-top: 0.65rem; }
 .welcome-intro {
   display: grid;
-  grid-template-columns: 34% minmax(0, 1fr);
-  gap: clamp(2rem, 5vw, 4rem);
+  grid-template-columns: 25% minmax(0, 1fr);
+  gap: clamp(1.5rem, 3.5vw, 3rem);
   align-items: center;
 }
 .welcome img {
@@ -207,12 +210,12 @@ a { color: inherit; }
   border-radius: 2px;
 }
 .welcome-copy p { text-wrap: pretty; }
-.welcome-copy p + p { margin-top: 1.125rem; }
-.home-intro { text-align: center; max-width: 40rem !important; margin-top: 3.5rem; }
+.welcome-copy p + p { margin-top: .875rem; }
+.home-intro { text-align: center; max-width: 40rem !important; margin-top: 0; }
 @media (max-width: 46rem) {
   .welcome { max-width: var(--measure); }
-  .welcome-intro { grid-template-columns: 1fr; gap: 1.5rem; }
-  .welcome img { width: min(56vw, 15rem); justify-self: center; }
+  .welcome-intro { grid-template-columns: 1fr; gap: 1rem; }
+  .welcome img { width: min(42vw, 11.25rem); justify-self: center; }
 }
 
 /* ---------- Buttons ---------- */
@@ -227,7 +230,7 @@ a { color: inherit; }
 .button:not(.light):hover { background: var(--deep-teal); color: var(--ivory); }
 .button.light { border-color: rgba(251,247,240,.85); color: #fcf6f3; }
 .button.light:hover { background: #fcf6f3; color: var(--ink); }
-.button-row { display: flex; justify-content: center; margin-top: 2.2rem; }
+.button-row { display: flex; justify-content: center; margin-top: 1.4rem; }
 
 /* ---------- Audio ---------- */
 .flow > .audio-card {
@@ -259,7 +262,7 @@ a { color: inherit; }
 
 /* ---------- Explore ---------- */
 .explore { max-width: var(--wide) !important; margin-top: 0; }
-.explore-grid { display: grid; grid-template-columns: 1fr; gap: 2.2rem 1.6rem; }
+.explore-grid { display: grid; grid-template-columns: 1fr; gap: 1.625rem 1.6rem; }
 .explore-card { text-decoration: none; display: flex; flex-direction: column; gap: 0; min-width: 0; text-align: center; text-wrap: balance; }
 .explore-card .frame { margin-bottom: .5rem; position: relative; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 2px; background: var(--linen-soft); }
 @media (min-width: 38rem) {
@@ -267,7 +270,7 @@ a { color: inherit; }
 }
 @media (min-width: 68rem) {
   .explore { max-width: 76rem !important; }
-  .explore-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 3rem; }
+  .explore-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 2rem; }
 }
 .explore-card img { object-fit: cover; transition: transform 1.2s ease; }
 .explore-card:hover img { transform: scale(1.035); }
@@ -305,7 +308,7 @@ a { color: inherit; }
 .price-table td small { font-weight: 400; font-family: var(--sans); font-size: 0.8rem; color: var(--taupe); }
 
 /* ---------- Constellation ---------- */
-.constellation { max-width: var(--wide) !important; margin-top: 3.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1.2rem; }
+.constellation { max-width: var(--wide) !important; margin-top: 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1.2rem; }
 .gift { border: 1px solid var(--linen); border-radius: 4px; padding: 1.6rem; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 0.7rem; background: #fcf6f3; }
 .gift .star { width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid var(--gold); display: grid; place-items: center; color: var(--gold); font-family: var(--serif); font-size: 1.3rem; }
 .gift h3 { font-family: var(--serif); font-weight: 400; font-size: 1.45rem; color: var(--ink); line-height: 1.2; }
@@ -529,7 +532,7 @@ body:has(.hero-band), body:has(.hero-home) {
 
 /* All inner pages. Count the space between neighbours just once. */
 .page-title[data-page], .page-title[data-page] + .flow {
-  --section-gap: 1.25rem;
+  --section-gap: 1rem;
 }
 .page-title[data-page] { padding-block: var(--section-gap) 0; }
 .page-title[data-page] > h1 { margin-block: 0 var(--section-gap); }
@@ -561,7 +564,7 @@ body:has(.hero-band), body:has(.hero-home) {
   text-align: center;
 }
 
-.flow > .delight{margin-top:clamp(36px,5vw,64px);text-align:center;max-width:39rem;text-wrap:pretty}
+.flow > .delight{margin-top:clamp(24px,3vw,40px);text-align:center;max-width:39rem;text-wrap:pretty}
 .delight h2{font:400 clamp(2rem,4vw,2.55rem)/1.09 var(--serif);color:var(--teal);text-wrap:balance}
 .delight .wonder{font:italic 400 clamp(1.45rem,3vw,1.75rem)/1.2 var(--serif);color:var(--rose-ink);margin:1.2rem auto}
 .delight .pair{display:flex;justify-content:center;gap:clamp(12px,6vw,62px);margin:2.1rem auto}
@@ -628,7 +631,7 @@ body:has(.hero-band) .signature,
   margin-top: var(--section-gap);
 }
 .reading-pair p { text-wrap: pretty; }
-.reading-pair p + p, .reading-pair + p { margin-top: 1.125rem; }
+.reading-pair p + p, .reading-pair + p { margin-top: .875rem; }
 .reading-pair h2 { text-align: center; line-height: 1.15; }
 .reading-pair h2::after {
   content: "";
