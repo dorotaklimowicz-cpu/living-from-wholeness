@@ -308,18 +308,44 @@ a { color: inherit; }
 .price-table td small { font-weight: 400; font-family: var(--sans); font-size: 0.8rem; color: var(--taupe); }
 
 /* ---------- Constellation ---------- */
-.constellation { max-width: var(--wide) !important; margin-top: 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1.2rem; }
-.gift { border: 1px solid var(--linen); border-radius: 4px; padding: 1.6rem; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 0.7rem; background: #fcf6f3; }
-.gift .star { width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid var(--gold); display: grid; place-items: center; color: var(--gold); font-family: var(--serif); font-size: 1.3rem; }
-.gift h3 { font-family: var(--serif); font-weight: 400; font-size: 1.45rem; color: var(--ink); line-height: 1.2; }
-.gift p { font-size: 0.92rem; line-height: 1.6; }
-.placeholder-tag { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-text); border: 1px dashed var(--gold); border-radius: 999px; padding: 0.2rem 0.7rem; }
-
-/* Keep all five gifts together on wider screens, with wrapping on smaller screens. */
-@media (min-width: 960px) {
-  .constellation { max-width: 76rem !important; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(0.75rem, 1.3vw, 1.2rem); }
-  .constellation .gift { min-width: 0; padding: 1.25rem clamp(0.65rem, 1.1vw, 1.2rem); }
-  .constellation .gift .placeholder-tag { max-width: 100%; padding-inline: 0.4rem; letter-spacing: 0.09em; }
+.flow > .constellation {
+  max-width: 65rem;
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .75rem;
+}
+.constellation .gift {
+  min-width: 0;
+  border: 1px solid color-mix(in srgb, var(--linen) 65%, transparent);
+  border-radius: 4px;
+  padding: .875rem .75rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .375rem;
+  background: #fffaf345;
+}
+.gift .star { color: var(--gold); font: 1rem/1 var(--serif); }
+.flow .gift h3 {
+  font-size: 1.3125rem;
+  font-weight: 400;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.gift p { font-size: .9375rem; line-height: 1.4; text-wrap: pretty; }
+.gift .placeholder-tag {
+  margin-top: auto;
+  padding-top: .25rem;
+  font-size: .6875rem;
+  line-height: 1.35;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--gold-text);
+}
+@media (min-width: 60rem) {
+  .flow > .constellation { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 
 /* ---------- Contact ---------- */
@@ -333,7 +359,7 @@ a { color: inherit; }
   border-top: 1px solid var(--linen);
   background: var(--linen-soft);
   text-align: center;
-  padding-block: 1rem max(.75rem, env(safe-area-inset-bottom, 0px));
+  padding-block: .625rem max(.375rem, env(safe-area-inset-bottom, 0px));
 }
 .footer-identity, .footer-contact {
   display: grid;
@@ -344,13 +370,13 @@ a { color: inherit; }
 }
 .footer-identity { font-family: var(--serif); }
 .site-footer .f-practice {
-  font-size: clamp(1.625rem, 2.2vw, 1.875rem);
+  font-size: 1.5rem;
   font-weight: 400;
   line-height: 1.12;
   color: var(--teal);
 }
 .site-footer .f-tagline {
-  font-size: 1.25rem;
+  font-size: 1.125rem;
   font-style: italic;
   font-weight: 500;
   color: var(--ink);
@@ -360,7 +386,7 @@ a { color: inherit; }
   justify-content: center;
   flex-wrap: wrap;
   column-gap: clamp(.85rem, 1.45vw, 1.75rem);
-  margin: .625rem auto;
+  margin: .25rem auto;
   border-block: 1px solid var(--linen);
 }
 .site-footer nav a {
@@ -399,9 +425,19 @@ a { color: inherit; }
   text-underline-offset: .22em;
 }
 .footer-menu { display: none; }
+@media (min-width: 40rem) {
+  .footer-identity, .footer-contact {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: center;
+    column-gap: .875rem;
+  }
+  .footer-contact .email-options { flex-basis: 100%; }
+}
 @media (max-width: 70rem) {
   .site-footer > nav { display: none; }
-  .footer-menu { display: block; margin-block: .625rem; }
+  .footer-menu { display: block; margin-block: .25rem; }
   .footer-menu summary {
     display: flex;
     align-items: center;
@@ -436,12 +472,12 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
 /* A fine woven background beneath the page content, clear of the photographs. */
-body, .site-footer, .audio-card, .session, .gift {
+body, .site-footer, .audio-card, .session {
   background-image: url("/linen-weave.png");
   background-blend-mode: overlay;
   background-size: 192px 192px;
 }
-.session, .gift { background-color: #fcf6e7; }
+.session { background-color: #fcf6e7; }
 body {
   background-image: url("/linen-weave.png"),
     repeating-linear-gradient(0deg, #525c5208 0 1px, transparent 1px 4px),
