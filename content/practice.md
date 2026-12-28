@@ -53,8 +53,4 @@ You do not need to have a clearly defined problem or arrive with a particular go
 
 I also welcome those navigating the responsibilities and creative possibilities of leadership. My experience in business and the cultivation of collaborative communities informs this dimension of my offering, which you can explore further on the Leadership page.
 
-In every dimension of our encounters, we begin from the recognition of wholeness.
-
-> We begin wherever you are.
-
 {{guidance-link}}
