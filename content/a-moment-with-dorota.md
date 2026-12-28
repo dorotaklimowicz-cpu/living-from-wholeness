@@ -4,16 +4,12 @@ subtitle: Expressions arising from the heart of living.
 eyebrow: The Creative Sanctuary
 hero: ivory-rose.jpg
 heroCaption: Beauty unfolds in its own time.
-description: Words, poetry, music and contemplations, offered freely to accompany you.
+description: Poetry and spoken word, offered freely to accompany you.
 ---
 
-The words, poetry and contemplations offered here have been born in the crucible of my own life — through profound discoveries, intimate transformations and a deep devotion to life and the Divine. I offer them freely, to accompany you whenever you feel moved to receive them. Perhaps a sentence will become your mantra for the day, a poem will invite you into silence or a piece of music will move you to dance and remember the delight of being alive. Here you may encounter spoken word, poetry, guided contemplations, gentle breathwork, music, movement and explorations inspired by ancient wisdom and divinatory traditions.
+The poetry and spoken word offered here were born in the crucible of my own life — through profound discoveries, intimate transformations and a deep devotion to life and the Divine. I offer them freely, to accompany you whenever you feel moved to receive them. Perhaps a sentence will become your mantra for the day, or a poem will invite you into silence.
 
-There is no prescribed way to participate. Allow what speaks to you to become part of your own living experience as you listen, breathe, dance, contemplate, write or rest. Receive what resonates. Leave what does not. Make it your own.
-
-## A Moment to Receive
-
-Let your eyes rest on something beautiful nearby. Give yourself time to feel what happens as you look. Take a slow, deep breath in and let yourself receive all that beauty. As you breathe out, is there something you feel moved to offer back? It might be as simple as letting someone know what you love about them.
+There is no prescribed way to participate. Allow what speaks to you to become part of your own living experience as you read, listen, contemplate, write or simply rest with it. Receive what resonates. Leave what does not. Make it your own.
 
 {{signature}}
 
