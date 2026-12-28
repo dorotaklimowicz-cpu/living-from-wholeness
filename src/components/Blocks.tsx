@@ -14,7 +14,7 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
         <>
           <section className="welcome" aria-labelledby="welcome-title">
             <div className="welcome-intro">
-              <Photo src="welcome.jpg" alt="Dorota smiling outdoors" sizesAttr="(max-width: 428px) 56vw, (max-width: 736px) 240px, (max-width: 920px) 34vw, 300px" />
+              <Photo src="welcome.jpg" alt="Dorota smiling outdoors" sizesAttr="(max-width: 428px) 42vw, (max-width: 736px) 180px, (max-width: 920px) 25vw, 220px" />
               <div className="welcome-copy">
                 {intro?.map((block, i) => block.type === "p" && <p key={i}>{block.text}</p>)}
                 <div className="button-row">
