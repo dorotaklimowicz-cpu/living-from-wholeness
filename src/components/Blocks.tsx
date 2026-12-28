@@ -64,34 +64,31 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
     case "first-encounter":
       return <p className="line">{sessions[0].name} · {sessions[0].length} · <span className="price">{sessions[0].price}</span> CAD</p>;
 
-    case "series":
-      return <>
-        <div className="sessions">
-          {series.map(s => <article key={s.name} className="session">
-            <h3>{s.name}</h3>
-            <div className="meta"><span>Total</span><span className="price">{s.price}</span></div>
-            <p>{s.text}</p>
-          </article>)}
-        </div>
-      </>;
-
     case "inquire":
       return <div className="button-row"><Link className="button" href="/connect">Connect with Dorota</Link></div>;
 
-    case "sessions":
+    case "series":
+    case "sessions": {
+      const individual = name === "sessions";
+      const offers = individual ? sessions : series;
       return (
-        <>
-          <div className="sessions">
-            {sessions.map((s) => (
-              <article key={s.name} className="session">
-                <h3>{s.name}</h3>
-                <div className="meta"><span>{s.length}</span><span className="price">{s.price}</span></div>
-                <p>{s.text}</p>
-              </article>
-            ))}
-          </div>
-        </>
+        <div className="fee-list">
+          {offers.map(offer => (
+            <details key={offer.name}>
+              <summary>
+                <span className="fee-name">{offer.name}</span>
+                <span className="fee-time">{"length" in offer ? String(offer.length) : "Total"}</span>
+                <span className="fee-amount">{offer.price} CAD</span>
+              </summary>
+              <p>{offer.text}</p>
+            </details>
+          ))}
+        </div>
       );
+    }
+
+    case "muskoka-link":
+      return <p className="muskoka-link"><Link href="/the-art-of-living">Time in Muskoka</Link></p>;
 
     case "retreat-interest":
       return <div className="contact-block"><EmailOptions retreat /></div>;
@@ -177,6 +174,19 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
   const rows = [];
   const marker = (b: Block, name: string) => b.type === "special" && b.name === name;
   for (let i = 0; i < blocks.length; i++) {
+    if (marker(blocks[i], "orientation")) {
+      const end = blocks.findIndex((b, n) => n > i && marker(b, "end-orientation"));
+      if (end > i) {
+        rows.push(
+          <details className="orientation" key={i}>
+            <summary>Professional Orientation</summary>
+            {rendered.slice(i + 1, end)}
+          </details>
+        );
+        i = end;
+        continue;
+      }
+    }
     if (marker(blocks[i], "columns")) {
       const split = blocks.findIndex((b, n) => n > i && marker(b, "next-column"));
       const end = blocks.findIndex((b, n) => n > i && marker(b, "end-columns"));
