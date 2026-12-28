@@ -17,6 +17,8 @@ Whether you are beginning your entrepreneurial journey or bringing decades of ex
 
 I also welcome the questions that arise beyond our work. How do we enjoy our families, nurture meaningful relationships and enjoy the fruits of what we have built, while honouring the responsibilities we carry?
 
+{{columns}}
+
 ## Listening with Our Whole Being
 
 Imagine sitting across from someone whose words you find difficult to hear. You feel your throat tighten. You are already preparing your reply.
@@ -25,11 +27,15 @@ Can you feel the movement of your breath and still hear the person speaking?
 
 In our time together, we slow down enough to explore moments like this. Sometimes a pause is enough to hear the question we had been too hurried to ask.
 
+{{next-column}}
+
 ## The Presence We Bring
 
 Before I say a word, people may already sense whether I have time to hear them. I think of this quality of presence as a frequency. Its resonance can be felt in the room, in who feels free to speak and in what we are willing to hear.
 
 For me, coherence begins when what I feel, what I say and what I do come into agreement. Sometimes that means going back to someone and saying, “I gave you an answer too quickly. May we look at this again?”
+
+{{end-columns}}
 
 ## Business in Service to Life
 
