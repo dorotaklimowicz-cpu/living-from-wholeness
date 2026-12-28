@@ -574,3 +574,8 @@ body:has(.hero-band) .signature,
   color: var(--teal);
   text-wrap: balance;
 }
+
+/* Give the longer homepage welcome a quieter scale. */
+.flow > .home-intro > :is(p, h2) {
+  font-size: calc(var(--page-heading-size) * .56);
+}
