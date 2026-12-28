@@ -62,7 +62,7 @@ a { color: inherit; }
 .site-header { padding-block: 1.75rem 0; text-align: center; border-bottom: 1px solid color-mix(in srgb, var(--linen) 70%, transparent); }
 .wordmark { display: inline-flex; flex-direction: column; align-items: center; gap: 0.4rem; text-decoration: none; }
 .wordmark-name {
-  font-family: var(--serif); font-weight: 500; color: #583e46;
+  font-family: var(--font-cinzel), var(--serif); font-weight: 500; color: #583e46;
   font-size: clamp(1.25rem, 5.6vw, 1.875rem); line-height: 1.2;
   letter-spacing: .23em; padding-left: .23em; text-transform: uppercase;
 }
@@ -72,7 +72,9 @@ a { color: inherit; }
   letter-spacing: .015em; color: var(--teal); text-wrap: balance;
 }
 @media (max-width: 420px) {
-  .wordmark-name { letter-spacing: .14em; padding-left: .14em; }
+}
+@media (max-width: 35rem) {
+  .wordmark-name { font-size: min(5.1vw, 1.6rem); letter-spacing: .14em; padding-left: .14em; }
 }
 
 .nav-desktop {
@@ -385,7 +387,7 @@ a { color: inherit; }
 }
 .footer-contact { font-size: 1.0625rem; }
 .footer-name {
-  font-family: var(--serif);
+  font-family: var(--font-cinzel), var(--serif);
   font-size: 1.25rem;
   font-weight: 500;
   color: var(--deep-teal);
