@@ -45,8 +45,6 @@ You may be experiencing loneliness within a relationship, a family or a busy pro
 
 You may bring a lifelong devotional practice or a quiet curiosity for which you have yet to find words. Perhaps your life is flourishing, and you simply feel drawn to explore its deeper possibilities.
 
-You do not need to have a clearly defined problem or arrive with a particular goal. Your circumstances, struggles and uncertainties do not diminish the dignity of who you are.
-
 {{end-columns}}
 
 ## The Human Dimension of Leadership
