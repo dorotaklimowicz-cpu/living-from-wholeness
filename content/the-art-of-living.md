@@ -9,6 +9,8 @@ description: An invitation to rest, reconnect and rediscover the enchantment of 
 
 > An invitation to rest, reconnect and rediscover the enchantment of ordinary life.
 
+{{columns}}
+
 Nestled among the trees, ancient granite and waters of Muskoka, my lake home is a living sanctuary — a place where the sacred and the ordinary meet.
 
 There is no prescribed programme, no predetermined experience and nothing we need to accomplish. We allow our days to unfold in natural rhythms, remaining receptive to what brings us delight.
@@ -19,13 +21,15 @@ Contemplation, meditation, yoga and breathwork. Music and dance. Creative writin
 
 Meaningful conversation and the beauty of silence. Laughter, solitude and the simple delight of being alive.
 
+{{next-column}}
+
 For those who feel drawn to explore, ancient wisdom traditions and contemporary discoveries are also available — the I Ching, astrology, numerology, tarot, sound and grounding practices, and emerging wellbeing and longevity technologies. These are possibilities for exploration, never requirements or prescriptions.
 
 As your host and guide, I welcome you into my home, gently tend the space and participate alongside you. Nature is our companion, and we are free to follow our own rhythm.
 
 There is a place in us that remembers how to play, how to delight in the unexpected, how to fall in love with life all over again. Nothing to prove, nothing to become, everything to participate in.
 
-![wide|Life reflects the spaciousness we bring to it.](autumn-lake-reflection.jpg)
+{{end-columns}}
 
 ## Retreat Arrangements
 
