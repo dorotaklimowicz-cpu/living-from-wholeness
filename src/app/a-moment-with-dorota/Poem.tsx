@@ -17,7 +17,9 @@ export default function Poem({ title, body }: { title: string; body: string }) {
         if (opening) heading.scrollIntoView({ block: "start" });
       }}>{title}</summary>
       <div className={styles.verse}>
-        {body.split("\n\n").map((stanza, index) => (
+        {body.split("\n\n").map((stanza, index) => stanza === "---" ? (
+          <hr key={index} />
+        ) : (
           <p key={index}>
             {stanza.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g).map((part, i) => {
               if (part.startsWith("**")) return <strong key={i}>{part.slice(2, -2)}</strong>;

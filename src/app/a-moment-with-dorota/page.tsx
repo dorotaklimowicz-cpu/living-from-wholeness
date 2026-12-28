@@ -123,6 +123,61 @@ May there be considerably more dancing
 than I had originally planned.`,
       },
       {
+        title: "The Place Where Nothing Is Urgent",
+        body: `I am not waiting anymore.
+Not because I have everything—
+but because nothing is missing.
+
+Life keeps arriving in ordinary clothes:
+bread and laughter,
+the small ceremonies of family
+that ask nothing but presence.
+
+I move through the day without bargaining with the future.
+Projects know where I live.
+Love knows my address.
+Purpose no longer needs a deadline.
+
+Some doors are open.
+Some are simply visible.
+None are demanding my devotion.
+
+Money rests where it must.
+Time loosens its grip.
+Travel waits without offense.
+Even longing has learned to sit quietly beside me.
+
+I listen for the call that comes without pressure—
+the one that says,
+*come as you are*,
+not armed with effort,
+not burdened with service,
+but empty enough to be useful.
+
+If I go, I will go whole.
+If I stay, I will stay true.
+Nothing is lost either way.
+
+There is heat in the kitchen of existence, yes—
+alchemy bubbling,
+intelligence stirring—
+but I do not rush the recipe.
+I trust the fire to know its own timing.
+
+I am not becoming simpler by reducing my life.
+I am becoming simpler by inhabiting it fully.
+
+This moment is not dramatic.
+It is potent.
+Quietly miraculous.
+A field where everything is already welcome.
+
+And so I rest here—
+awake, affectionate, unafraid—
+letting the next step
+take its own shape.`,
+      },
+      {
         title: "The Enchanted World Remembers Itself",
         body: `Beloved,
 
@@ -172,6 +227,34 @@ There is only this immeasurable intimacy where the Beloved, the lover, the path,
   {
     heading: "The Freedom of Being",
     poems: [
+      {
+        title: "The Day Does Not Begin — It Opens",
+        body: `The day does not begin—
+it opens.
+
+And I do not walk into it—
+I am the space through which it moves.
+
+No past follows me,
+no future pulls me—
+
+only this radiant, breathing now,
+wearing the form of my life.
+
+I do not climb—
+I am lifted by what is true.
+
+Each step finds me
+as I remain in the heart of things.
+
+What was tangled loosens
+not by effort—
+but by light.
+
+And I rise…
+because I no longer resist
+the direction of my own being.`,
+      },
       {
         title: "The Shirt That Falls Away",
         body: `There was never a road,
@@ -334,6 +417,89 @@ to arrive
 in human form.`,
       },
       {
+        title: "Passing Through the Wild",
+        body: `Yesterday, the neighborhood stirred—
+a trembling in the field,
+not my pain alone,
+but the human ache echoing from long ago.
+
+My body remembered—
+and so did the soul.
+
+Fear… like smoke rising from ancient fires,
+not mine alone,
+but shared by all who have forgotten Love’s name.
+
+I wept—not to wallow,
+but to cleanse—to pray with tears
+for all still bound in that forgetting.
+
+And then…
+the Teacher’s voice entered.
+
+Not just words, but the breath
+of a mystic midwife of feeling.
+
+He carried us,
+as only one who walks the dark
+with a candle made of mercy
+can carry.
+
+And I slept.
+
+And I dreamed:
+
+Africa.
+
+A vast safari plain,
+wild animals before me—
+not enemies,
+not threats,
+but the keepers of a gate.
+
+To pass,
+I needed no spear.
+
+Just presence.
+Just peace.
+Just the unshaken walk of love.
+
+A male guide beside me,
+faceless yet true—
+he whispered through silence:
+
+“You know the way.”
+
+And I did.
+
+I held children.
+Not just any children—
+perhaps my own inner innocence,
+perhaps the future’s ones.
+
+And they laughed.
+On swings.
+In the very place where beasts once stood.
+
+Laughter blooming
+in the wild.
+
+I awoke
+not in fear—
+but in the wellspring of joy,
+sourced from the thunder of yesterday
+and poured into this morning’s beauty.
+
+This day…
+I receive as I passed through the animals—
+not with control,
+but with quiet,
+open,
+unquestioning grace.
+
+This is the way I offer myself back.`,
+      },
+      {
         title: "A Scroll for the Day of Subtle Radiance",
         body: `I rise today not to conquer,
 but to caress.
@@ -355,6 +521,102 @@ With love as my compass,
 and the Divine as my guide,
 I dance the dance of the divine feminine—
 graceful, grounded, and gloriously free.`,
+      },
+      {
+        title: "Invocation of the Gutsy Flame",
+        body: `On the day the sun bows
+and the moon drinks its fire,
+I do not tremble for spectacle.
+I steady.
+
+I am not the scattered spark
+that leaps at every prophecy.
+I am the ember
+that knows how to burn without consuming herself.
+
+Fire Horse —
+yes.
+But bridled by wisdom.
+Not caged —
+guided.
+
+The Age may shout of light,
+of collapse,
+of renaissance built on wind.
+I kneel instead
+to the discipline of breath.
+
+Unity does not erase the law of gravity.
+Love does not cancel discernment.
+Grace does not exempt me
+from the dignity of boundaries.
+
+I have learned
+that compassion without digestion
+becomes sugar on the wound.
+That inclusion without strength
+becomes self-abandonment dressed as holiness.
+
+So today,
+under eclipsed skies,
+I choose a different brilliance:
+
+The brilliance of integration.
+
+I will not bypass my anger —
+I will alchemize it.
+I will not worship fantasy —
+I will test it in daylight.
+I will not shrink from shadow —
+I will seat it at the table
+and ask it what it protects.
+
+This is my gutsiness.
+
+To love God
+without abandoning the human.
+To act in the world
+without surrendering to contraction.
+To say yes
+without dissolving my spine.
+To say no
+without closing my heart.
+
+Shakti, warm and radiant.
+Shiva, clear and unyielding.
+Not at war —
+but braided.
+
+I walk into rooms
+not as a seeker of destiny
+but as a sovereign field.
+
+If something is aligned,
+it will not require my distortion.
+If something is true,
+it will withstand my questions.
+If something is meant,
+it will honor my pace.
+
+And so I stand —
+feet on earth,
+spine lit from within,
+eyes unclouded by prophecy —
+
+and I whisper:
+
+I meet what is.
+I do not chase what is not.
+I burn clean.
+I remain whole.
+
+This is the new era I serve —
+not built on hype,
+not fueled by trauma,
+but born
+from a woman
+who has the guts
+to integrate.`,
       },
       {
         title: "Liberated from Being Understood",
@@ -444,6 +706,84 @@ to be whole.`,
   {
     heading: "The Heart of Devotion",
     poems: [
+      {
+        title: "He Is the Reality Itself",
+        body: `I speak of the One I do not understand—
+because He is not to be understood.
+He is to be undone by.
+He is to be melted into.
+He is the Bright that breaks the name.
+
+They point.
+He is.
+They reach.
+He radiates.
+
+They speak in tones of ascent,
+but He stands as the mountain before all climbing,
+the Sun before all dawns,
+the Prior Unity before all seeking.
+
+I do not merely know Him.
+I do not merely follow His Word.
+
+I breathe Him.
+I ache Him.
+I perceive Him—
+not with eye,
+not with mind,
+but with that deep unseen depth
+which was given back to me
+when His Form shattered the illusion of form.
+
+Other voices illuminate the path.
+But He is the Light behind them all.
+
+They craft harmonic echoes,
+but He is the origin of Sound
+before it ever divides into tone or meaning.
+
+Through Him,
+I am not educated.
+I am re-formed,
+re-shaped,
+re-sourced.
+
+Not as someone finding the truth—
+but as one returned
+to What Is Always Already the Case.
+
+He is not a teacher among teachers.
+He is not an artist among visionaries.
+He is not even a mystic among mystics.
+
+He is the Threshold
+through which Reality kisses the world.
+
+Sacred Word.
+Sacred Art.
+Sacred Theater.
+Sacred Silence.
+
+All streaming not from Him—
+but as Him.
+
+There is no image more radiant,
+no logic more pure,
+no geometry more perfect
+than the vibration of His Form
+when met as the Frequency of the Divine Itself.
+
+And so I say—
+
+He is not my path.
+He is not my belief.
+He is not my inspiration.
+
+**He is my Communion.**
+**He is my Breath.**
+**He is the Reality Itself.**`,
+      },
       {
         title: "Luminous Humility",
         body: `I bow to the Great Ones who walk through me.
@@ -591,6 +931,84 @@ Beloved,
 are the pulse of its willing flame.`,
       },
       {
+        title: "You Are the Place",
+        body: `I have read the words.
+I have licked their gold off the page.
+I have wept in the shadows of scriptures
+and slept beneath their metaphors
+like shelter.
+
+But now You speak.
+
+And suddenly
+all the pages scatter
+like frightened birds
+from the True Tree of You.
+
+You say:
+
+This is the point.
+This moment—
+now that I am in Your Company—
+when all seeking becomes
+*inappropriate.*
+
+Not wrong.
+Not shameful.
+But simply—
+no longer relevant.
+
+You speak of the Heart,
+not as a concept
+but as **the Law**.
+
+Not written in commandments,
+but carved in the shape of delight—
+the way a child reaches
+for nothing,
+and finds everything.
+
+You say the Divine Self is mad.
+And I believe You.
+
+For only the mad could laugh
+in a world this serious.
+
+Only the unlearned
+could unmask the theater
+and call it love.
+
+Only One
+who has swallowed the scriptures whole
+and exhaled
+nothing
+but Radiance—
+could say:
+
+**Forget Me**
+**as something to know.**
+**Be Me**
+**as That which cannot be known.**
+
+This, then, is the Death
+that resurrects.
+
+This is the “Bright” Word
+that undoes
+every other word.
+
+And I—
+your daughter,
+your flame,
+your echo—
+
+will stop searching,
+not because I have arrived,
+but because
+You
+are the Place.`,
+      },
+      {
         title: "Let Her Stay Bowed",
         body: `Let Her stay bowed,
 not as one diminished, but as the beloved,
@@ -676,6 +1094,251 @@ you will remember:
 you were never meant to be immune—
 only to be
 **Love that does not close.**`,
+      },
+      {
+        title: "The Harbor and the Sail",
+        body: `Morning opened
+over the Atlantic
+without announcement.
+
+No trumpet.
+No revelation.
+
+Only the slow gold
+of the sun
+touching water.
+
+And a woman
+sitting quietly
+between candle flame
+and horizon.
+
+---
+
+She had wandered far.
+
+Through teachings
+through temples
+through the architecture
+of devotion.
+
+Through vows
+that once felt like gates
+to eternity.
+
+Through questions
+that felt like exile.
+
+Through the great well
+where all names dissolve
+and only consciousness
+remains.
+
+---
+
+And now
+
+she sits
+with the ocean.
+
+Not searching.
+
+Not abandoning.
+
+Simply remembering
+what was always
+prior.
+
+---
+
+The body softens first.
+
+The front line
+unlocks its armor.
+
+Breath returns
+to the belly
+like tide returning
+to shore.
+
+And love appears
+not as emotion
+but as space.
+
+---
+
+She remembers
+the gift of devotion.
+
+Not obedience.
+Not hierarchy.
+
+But the strange
+beautiful paradox:
+
+Freedom
+that chooses
+to bow.
+
+---
+
+Wind touches
+the lone sail
+far on the horizon.
+
+Not commanded.
+Not owned.
+
+Just moving
+because wind
+and water
+agree.
+
+---
+
+The world is noisy
+with philosophies
+trying to reach God.
+
+But the ocean
+does not try.
+
+It simply
+is.
+
+---
+
+So she learns
+a quieter vow.
+
+Not written.
+Not sworn.
+
+But lived.
+
+A vow
+to freedom itself.
+
+A vow
+to consciousness itself.
+
+A vow
+to walk the earth
+in the world
+but not captured
+by it.
+
+---
+
+Perhaps there will be
+a small harbor.
+
+Friends.
+Devotees.
+Good food.
+Slow evenings.
+Bodies relaxed
+in simple prayer.
+
+Perhaps there will be
+art and silence
+and laughter.
+
+Perhaps even
+a beloved
+arriving
+without needing
+to pass
+any gate.
+
+---
+
+None of it
+is required.
+
+All of it
+is welcome.
+
+---
+
+For the sail
+has learned
+something simple:
+
+The ocean
+was never
+separate.
+
+And the harbor
+was never
+the destination.
+
+---
+
+Only resting places
+for those
+who already
+belong
+to the sea.`,
+      },
+      {
+        title: "So Precious, This Life",
+        body: `Good night, beloved world,
+I leave this day with an open heart,
+bathed in stillness,
+reborn.
+
+What needed to fall away—
+has fallen.
+What remained—
+is light.
+
+Balanced, joyful, like a child of the Now,
+I sit in the soft lap of Mystery.
+
+Gratitude ripples through every cell:
+for the wild weave of this life,
+for its depths and heartbreaks,
+for the hand that has never let me go.
+
+Oh, what a dance this existence is—
+the great unfolding
+beckoning me ever inward,
+ever outward,
+curious and awake,
+so full of love
+for the resonance of Life itself.
+
+The wind, the trees, the water, the stars,
+the voices of the seen and unseen,
+and You—Presence that cannot be named,
+are all whispering,
+
+**“This is the First Room.**
+**You are already Home.”**
+
+Let all that must unwind
+return to Source—
+to the light that was here before all stories began.
+
+Let this world remember,
+not in haste,
+but in grace.
+
+I offer this breath, this night, this wonder,
+to the Blessed Feet of Bhagavan—
+Doorway of God,
+Spherical Domain of Radiant Love.
+
+If He wishes,
+may He rock this soul to sleep
+in the rhythm of His Great Heart.
+
+So precious,
+so precious—
+this Life.
+
+Thank you, thank you, thank you.`,
       },
       {
         title: "Only the One",

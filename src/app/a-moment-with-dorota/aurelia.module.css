@@ -61,3 +61,9 @@
   font: italic 500 1.2rem/1.25 var(--serif);
   cursor: pointer;
 }
+.verse hr {
+  width: 2.5rem;
+  border: 0;
+  border-top: 1px solid var(--linen);
+  margin: 1rem auto;
+}
