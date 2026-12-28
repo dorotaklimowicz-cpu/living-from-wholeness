@@ -33,18 +33,10 @@ There is a place in us that remembers how to play, how to delight in the unexpec
 
 ## Retreat Arrangements
 
-These intimate residential retreats for women welcome one to four guests. Come on your own, with a friend or with a small circle of women.
+These intimate residential retreats for women welcome one to four guests. Come on your own, with a friend or with a small circle of women. The signature experience is four days and three nights, allowing two unhurried days to rest and simply be. A shorter weekend retreat is also available. Guests from further afield are welcome to inquire about a personalized or extended visit.
 
-The signature experience is four days and three nights, allowing two unhurried days to rest and simply be. A shorter weekend retreat is also available. Guests from further afield are welcome to inquire about a personalized or extended visit.
+Retreats are designed to include accommodation, nourishing meals, time in nature, personal and shared guidance, and contemplative and creative practices according to your interests. Specific inclusions, sleeping arrangements, dates and fees are confirmed together before booking. Fees are in Canadian dollars, with any applicable taxes confirmed in advance.
 
-Retreats are designed to include accommodation, nourishing meals, time in nature, personal and shared guidance, and contemplative and creative practices according to your interests.
-
-Specific inclusions, sleeping arrangements, dates and fees are confirmed together before booking. Fees are in Canadian dollars, with any applicable taxes confirmed in advance.
-
-## An Invitation
-
-I look forward to welcoming the first guests in the spring of 2027.
-
-If this invitation speaks to you, I would be delighted to hear from you and explore the possibilities of sharing time together in Muskoka.
+I look forward to welcoming the first guests in the spring of 2027. If this invitation speaks to you, I would be delighted to hear from you and explore the possibilities of sharing time together in Muskoka.
 
 {{retreat-interest}}
