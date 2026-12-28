@@ -361,46 +361,13 @@ a { color: inherit; }
   text-align: center;
   padding-block: .625rem max(.375rem, env(safe-area-inset-bottom, 0px));
 }
-.footer-identity, .footer-contact {
+.footer-contact {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   justify-items: center;
   line-height: 1.22;
   text-wrap: balance;
 }
-.footer-identity { font-family: var(--serif); }
-.site-footer .f-practice {
-  font-size: 1.5rem;
-  font-weight: 400;
-  line-height: 1.12;
-  color: var(--teal);
-}
-.site-footer .f-tagline {
-  font-size: 1.125rem;
-  font-style: italic;
-  font-weight: 500;
-  color: var(--ink);
-}
-.site-footer nav {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  column-gap: clamp(.85rem, 1.45vw, 1.75rem);
-  margin: .25rem auto;
-  border-block: 1px solid var(--linen);
-}
-.site-footer nav a {
-  display: grid;
-  place-items: center;
-  min-height: 44px;
-  font-size: clamp(.9375rem, 1.16vw, 1rem);
-  line-height: 1.3;
-  color: var(--deep-teal);
-  text-decoration: none;
-  text-wrap: balance;
-  overflow-wrap: anywhere;
-}
-.site-footer nav a:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: .25em; }
 .footer-contact { font-size: 1.0625rem; }
 .footer-name {
   font-family: var(--serif);
@@ -424,9 +391,8 @@ a { color: inherit; }
   text-decoration: underline;
   text-underline-offset: .22em;
 }
-.footer-menu { display: none; }
 @media (min-width: 40rem) {
-  .footer-identity, .footer-contact {
+  .footer-contact {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
@@ -434,36 +400,6 @@ a { color: inherit; }
     column-gap: .875rem;
   }
   .footer-contact .email-options { flex-basis: 100%; }
-}
-@media (max-width: 70rem) {
-  .site-footer > nav { display: none; }
-  .footer-menu { display: block; margin-block: .25rem; }
-  .footer-menu summary {
-    display: flex;
-    align-items: center;
-    gap: .625rem;
-    width: fit-content;
-    margin-inline: auto;
-    min-height: 44px;
-    padding-inline: 1.25rem;
-    border-radius: 999px;
-    border: 1px solid var(--linen);
-    background: var(--flax);
-    font-size: .875rem;
-    letter-spacing: .14em;
-    text-transform: uppercase;
-    color: var(--deep-teal);
-    cursor: pointer;
-    list-style: none;
-  }
-  .footer-menu summary::-webkit-details-marker { display: none; }
-  .footer-menu summary::after { content: "⌄"; }
-  .footer-menu[open] summary::after { transform: rotate(180deg); }
-  .footer-menu nav {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
-    max-width: 36rem;
-  }
 }
 @media (max-width: 56rem) {
   .site-footer { padding-bottom: calc(4.25rem + env(safe-area-inset-bottom, 0px)); }
@@ -610,7 +546,7 @@ body:has(.hero-band), body:has(.hero-home) {
 .delight .sunrise{width:60px;height:60px;margin:0 auto 18px;display:block}
 .delight p{margin-inline:auto;max-width:34rem;line-height:1.6}
 
-/* Rose text shares the introductory italic face in bold. */
+/* Rose titles and subtitles use regular italics. */
 .flow :is(h2, h3),
 .flow > .line,
 .price-table thead th,
@@ -622,7 +558,7 @@ body:has(.hero-band) .signature,
 .delight .wonder {
   font-family: var(--serif);
   font-style: italic;
-  font-weight: 700;
+  font-weight: 400;
   color: var(--rose-ink);
 }
 .flow :is(h2, h3) {
