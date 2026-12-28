@@ -51,14 +51,8 @@ I offer individual guidance for entrepreneurs, business owners and organizationa
 
 The same fees and choices of individual encounters, continuing conversations and private immersion apply here as in every other area of your life.
 
-{{guidance-link}}
-
 ## Small Leadership Teams
 
-We begin with a question or decision you share, making time for each person to speak and hear what others are experiencing. Together, we look for a practical next step and agree on how you will recognize its effects on the people involved.
+We begin with a question or decision you share, making time for each person to speak and hear what others are experiencing. Together, we look for a practical next step and agree on how you will recognize its effects on the people involved. I prepare a separate proposal for each team once we have discussed the number of people, the time involved and what you hope to explore together.
 
-I prepare a separate proposal for each team once we have discussed the number of people, the time involved and what you hope to explore together.
-
-## An Invitation to Connect
-
-Write to me about what brings you here, either for yourself or for your team. We can begin with a conversation.
+{{guidance-link}}
