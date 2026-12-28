@@ -48,7 +48,7 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
             {nav.filter((n) => n.image).map((n) => (
               <Link key={n.href} href={n.href} className="explore-card">
                 <div className="frame">
-                  <Image src={`/images/${n.image}`} alt="" fill sizes="(max-width: 607px) calc(100vw - 40px), (max-width: 1087px) calc(50vw - 33px), (max-width: 1256px) calc(25vw - 30px), 285px" />
+                  <Image src={`/images/${n.image}`} alt="" fill sizes="(max-width: 607px) min(288px, 82vw), (max-width: 1087px) 41vw, (max-width: 1256px) 20.5vw, 234px" />
                 </div>
                 <span className="label">{n.label}</span>
                 <span className="note">{n.note}</span>
@@ -86,9 +86,6 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
         </div>
       );
     }
-
-    case "muskoka-link":
-      return <p className="muskoka-link"><Link href="/the-art-of-living">Time in Muskoka</Link></p>;
 
     case "retreat-interest":
       return <div className="contact-block"><EmailOptions retreat /></div>;
