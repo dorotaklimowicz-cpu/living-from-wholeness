@@ -6,11 +6,19 @@ heroCaption: Not everything needs to be understood to be welcomed.
 description: Individual life and spiritual guidance, online and in person in Richmond Hill, Barrie and Muskoka Lakes. Explore sessions and ongoing accompaniment.
 ---
 
+{{columns}}
+
 If you were sitting with me over a cup of tea, I would love to know what has been moving in your life.
 
 What brings you joy? What has been asking for your attention? What would you love to experience more fully?
 
 We can begin anywhere.
+
+{{next-column}}
+
+![A warm welcome to our shared humanity.](dorota-portrait-hand-on-heart.jpg)
+
+{{end-columns}}
 
 My way of accompanying another is both tender and direct. I bring my listening, my intuition, my lived experience and a genuine curiosity about who you are. I may offer another perspective, ask a question you have not considered or invite you to experience something differently.
 
@@ -34,8 +42,6 @@ Drawing upon my lifelong learning and lived experience, I may make available a r
 - Personalized mantras, poetic reflections or gentle invitations to explore new possibilities between our encounters.
 
 These are invitations rather than requirements, symbolic reflections rather than predictions, and possibilities for discovery rather than prescriptions for how to live. Your own discernment and inner guidance remain central.
-
-![A warm welcome to our shared humanity.](dorota-portrait-hand-on-heart.jpg)
 
 ## The Rhythm of Accompaniment
 
