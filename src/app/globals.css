@@ -587,3 +587,7 @@ body:has(.hero-band) .signature,
 .flow > .home-intro > :is(p, h2) {
   font-size: calc(var(--page-heading-size) * .56);
 }
+
+.page-title[data-page="working-together"] + .flow .session > h3 {
+  color: var(--teal);
+}
