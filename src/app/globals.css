@@ -147,7 +147,7 @@ a { color: inherit; }
 .eyebrow { font-size: 0.74rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold-text); }
 .page-title h1 {
   font-family: var(--serif); font-weight: 300; color: var(--ink); line-height: 1.08;
-  font-size: calc(var(--page-heading-size) * .7); margin-top: 0.9rem; text-wrap: balance;
+  margin-top: 0.9rem; text-wrap: balance;
 }
 .page-title .subtitle { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.3rem, 2.6vw, 1.7rem); color: var(--rose-ink); margin-top: 0.4rem; }
 .hero-caption { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.1rem; margin-top: .8rem; text-align: center; }
@@ -446,7 +446,7 @@ body {
   color: var(--rose-ink);
 }
 
-/* Teal headings, rose personal lines and charcoal text on natural linen. */
+/* Personal lines and charcoal text on natural linen. */
 body:has(.hero-band), body:has(.hero-home) {
   --ink: #583e46;
   --taupe: #393f3c;
@@ -454,7 +454,6 @@ body:has(.hero-band), body:has(.hero-home) {
   --gold-text: #67543c;
   color: var(--taupe);
 }
-.page-title h1 { color: var(--deep-teal); font-weight: 400; }
 .page-title .eyebrow {
   color: var(--rose-ink);
   font-weight: 500;
@@ -468,7 +467,7 @@ body:has(.hero-band), body:has(.hero-home) {
   font-size: clamp(1.5rem, 2.85vw, 1.95rem);
   line-height: 1.35;
 }
-body:has(.hero-band) :is(.signature, .audio-card h2) {
+body:has(.hero-band) .signature {
   color: var(--rose-ink);
   font-weight: 500;
 }
@@ -494,9 +493,7 @@ body:has(.hero-band) :is(.signature, .audio-card h2) {
   text-wrap: balance;
 }
 
-/* Blue-green headings on warm linen, with rose retained for personal lines. */
-.flow > h2, .flow > h3, .session h3, .gift h3,
-body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--teal); }
+/* Section dividers and gallery labels */
 .flow > h2::after { background: #83aaa6; }
 .explore-card .label { color: var(--deep-teal); }
 .email-options { text-align: center; }
@@ -570,3 +567,14 @@ body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--teal); }
 .delight a:hover img{box-shadow:0 5px 20px #634e2840}
 .delight .sunrise{width:60px;height:60px;margin:0 auto 18px;display:block}
 .delight p{margin-inline:auto;max-width:34rem;line-height:1.6}
+
+/* Share the reduced banner title style across all content sections.
+   The homepage hero and italic welcome have their own typography. */
+.page-title > h1,
+.flow :is(h2, h3) {
+  font-family: var(--serif);
+  font-size: calc(var(--page-heading-size) * .7);
+  font-weight: 400;
+  color: var(--rose-ink);
+  text-wrap: balance;
+}
