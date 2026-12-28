@@ -43,7 +43,7 @@ You may be navigating separation or divorce, learning to live independently, exp
 
 You may be experiencing loneliness within a relationship, a family or a busy professional life. You may have spent years caring for others and now find yourself wondering what it means to receive, create and enjoy your own life.
 
-You may bring a lifelong devotional practice or a quiet curiosity for which you have yet to find words. Perhaps your life is flourishing, and you simply feel drawn to explore its deeper possibilities.
+You may bring your lifelong devotional practice or a quiet curiosity for which you have yet to find words. Perhaps you simply feel drawn to explore life’s deeper possibilities.
 
 {{end-columns}}
 
