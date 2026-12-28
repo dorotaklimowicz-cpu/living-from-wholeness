@@ -37,17 +37,9 @@ These are invitations rather than requirements, symbolic reflections rather than
 
 ## The Rhythm of Accompaniment
 
-{{columns}}
-
 Some encounters may be complete in themselves. Others may unfold into an ongoing relationship through a particular season of life.
 
 Together, we establish a rhythm that honours your circumstances, resources, preferences and capacity to participate. The intention is not to create dependence but to discover the resources and possibilities available within your own life.
-
-{{next-column}}
-
-![A warm welcome to our shared humanity.](dorota-portrait-hand-on-heart.jpg)
-
-{{end-columns}}
 
 ## Individual Guidance
 
