@@ -16,6 +16,14 @@
   margin: .65rem auto 0;
   background: #83aaa6;
 }
+.collection h3 {
+  color: var(--rose-ink);
+  text-align: center;
+  text-wrap: balance;
+  font: italic 500 1.4rem/1.25 var(--serif);
+  margin: 1.1rem 0 .35rem;
+}
+.collection section + section h3 { margin-top: 2rem; }
 .collection details { border-bottom: 1px solid var(--linen); }
 .collection summary {
   scroll-margin-top: 1rem;
