@@ -118,7 +118,7 @@ a { color: inherit; }
 .hero-home-text { padding-block: 2rem clamp(2rem, 5svh, 3.5rem); color: #fcf6f3; text-align: center; max-width: 46rem; margin-inline: auto; }
 .hero-home h1 {
   font-family: var(--serif); font-weight: 400; line-height: 1.02; letter-spacing: 0.01em;
-  font-size: clamp(2.45rem, 7.5vw, 5.1rem); text-wrap: balance; text-shadow: 0 1px 5px #10282299, 0 2px 24px #10282266;
+  font-size: clamp(1.8rem, 3.75vw, 2.55rem); text-wrap: balance; text-shadow: 0 1px 5px #10282299, 0 2px 24px #10282266;
 }
 .hero-home .hero-sub { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.65rem, 3.3vw, 2.25rem); margin-top: 0.4rem; color: #fff; text-shadow: 0 1px 4px #102822, 0 2px 12px #10282288; }
 .hero-home .hero-eyebrow { font-size: clamp(.875rem, 1.3vw, 1rem); font-weight: 500; letter-spacing: .19em; line-height: 1.65; text-transform: uppercase; margin-top: .25rem; color: #fff; text-shadow: 0 1px 3px #102822, 0 1px 8px #10282299; text-wrap: balance; }
