@@ -147,7 +147,7 @@ a { color: inherit; }
 .eyebrow { font-size: 0.74rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold-text); }
 .page-title h1 {
   font-family: var(--serif); font-weight: 300; color: var(--ink); line-height: 1.08;
-  font-size: var(--page-heading-size); margin-top: 0.9rem; text-wrap: balance;
+  font-size: calc(var(--page-heading-size) * .7); margin-top: 0.9rem; text-wrap: balance;
 }
 .page-title .subtitle { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.3rem, 2.6vw, 1.7rem); color: var(--rose-ink); margin-top: 0.4rem; }
 .hero-caption { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.1rem; margin-top: .8rem; text-align: center; }
@@ -185,6 +185,12 @@ a { color: inherit; }
 .figure { margin-block: clamp(2rem, 5vw, 3.5rem) 1.6rem; }
 .figure + h2, .ornament + h2 { margin-top: 1.6rem; }
 .figure.wide { max-width: var(--wide); }
+/* Working Together: retain half the headroom and end just below the hand. */
+.page-title[data-page="working-together"] + .flow .figure img[src*="dorota-portrait-hand-on-heart.jpg"] {
+  aspect-ratio: 1400 / 700;
+  object-fit: cover;
+  object-position: center 17%;
+}
 .figure.portrait { max-width: 26rem; }
 .figure img { width: 100%; height: auto; display: block; border-radius: 2px; }
 .figure figcaption { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.15rem; text-align: center; margin-top: 0.9rem; }
@@ -269,8 +275,9 @@ a { color: inherit; }
 }
 .explore-card img { object-fit: cover; transition: transform 1.2s ease; }
 .explore-card:hover img { transform: scale(1.035); }
-.explore-card .label { font-family: var(--serif); font-size: clamp(1.55rem, 2.6vw, 1.75rem); font-weight: 500; color: var(--ink); line-height: 1.2; }
-.explore-card .note { font-size: .875rem; line-height: 1.5; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-text); }
+.explore-card .label, .explore-card .note { font-family: var(--serif); font-style: italic; font-weight: 500; }
+.explore-card .label { font-size: clamp(1.55rem, 2.6vw, 1.75rem); font-weight: 500; color: var(--ink); line-height: 1.2; }
+.explore-card .note { font-size: 1.2rem; line-height: 1.3; color: var(--rose-ink); }
 
 /* ---------- Sessions & prices ---------- */
 .sessions { max-width: var(--wide) !important; margin-top: 2.2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1.2rem; }
@@ -434,7 +441,7 @@ body {
   clip-path: inset(0);
 }
 .flow:has(> .explore) { overflow-x: clip; padding-bottom: 0; }
-.flow > h2, .flow > h3, .session h3, .gift h3, .explore-card .note, .hero-caption {
+.flow > h2, .flow > h3, .session h3, .gift h3, .hero-caption {
   font-weight: 500;
   color: var(--rose-ink);
 }
@@ -488,7 +495,7 @@ body:has(.hero-band) :is(.signature, .audio-card h2) {
 }
 
 /* Blue-green headings on warm linen, with rose retained for personal lines. */
-.flow > h2, .flow > h3, .session h3, .gift h3, .explore-card .note,
+.flow > h2, .flow > h3, .session h3, .gift h3,
 body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--teal); }
 .flow > h2::after { background: #83aaa6; }
 .explore-card .label { color: var(--deep-teal); }
