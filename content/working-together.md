@@ -10,9 +10,7 @@ If you were sitting with me over a cup of tea, I would love to know what has bee
 
 My way of accompanying another is both tender and direct. I bring my listening, my intuition, my lived experience and a genuine curiosity about who you are. I may offer another perspective, ask a question you have not considered or invite you to experience something differently.
 
-There is room for laughter and tears, for honest conversation and the eloquence of silence. Together, we may question familiar assumptions and discover a practical next step to bring into your relationships, your work or the simple rhythms of your day.
-
-For me, the beauty of our encounters lies not only in what happens while we are together, but in what begins to unfold in your life afterwards.
+There is room for laughter and tears, for honest conversation and the eloquence of silence. Together, we may question familiar assumptions and discover a practical next step to bring into your relationships, your work or the simple rhythms of your day. The beauty of our encounters lies not only in what happens while we’re together, but in what begins to unfold in your life afterwards.
 
 {{columns}}
 
@@ -34,12 +32,7 @@ Together, we establish a rhythm that honours your circumstances, resources, pref
 
 ### Drawing upon my lifelong learning and lived experience, I make available a rich constellation of resources:
 
-- Deep listening, contemplation and spiritual inquiry.
-- Meditation, gentle breathwork and conscious movement.
-- Sound, music, poetry and creative expression.
-- Ancient wisdom traditions and symbolic explorations, including the I Ching, astrology, numerology, tarot, Gene Keys and Human Design.
-- Practical reflection on relationships, vocation, livelihood, creativity and the organization of everyday life.
-- Personalized mantras, poetic reflections or gentle invitations to explore new possibilities between our encounters.
+Our time together may move from deep listening, contemplation and spiritual inquiry into meditation, gentle breathwork and conscious movement, through sound, music, poetry and creative expression, or into the symbolic worlds of the I Ching, astrology, numerology, tarot, Gene Keys and Human Design, always returning to practical questions about your relationships, vocation, livelihood, creativity and how you organize your days, with a personal mantra, a poetic reflection or a gentle invitation to explore between encounters.
 
 These are invitations rather than requirements, symbolic reflections rather than predictions, and possibilities for discovery rather than prescriptions for how to live. Your own discernment and inner guidance remain central.
 
@@ -57,11 +50,7 @@ In a series, we reserve a regular time for you, with priority scheduling. Each e
 
 ## When Life Asks for Closer Accompaniment
 
-There are times when a great deal happens between one meeting and the next. I can walk alongside you through a period of change with more frequent contact, while your choices remain your own.
-
-### Daily Accompaniment
-
-We meet for one 60-minute conversation each week. On each weekday, we also have up to 20 minutes for a short call, messages or voice notes.
+There are times when a great deal happens between one meeting and the next. I can walk alongside you through a period of change with more frequent contact, while your choices remain your own. Daily accompaniment is available with one 60-minute conversation each week. Each weekday, we also have 20 minutes for a short call.
 
 ### Deep Private Immersion
 
