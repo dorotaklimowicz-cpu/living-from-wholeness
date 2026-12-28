@@ -221,7 +221,7 @@ a { color: inherit; }
 .welcome-copy p { text-wrap: pretty; }
 .welcome-copy p + p { margin-top: 1.125rem; }
 .home-intro { text-align: center; max-width: 40rem !important; margin-top: 3.5rem; }
-.home-intro > p:first-child, .home-intro > h2 { font-weight: 400; font-size: clamp(1.3rem, 2.5vw, 1.4375rem); line-height: 1.5; color: var(--teal); text-wrap: balance; }
+.home-intro > p:first-child, .home-intro > h2 { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.3rem, 2.5vw, 1.4375rem); line-height: 1.5; color: var(--rose-ink); text-wrap: balance; }
 @media (max-width: 46rem) {
   .welcome { max-width: var(--measure); }
   .welcome-intro { grid-template-columns: 1fr; gap: 1.5rem; }
