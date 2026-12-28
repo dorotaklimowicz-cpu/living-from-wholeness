@@ -1,4 +1,5 @@
 import PageView, { pageMetadata } from "@/components/PageView";
+import Poem from "./Poem";
 import styles from "./aurelia.module.css";
 
 export const metadata = pageMetadata("a-moment-with-dorota");
@@ -228,10 +229,7 @@ export default function Page() {
       <section className={styles.collection} aria-labelledby="aurelia">
         <h2 id="aurelia">Aurelia</h2>
         {poems.map(({ title, body }) => (
-          <details key={title}>
-            <summary>{title}</summary>
-            <div className={styles.verse}>{body}</div>
-          </details>
+          <Poem key={title} title={title} body={body} />
         ))}
       </section>
     </>
