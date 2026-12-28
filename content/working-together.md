@@ -32,7 +32,7 @@ Together, we establish a rhythm that honours your circumstances, resources, pref
 
 {{end-columns}}
 
-Drawing upon my lifelong learning and lived experience, I may make available a rich constellation of resources:
+### Drawing upon my lifelong learning and lived experience, I may make available a rich constellation of resources:
 
 - Deep listening, contemplation and spiritual inquiry.
 - Meditation, gentle breathwork and conscious movement.
@@ -61,19 +61,13 @@ In a series, we reserve a regular time for you, with priority scheduling. Each e
 
 There are times when a great deal happens between one meeting and the next. I can walk alongside you through a period of change with more frequent contact, while your choices remain your own.
 
-{{columns}}
-
 ### Daily Accompaniment
 
 We meet for one 60-minute conversation each week. On each weekday, we also have up to 20 minutes for a short call, messages or voice notes.
 
-{{next-column}}
-
 ### Deep Private Immersion
 
 I reserve up to an hour for you each weekday. We can spend that hour together in conversation or use it in shorter exchanges throughout the day. Calls, reading, listening and responding all count towards the hour.
-
-{{end-columns}}
 
 I accompany at most two people at a time across these two arrangements. We agree in advance on availability, response times, duration and fees. These arrangements do not include around-the-clock access or crisis support. If both places are filled, you are welcome to join the waiting list.
 
