@@ -5,7 +5,6 @@ import { FillPhoto } from "./Photo";
 
 export default function PageView({ slug }: { slug: string }) {
   const { meta, blocks } = loadPage(slug);
-  const subtitleOnly = meta.subtitle && (slug === "a-moment-with-dorota" || slug === "the-art-of-living");
   return (
     <>
       {meta.hero && (
@@ -16,8 +15,7 @@ export default function PageView({ slug }: { slug: string }) {
         </figure>
       )}
       <div className="page-title gutter" data-page={slug}>
-        <h1>{subtitleOnly ? meta.subtitle : meta.title}</h1>
-        {!subtitleOnly && meta.subtitle && <p className="subtitle">{meta.subtitle}</p>}
+        <h1>{meta.subtitle || meta.title}</h1>
         <div className="ornament" aria-hidden="true"><span /></div>
       </div>
       <Blocks blocks={blocks} />
