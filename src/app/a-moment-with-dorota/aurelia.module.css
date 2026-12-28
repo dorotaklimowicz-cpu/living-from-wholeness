@@ -1,0 +1,40 @@
+.collection {
+  width: min(38rem, 88%);
+  margin: -1rem auto 2.5rem;
+}
+.collection h2 {
+  text-align: center;
+  font: italic 500 1.55rem/1.25 var(--serif);
+  color: var(--rose-ink);
+  margin-bottom: .85rem;
+}
+.collection h2::after {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 1px;
+  margin: .65rem auto 0;
+  background: #83aaa6;
+}
+.collection details { border-bottom: 1px solid var(--linen); }
+.collection summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .85rem .2rem;
+  color: var(--teal);
+  font: italic 500 1.4rem/1.22 var(--serif);
+}
+.collection summary::-webkit-details-marker { display: none; }
+.collection summary::after { content: "+"; font: 400 1.25rem/1 var(--serif); }
+.collection details[open] summary::after { content: "−"; }
+.verse {
+  margin: .5rem .2rem 1.65rem;
+  white-space: pre-wrap;
+  line-height: 1.6;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
