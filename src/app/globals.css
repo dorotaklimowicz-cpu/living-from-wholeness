@@ -59,7 +59,7 @@ a { color: inherit; }
 }
 
 /* ---------- Header ---------- */
-.site-header { padding-block: 1.75rem 0; text-align: center; border-bottom: 1px solid color-mix(in srgb, var(--linen) 70%, transparent); }
+.site-header { padding-block: 1rem 0; text-align: center; border-bottom: 1px solid color-mix(in srgb, var(--linen) 70%, transparent); }
 .wordmark { display: inline-flex; flex-direction: column; align-items: center; gap: 0.4rem; text-decoration: none; }
 .wordmark-name {
   font-family: var(--font-cinzel), var(--serif); font-weight: 500; color: #583e46;
@@ -76,7 +76,7 @@ a { color: inherit; }
 }
 
 .nav-desktop {
-  margin: 1.25rem calc(-1 * var(--gutter-r)) 0 calc(-1 * var(--gutter-l));
+  margin: .75rem calc(-1 * var(--gutter-r)) 0 calc(-1 * var(--gutter-l));
   padding-inline: var(--gutter-l) var(--gutter-r);
   display: flex; justify-content: center; gap: clamp(.85rem, 1.45vw, 1.75rem);
   background: var(--flax); border-top: 1px solid var(--linen);
@@ -96,7 +96,7 @@ a { color: inherit; }
   .site-header { padding-bottom: 1rem; }
   .nav-desktop { display: none; }
   .menu-button {
-    display: flex; width: max-content; margin-inline: auto; align-items: center; gap: 0.6rem; margin-top: 1rem;
+    display: flex; width: max-content; margin-inline: auto; align-items: center; gap: 0.6rem; margin-top: .625rem;
     font: inherit; font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase;
     color: var(--ink); background: var(--flax); border: 1px solid var(--linen); border-radius: 999px;
     padding: 0.5rem 1.1rem; cursor: pointer;
