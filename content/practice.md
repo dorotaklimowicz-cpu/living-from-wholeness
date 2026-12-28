@@ -25,6 +25,8 @@ When I speak of feeling, I include the quiet awareness of being here, alive, in 
 
 For me, this is an intimacy with the sacred. I experience unconditional love as already given. Even when I need to say no, or when it is time to leave, I can listen for a way to act with love.
 
+{{columns}}
+
 ## In Everyday Life
 
 Together, we explore the actual circumstances of your life — your relationships, your work, your home, your daily rhythms and your aspirations.
@@ -32,6 +34,8 @@ Together, we explore the actual circumstances of your life — your relationship
 Sometimes it begins with a conversation you have been longing to have, making space for something you love or discovering a different way of meeting what is already present. Sometimes it begins simply with being heard.
 
 Beauty and joy are at the heart of this practice. They coexist with the full spectrum of human emotion, including grief, anger, uncertainty, tenderness and longing.
+
+{{next-column}}
 
 ## Everyone Is Welcomed
 
@@ -42,6 +46,8 @@ You may be experiencing loneliness within a relationship, a family or a busy pro
 You may bring a lifelong devotional practice or a quiet curiosity for which you have yet to find words. Perhaps your life is flourishing, and you simply feel drawn to explore its deeper possibilities.
 
 You do not need to have a clearly defined problem or arrive with a particular goal. Your circumstances, struggles and uncertainties do not diminish the dignity of who you are.
+
+{{end-columns}}
 
 ## The Human Dimension of Leadership
 
