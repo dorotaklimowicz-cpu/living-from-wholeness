@@ -71,9 +71,9 @@ I reserve up to an hour for you each weekday. We can spend that hour together in
 
 I accompany at most two people at a time across these two arrangements. We agree in advance on availability, response times, duration and fees. These arrangements do not include around-the-clock access or crisis support. If both places are filled, you are welcome to join the waiting list.
 
-Living from Wholeness is an independent, non-clinical practice offering personal guidance and spiritual accompaniment.
-
 {{orientation}}
+
+Living from Wholeness is an independent, non-clinical practice offering personal guidance and spiritual accompaniment.
 
 It is not psychotherapy, psychological assessment, medical treatment or a substitute for professional healthcare, nor does it provide regulated financial or legal advice.
 
