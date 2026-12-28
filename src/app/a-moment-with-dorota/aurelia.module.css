@@ -31,6 +31,7 @@
 }
 .collection summary::-webkit-details-marker { display: none; }
 .collection summary::after { content: "+"; font: 400 1.25rem/1 var(--serif); }
+.collection details[open] > summary { font-weight: 700; }
 .collection details[open] summary::after { content: "−"; }
 .verse {
   margin: .5rem .2rem .25rem;
