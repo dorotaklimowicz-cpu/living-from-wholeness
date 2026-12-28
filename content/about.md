@@ -6,6 +6,8 @@ heroCaption: Nothing needs to be hurried.
 description: Meet Dorota Klimowicz, Integrative Life & Spiritual Guide, bringing lived experience in family, entrepreneurship, leadership and spiritual practice to individual guidance.
 ---
 
+{{columns}}
+
 Throughout my life, I have been drawn to the mystery, beauty and possibility of being human. Guidance has been a natural expression of my life — listening deeply, recognizing gifts and accompanying others through change.
 
 Born in Poland, I made Canada my home as a young woman, discovering what it means to begin again in a new country and create a life of one's own.
@@ -14,9 +16,13 @@ Over the years, I have been a wife, a mother, an entrepreneur, a business owner 
 
 After thirty years of marriage, life invited me into another chapter of discovery. I began to explore what it meant to live independently, to rediscover my own company and to remain open to possibilities I had never imagined for myself.
 
-My formal education in teaching and business administration has been enriched by decades of experience as an entrepreneur, business owner, executive, board member and steward. Much of my work has been devoted to developing collaborative environments, global networks, cooperative enterprise and participatory governance.
+{{next-column}}
 
 ![There is beauty in simply being here.](dorota-seated-garden-close.jpg)
+
+{{end-columns}}
+
+My formal education in teaching and business administration has been enriched by decades of experience as an entrepreneur, business owner, executive, board member and steward. Much of my work has been devoted to developing collaborative environments, global networks, cooperative enterprise and participatory governance.
 
 ## A Lifetime of Immersion and Integration
 
