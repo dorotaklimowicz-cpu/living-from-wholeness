@@ -236,14 +236,23 @@ a { color: inherit; }
 .button-row { display: flex; justify-content: center; margin-top: 2.2rem; }
 
 /* ---------- Audio ---------- */
-.audio-card {
+.flow > .audio-card {
+  max-width: 24rem;
+  margin-top: 2rem;
   border-block: 1px solid var(--linen);
-  max-width: 40rem !important; margin-top: 4rem; background: var(--linen-soft); border-radius: 4px;
-  padding: clamp(1.6rem, 4vw, 2.6rem); text-align: center;
+  background: var(--linen-soft);
+  border-radius: 4px;
+  padding: .8rem clamp(.5rem, 3vw, 1rem);
+  text-align: center;
 }
-.audio-card h2 { font-family: var(--serif); font-weight: 300; font-size: clamp(1.9rem, 4vw, 2.4rem); color: var(--ink); line-height: 1.15; margin-top: 0.6rem; }
-.audio-card p { margin-top: 0.6rem; }
-.audio-card audio { width: 100%; margin-top: 1.4rem; }
+.audio-card .eyebrow { font-size: .7rem; letter-spacing: .16em; line-height: 1.3; }
+.flow > .audio-card h2 {
+  font-size: 1.375rem;
+  line-height: 1.15;
+  margin-top: .2rem;
+}
+.audio-card h2 + p { margin-top: .25rem; font-size: .9375rem; line-height: 1.3; text-wrap: balance; }
+.audio-card audio { display: block; width: 100%; min-height: 44px; margin-top: .55rem; }
 .draft-slot {
   margin-top: 1.4rem; border: 1px dashed var(--gold); border-radius: 999px; padding: 0.7rem 1.2rem;
   font-size: 0.85rem; color: var(--gold-text); display: flex; align-items: center; justify-content: center; gap: 0.7rem;
