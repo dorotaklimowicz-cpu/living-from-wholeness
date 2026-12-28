@@ -30,10 +30,10 @@ export default function Lettering() {
     .proof .site-header {padding-bottom:1.15rem}
     .proof .strip {height:2rem;background:center 55% / cover url('/images/wildflowers.jpg')}
     .proof .site-footer {padding-block: .8rem .2rem}
-    .proof .tabs,.proof .back,.proof article:target .expand {display:none}
+    .proof .tabs,.proof .choice .back,.proof article:target .expand {display:none}
     .samples:has(article:target) {display:block;max-width:none;padding:0}
     .samples:has(article:target) article:not(:target) {display:none}
-    .proof article:target .back {display:inline-flex}
+    .proof article:target .choice .back {display:inline-flex}
     .proof article:target .strip {height:clamp(5rem,19svh,13rem)}
     .proof article:target .tabs {display:flex;flex-wrap:wrap;justify-content:center;gap:.9rem;padding:.7rem;background:var(--flax);font-size:clamp(.875rem,1.16vw,1rem);color:var(--deep-teal)}
     .proof .footer-name {font-variant:normal}
@@ -47,7 +47,7 @@ export default function Lettering() {
       .proof .choice {font-size:.94rem;padding-inline:.65rem}
     }
     `}</style>
-    <h1 id="all">A signature for Living from Wholeness</h1>
+    <h1 id="all">Living from Wholeness</h1>
     <p className="hint">Compare the name above and below the photograph. Choose Full width for a closer look.</p>
     <div className="samples">
       {faces.map((face,i)=><article id={face.id} key={face.id}>
