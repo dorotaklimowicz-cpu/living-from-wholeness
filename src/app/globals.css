@@ -626,3 +626,39 @@ body:has(.hero-band) .signature,
   color: var(--teal);
   font-weight: 400;
 }
+
+/* Paired passages stack in reading order on narrow screens. */
+.flow > .reading-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 54rem;
+  gap: var(--section-gap);
+  margin-top: var(--section-gap);
+}
+.reading-pair p { text-wrap: pretty; }
+.reading-pair p + p, .reading-pair + p { margin-top: 1.125rem; }
+.reading-pair h2 { text-align: center; line-height: 1.15; }
+.reading-pair h2::after {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 1px;
+  background: #83aaa6;
+  margin: .625rem auto;
+}
+.reading-pair .figure { margin: 0 auto; width: 100%; max-width: 36rem; }
+.reading-pair .figure.portrait { max-width: 26rem; }
+@media (min-width: 60rem) {
+  .flow > .reading-pair {
+    max-width: 68rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(2.5rem, 5vw, 4.5rem);
+  }
+  .flow > .reading-pair.with-photo {
+    grid-template-columns: minmax(0, 1fr) 38%;
+    align-items: center;
+  }
+  .page-title[data-page="working-together"] + .flow > .reading-pair.with-photo {
+    grid-template-columns: minmax(0, 1fr) 49%;
+  }
+}
