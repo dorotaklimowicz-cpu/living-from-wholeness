@@ -160,6 +160,8 @@ a { color: inherit; }
 /* ---------- Flowing content ---------- */
 .flow { display: flex; flex-direction: column; align-items: center; padding-block: 1.5rem 5rem; }
 .flow > * { width: 100%; max-width: var(--measure); }
+/* Widen only reading paragraphs and lists, leaving feature blocks and headings alone. */
+.flow > p:not([class]), .flow > ul { max-width: 54rem; }
 .flow > p { margin-top: 1.125rem; text-wrap: pretty; }
 .flow > h2 {
   font-family: var(--serif); font-weight: 300; color: var(--ink); text-align: center;
