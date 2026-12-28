@@ -109,13 +109,13 @@ a { color: inherit; }
 }
 
 /* ---------- Hero ---------- */
-.hero-home { position: relative; isolation: isolate; min-height: min(80svh, 820px); display: grid; align-items: end; overflow: hidden; }
+.hero-home { position: relative; isolation: isolate; min-height: min(50svh, 36rem); display: grid; align-items: end; overflow: hidden; }
 .hero-home img { z-index: -2; object-fit: cover; }
 .hero-home::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(180deg, rgba(19,37,34,0) 18%, rgba(19,37,34,.52) 58%, rgba(19,37,34,.78) 100%);
+  background: linear-gradient(180deg, rgba(19,37,34,.18) 0%, rgba(19,37,34,.56) 52%, rgba(19,37,34,.78) 100%);
 }
-.hero-home-text { padding-block: 4rem max(5.5rem, 9svh); color: #fcf6f3; text-align: center; max-width: 46rem; margin-inline: auto; }
+.hero-home-text { padding-block: 2rem clamp(2rem, 5svh, 3.5rem); color: #fcf6f3; text-align: center; max-width: 46rem; margin-inline: auto; }
 .hero-home h1 {
   font-family: var(--serif); font-weight: 400; line-height: 1.02; letter-spacing: 0.01em;
   font-size: clamp(2.625rem, 8.1vw, 5.5rem); text-wrap: balance; text-shadow: 0 1px 5px #10282299, 0 2px 24px #10282266;
@@ -123,14 +123,10 @@ a { color: inherit; }
 .hero-home .hero-sub { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.65rem, 3.3vw, 2.25rem); margin-top: 0.4rem; color: #fff; text-shadow: 0 1px 4px #102822, 0 2px 12px #10282288; }
 .hero-home .hero-eyebrow { font-size: clamp(.875rem, 1.3vw, 1rem); font-weight: 500; letter-spacing: .19em; line-height: 1.65; text-transform: uppercase; margin-top: 1.4rem; color: #fff; text-shadow: 0 1px 3px #102822, 0 1px 8px #10282299; text-wrap: balance; }
 
-.hero-band { position: relative; height: 72vh; height: 72svh; overflow: hidden; }
+.hero-band { position: relative; height: 39vh; height: min(39svh, 29rem); overflow: hidden; }
 .hero-band img { object-fit: cover; object-position: 50% var(--focus-y, 50%); }
 /* Keep the blue along the lower edge of the Leadership photograph in view. */
-.hero-band:has(img[src*="golden-motion.jpg"]) { height: 62vh; height: 62svh; }
 .hero-band img[src*="golden-motion.jpg"] { object-position: center bottom; }
-@media (max-width: 700px) and (orientation: portrait) {
-  .hero-band:has(img[src*="golden-motion.jpg"]) { height: min(106vw, 60svh); }
-}
 .hero-band img[src*="birds-at-dusk.jpg"] { --focus-y: 44%; --phone-x: 50%; }
 .hero-band img[src*="forest-light.jpg"] { --focus-y: 34%; --phone-x: 51%; }
 .hero-band img[src*="sky-mirror.jpg"] { --focus-y: 50%; --phone-x: 58%; }
@@ -139,7 +135,9 @@ a { color: inherit; }
 .hero-band img[src*="living-spiral.jpg"] { --focus-y: 51%; --phone-x: 50%; }
 .hero-band img[src*="shoreline.jpg"] { --focus-y: 29%; --phone-x: 54%; }
 @media (max-width: 700px) and (orientation: portrait) {
-  .hero-band { height: min(120vw, 68svh); }
+  .hero-home { min-height: min(45svh, 27rem); }
+  .hero-home-text { padding-block: 1.75rem; }
+  .hero-band { height: min(75vw, 33svh); }
   .hero-band img { object-position: var(--phone-x, 50%) 50%; }
 }
 
@@ -181,12 +179,6 @@ a { color: inherit; }
 .figure { margin-block: clamp(2rem, 5vw, 3.5rem) 1.6rem; }
 .figure + h2, .ornament + h2 { margin-top: 1.6rem; }
 .figure.wide { max-width: var(--wide); }
-/* Working Together: retain half the headroom and end just below the hand. */
-.page-title[data-page="working-together"] + .flow .figure img[src*="dorota-portrait-hand-on-heart.jpg"] {
-  aspect-ratio: 1400 / 700;
-  object-fit: cover;
-  object-position: center 17%;
-}
 .figure.portrait { max-width: 26rem; }
 .figure img { width: 100%; height: auto; display: block; border-radius: 2px; }
 .figure figcaption { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.15rem; text-align: center; margin-top: 0.9rem; }
@@ -658,12 +650,6 @@ body:has(.hero-band) .signature,
     grid-template-columns: minmax(0, 1fr) 38%;
     align-items: center;
   }
-  .page-title[data-page="working-together"] + .flow > .reading-pair.with-photo {
-    grid-template-columns: minmax(0, 1fr) 40%;
-  }
-}
-.page-title[data-page="working-together"] + .flow .reading-pair .figure {
-  max-width: 25rem;
 }
 
 /* Compact pricing rows align with the reading column. */
