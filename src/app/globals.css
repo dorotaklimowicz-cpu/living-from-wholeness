@@ -187,6 +187,10 @@ a { color: inherit; }
 .signature { font-family: var(--serif); font-style: italic; font-size: 1.6rem; color: var(--ink); margin-top: 2rem; line-height: 1.3; }
 .signature small { display: block; font-family: var(--sans); font-style: normal; font-size: 0.85rem; letter-spacing: 0.05em; color: var(--taupe); margin-bottom: 0.2rem; }
 
+.page-title[data-page="connect"] + .flow > .line:first-child {
+  max-width: 54rem;
+}
+.page-title[data-page="a-moment-with-dorota"] + .flow > .signature small,
 .page-title[data-page="about"] + .flow > .signature small {
   font-size: 1.0625rem;
   color: var(--rose-ink);
