@@ -659,6 +659,37 @@ body:has(.hero-band) .signature,
     align-items: center;
   }
   .page-title[data-page="working-together"] + .flow > .reading-pair.with-photo {
-    grid-template-columns: minmax(0, 1fr) 49%;
+    grid-template-columns: minmax(0, 1fr) 40%;
+  }
+}
+.page-title[data-page="working-together"] + .flow .reading-pair .figure {
+  max-width: 25rem;
+}
+
+/* Compact pricing rows align with the reading column. */
+.page-title[data-page="working-together"] + .flow .sessions {
+  max-width: 54rem !important;
+  margin-top: 1.25rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+.page-title[data-page="working-together"] + .flow .session {
+  padding: 1rem;
+  gap: .45rem;
+}
+.page-title[data-page="working-together"] + .flow .session h3 { font-size: 1.375rem; }
+.page-title[data-page="working-together"] + .flow .session .meta {
+  flex-wrap: wrap;
+  gap: .25rem .5rem;
+  padding-bottom: .4rem;
+}
+.page-title[data-page="working-together"] + .flow .session .price { font-size: 1.25rem; }
+.page-title[data-page="working-together"] + .flow .session p {
+  font-size: .96875rem;
+  line-height: 1.45;
+}
+@media (min-width: 52rem) {
+  .page-title[data-page="working-together"] + .flow .sessions {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
