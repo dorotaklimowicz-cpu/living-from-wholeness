@@ -26,7 +26,7 @@ We may begin with a moment of quiet, gentle breathing, a shared intention or sim
 
 Some encounters may be complete in themselves. Others may unfold into an ongoing relationship through a particular season of life.
 
-Together, we establish a rhythm that honours your circumstances, resources, preferences and capacity to participate. The intention is not to create dependence but to discover the resources and possibilities available within your own life.
+Together, we establish a rhythm that honours your circumstances, resources, preferences and capacity to participate.
 
 {{end-columns}}
 
