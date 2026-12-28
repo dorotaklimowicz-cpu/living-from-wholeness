@@ -56,5 +56,3 @@ I prepare a separate proposal for each team once we have discussed the number of
 ## An Invitation to Connect
 
 Write to me about what brings you here, either for yourself or for your team. We can begin with a conversation.
-
-{{contact}}

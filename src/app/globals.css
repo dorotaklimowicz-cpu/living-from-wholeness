@@ -145,11 +145,6 @@ a { color: inherit; }
 
 .page-title { text-align: center; padding-block: clamp(2rem, 4vw, 3rem) 1rem; }
 .eyebrow { font-size: 0.74rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold-text); }
-.page-title h1 {
-  font-family: var(--serif); font-weight: 300; color: var(--ink); line-height: 1.08;
-  font-size: var(--page-heading-size); margin-top: 0.9rem; text-wrap: balance;
-}
-.page-title .subtitle { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.3rem, 2.6vw, 1.7rem); color: var(--rose-ink); margin-top: 0.4rem; }
 .hero-caption { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.1rem; margin-top: .8rem; text-align: center; }
 
 /* small ornament: a rose dot between two gold hairlines */
@@ -173,7 +168,6 @@ a { color: inherit; }
 .flow > h2::after { content: ""; display: block; width: 2.5rem; height: 1px; background: var(--rose); margin: 1.1rem auto 0.6rem; }
 .flow > h3 { font-family: var(--serif); font-weight: 400; color: var(--ink); font-size: clamp(1.55rem, 3vw, 1.8rem); line-height: 1.25; margin-top: 2.5rem; text-align: center; text-wrap: balance; }
 .flow > .line {
-  font-family: var(--serif); font-style: italic; font-weight: 600; color: var(--rose-ink);
   font-size: clamp(1.45rem, 3vw, 1.85rem); line-height: 1.35; text-align: center; text-wrap: balance;
   margin-top: 2rem; margin-bottom: 0.8rem;
 }
@@ -185,6 +179,12 @@ a { color: inherit; }
 .figure { margin-block: clamp(2rem, 5vw, 3.5rem) 1.6rem; }
 .figure + h2, .ornament + h2 { margin-top: 1.6rem; }
 .figure.wide { max-width: var(--wide); }
+/* Working Together: retain half the headroom and end just below the hand. */
+.page-title[data-page="working-together"] + .flow .figure img[src*="dorota-portrait-hand-on-heart.jpg"] {
+  aspect-ratio: 1400 / 700;
+  object-fit: cover;
+  object-position: center 17%;
+}
 .figure.portrait { max-width: 26rem; }
 .figure img { width: 100%; height: auto; display: block; border-radius: 2px; }
 .figure figcaption { font-family: var(--serif); font-style: italic; color: var(--gold-text); font-size: 1.15rem; text-align: center; margin-top: 0.9rem; }
@@ -215,7 +215,6 @@ a { color: inherit; }
 .welcome-copy p { text-wrap: pretty; }
 .welcome-copy p + p { margin-top: 1.125rem; }
 .home-intro { text-align: center; max-width: 40rem !important; margin-top: 3.5rem; }
-.home-intro > p:first-child, .home-intro > h2 { font-weight: 400; font-size: clamp(1.3rem, 2.5vw, 1.4375rem); line-height: 1.5; color: var(--teal); text-wrap: balance; }
 @media (max-width: 46rem) {
   .welcome { max-width: var(--measure); }
   .welcome-intro { grid-template-columns: 1fr; gap: 1.5rem; }
@@ -269,8 +268,9 @@ a { color: inherit; }
 }
 .explore-card img { object-fit: cover; transition: transform 1.2s ease; }
 .explore-card:hover img { transform: scale(1.035); }
-.explore-card .label { font-family: var(--serif); font-size: clamp(1.55rem, 2.6vw, 1.75rem); font-weight: 500; color: var(--ink); line-height: 1.2; }
-.explore-card .note { font-size: .875rem; line-height: 1.5; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-text); }
+.explore-card .label { font-family: var(--serif); font-style: italic; font-weight: 500; }
+.explore-card .label { font-size: clamp(1.55rem, 2.6vw, 1.75rem); font-weight: 500; color: var(--ink); line-height: 1.2; }
+.explore-card .note { font-size: 1.2rem; line-height: 1.3; color: var(--rose-ink); }
 
 /* ---------- Sessions & prices ---------- */
 .sessions { max-width: var(--wide) !important; margin-top: 2.2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1.2rem; }
@@ -296,8 +296,6 @@ a { color: inherit; }
   font-family: var(--serif);
   font-size: clamp(1.125rem, 1rem + .7vw, 1.35rem);
   line-height: 1.25;
-  font-weight: 600;
-  color: var(--rose-ink);
   text-wrap: balance;
 }
 .price-table tbody th { font-weight: 400; color: var(--ink); }
@@ -344,7 +342,7 @@ a { color: inherit; }
 }
 .footer-identity { font-family: var(--serif); line-height: 1.24; }
 .site-footer .f-practice {
-  font-size: calc(var(--footer-subtitle) * var(--phi));
+  font-size: calc(var(--footer-subtitle) * var(--phi) - .25rem);
   font-weight: 400;
   line-height: 1.12;
   color: var(--teal);
@@ -385,6 +383,14 @@ a { color: inherit; }
   color: var(--deep-teal);
   letter-spacing: .055em;
 }
+.footer-contact > .footer-name + p {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: .015em;
+  color: var(--rose-ink);
+  text-wrap: balance;
+}
 .footer-contact .email-options { min-width: 0; max-width: 100%; margin-top: .25rem; }
 @media (min-width: 76rem) {
   .site-footer nav {
@@ -400,7 +406,7 @@ a { color: inherit; }
 }
 @media (max-width: 20rem) {
   .site-footer nav { grid-template-columns: 1fr; }
-  .site-footer .f-practice { font-size: 1.875rem; }
+  .site-footer .f-practice { font-size: 1.625rem; }
 }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
@@ -434,12 +440,8 @@ body {
   clip-path: inset(0);
 }
 .flow:has(> .explore) { overflow-x: clip; padding-bottom: 0; }
-.flow > h2, .flow > h3, .session h3, .gift h3, .explore-card .note, .hero-caption {
-  font-weight: 500;
-  color: var(--rose-ink);
-}
 
-/* Teal headings, rose personal lines and charcoal text on natural linen. */
+/* Personal lines and charcoal text on natural linen. */
 body:has(.hero-band), body:has(.hero-home) {
   --ink: #583e46;
   --taupe: #393f3c;
@@ -447,23 +449,11 @@ body:has(.hero-band), body:has(.hero-home) {
   --gold-text: #67543c;
   color: var(--taupe);
 }
-.page-title h1 { color: var(--deep-teal); font-weight: 400; }
 .page-title .eyebrow {
-  color: var(--rose-ink);
-  font-weight: 500;
   font-size: clamp(.9375rem, 1.25vw, 1.0625rem);
   letter-spacing: .2em;
   line-height: 1.45;
   text-wrap: balance;
-}
-.page-title .subtitle {
-  color: var(--teal);
-  font-size: clamp(1.5rem, 2.85vw, 1.95rem);
-  line-height: 1.35;
-}
-body:has(.hero-band) :is(.signature, .audio-card h2) {
-  color: var(--rose-ink);
-  font-weight: 500;
 }
 
 /* Keep the doorway and face in frame while cropping at the waist. */
@@ -480,16 +470,12 @@ body:has(.hero-band) :is(.signature, .audio-card h2) {
 }
 
 .figure figcaption, .hero-caption {
-  color: var(--rose-ink);
-  font-weight: 500;
   font-size: clamp(1rem, .95rem + .25vw, 1.125rem);
   line-height: 1.35;
   text-wrap: balance;
 }
 
-/* Blue-green headings on warm linen, with rose retained for personal lines. */
-.flow > h2, .flow > h3, .session h3, .gift h3, .explore-card .note,
-body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--teal); }
+/* Section dividers and gallery labels */
 .flow > h2::after { background: #83aaa6; }
 .explore-card .label { color: var(--deep-teal); }
 .email-options { text-align: center; }
@@ -563,3 +549,51 @@ body:has(.hero-band) .audio-card h2, .audio-card h2 { color: var(--teal); }
 .delight a:hover img{box-shadow:0 5px 20px #634e2840}
 .delight .sunrise{width:60px;height:60px;margin:0 auto 18px;display:block}
 .delight p{margin-inline:auto;max-width:34rem;line-height:1.6}
+
+/* Rose text shares the introductory italic face in bold. */
+.flow :is(h2, h3),
+.flow > .line,
+.price-table thead th,
+.page-title .eyebrow,
+body:has(.hero-band) .signature,
+.figure figcaption,
+.hero-caption,
+.explore-card .note,
+.delight .wonder {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 700;
+  color: var(--rose-ink);
+}
+.flow :is(h2, h3) {
+  font-size: calc(var(--page-heading-size) * .7);
+  text-wrap: balance;
+}
+
+/* One opening style below every banner, including both homepage lines. */
+.page-title > :is(h1, .subtitle),
+.flow > .home-intro > :is(p, h2) {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: calc(var(--page-heading-size) * .7);
+  line-height: 1.35;
+  letter-spacing: .015em;
+  color: var(--teal);
+  text-wrap: balance;
+}
+
+/* Give the longer homepage welcome a quieter scale. */
+.flow > .home-intro > :is(p, h2) {
+  font-size: calc(var(--page-heading-size) * .56);
+}
+
+.page-title[data-page="working-together"] + .flow .session > h3 {
+  color: var(--teal);
+  font-weight: 400;
+}
+
+.page-title[data-page="a-moment-with-dorota"] + .flow .audio-card > #welcome-audio {
+  color: var(--teal);
+  font-weight: 400;
+}

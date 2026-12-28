@@ -28,14 +28,4 @@ I welcome connections from around the world through online individual encounters
 
 For private retreats in Muskoka, please connect with me directly so we can explore the experience, dates and arrangements that feel right for you.
 
-Booking and payment details will be provided when your appointment or retreat is confirmed.
-
-## A Personal Note
-
-You are welcome to reach out with a question, an introduction or an invitation into creative collaboration.
-
-{{contact}}
-
-I look forward to the possibility of meeting you.
-
-{{contact-signature}}
+Booking and payment details will be provided when your appointment or retreat is confirmed. You are welcome to reach out with a question, an introduction or an invitation into creative collaboration.
