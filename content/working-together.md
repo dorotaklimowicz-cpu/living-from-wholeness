@@ -32,7 +32,7 @@ Together, we establish a rhythm that honours your circumstances, resources, pref
 
 {{end-columns}}
 
-### Drawing upon my lifelong learning and lived experience, I may make available a rich constellation of resources:
+### Drawing upon my lifelong learning and lived experience, I make available a rich constellation of resources:
 
 - Deep listening, contemplation and spiritual inquiry.
 - Meditation, gentle breathwork and conscious movement.
@@ -46,8 +46,6 @@ These are invitations rather than requirements, symbolic reflections rather than
 ## Individual Guidance
 
 Individual sessions are offered online and in person in Richmond Hill, Barrie and Muskoka Lakes. Online appointments are available internationally, where appropriate.
-
-I offer the same private rates whether we meet around your personal life, your work or both. There is no obligation to continue after a first encounter.
 
 {{sessions}}
 
