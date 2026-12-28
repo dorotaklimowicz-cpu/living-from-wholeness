@@ -1,6 +1,6 @@
 ---
 title: Leadership from Wholeness
-subtitle: The Human Art of Conscious Leadership
+subtitle: The Art of Conscious Leadership
 eyebrow: Leadership
 hero: golden-motion.jpg
 heroCaption: Golden light in motion
@@ -17,6 +17,8 @@ Whether you are beginning your entrepreneurial journey or bringing decades of ex
 
 I also welcome the questions that arise beyond our work. How do we enjoy our families, nurture meaningful relationships and enjoy the fruits of what we have built, while honouring the responsibilities we carry?
 
+{{columns}}
+
 ## Listening with Our Whole Being
 
 Imagine sitting across from someone whose words you find difficult to hear. You feel your throat tighten. You are already preparing your reply.
@@ -25,11 +27,15 @@ Can you feel the movement of your breath and still hear the person speaking?
 
 In our time together, we slow down enough to explore moments like this. Sometimes a pause is enough to hear the question we had been too hurried to ask.
 
+{{next-column}}
+
 ## The Presence We Bring
 
 Before I say a word, people may already sense whether I have time to hear them. I think of this quality of presence as a frequency. Its resonance can be felt in the room, in who feels free to speak and in what we are willing to hear.
 
 For me, coherence begins when what I feel, what I say and what I do come into agreement. Sometimes that means going back to someone and saying, “I gave you an answer too quickly. May we look at this again?”
+
+{{end-columns}}
 
 ## Business in Service to Life
 
@@ -41,18 +47,6 @@ And there is the sheer delight of creating something beautiful together. What wo
 
 ## Working Together
 
-I offer individual guidance for entrepreneurs, business owners and organizational leaders. Bring a situation that is alive for you. Together, we explore what you are sensing, what you might need to learn and how you wish to respond.
-
-The same fees and choices of individual encounters, continuing conversations and private immersion apply here as in every other area of your life.
+I offer individual guidance for entrepreneurs, business owners, organizational leaders or small leadership teams. Bring a situation that is alive for you. Together, we explore what you are sensing, what you might need to learn and how you wish to respond.
 
 {{guidance-link}}
-
-## Small Leadership Teams
-
-We begin with a question or decision you share, making time for each person to speak and hear what others are experiencing. Together, we look for a practical next step and agree on how you will recognize its effects on the people involved.
-
-I prepare a separate proposal for each team once we have discussed the number of people, the time involved and what you hope to explore together.
-
-## An Invitation to Connect
-
-Write to me about what brings you here, either for yourself or for your team. We can begin with a conversation.

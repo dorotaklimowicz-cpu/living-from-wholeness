@@ -22,13 +22,6 @@ export default function Home() {
         </div>
       </section>
 
-      <div className="flow gutter" style={{ paddingBottom: 0 }}>
-        <div className="home-intro">
-          <p>We begin from wholeness. You are already part of the life that moves through each of us.</p>
-          <h2 id="welcome-title">Whatever has brought you here, I welcome you with all my heart.</h2>
-        </div>
-      </div>
-
       <Blocks blocks={blocks} />
     </>
   );

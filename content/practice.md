@@ -25,6 +25,8 @@ When I speak of feeling, I include the quiet awareness of being here, alive, in 
 
 For me, this is an intimacy with the sacred. I experience unconditional love as already given. Even when I need to say no, or when it is time to leave, I can listen for a way to act with love.
 
+{{columns}}
+
 ## In Everyday Life
 
 Together, we explore the actual circumstances of your life — your relationships, your work, your home, your daily rhythms and your aspirations.
@@ -33,22 +35,20 @@ Sometimes it begins with a conversation you have been longing to have, making sp
 
 Beauty and joy are at the heart of this practice. They coexist with the full spectrum of human emotion, including grief, anger, uncertainty, tenderness and longing.
 
+{{next-column}}
+
 ## Everyone Is Welcomed
 
 You may be navigating separation or divorce, learning to live independently, exploring a new vocation or reimagining how you wish to live.
 
 You may be experiencing loneliness within a relationship, a family or a busy professional life. You may have spent years caring for others and now find yourself wondering what it means to receive, create and enjoy your own life.
 
-You may bring a lifelong devotional practice or a quiet curiosity for which you have yet to find words. Perhaps your life is flourishing, and you simply feel drawn to explore its deeper possibilities.
+You may bring your lifelong devotional practice or a quiet curiosity for which you have yet to find words. Perhaps you simply feel drawn to explore life’s deeper possibilities.
 
-You do not need to have a clearly defined problem or arrive with a particular goal. Your circumstances, struggles and uncertainties do not diminish the dignity of who you are.
+{{end-columns}}
 
 ## The Human Dimension of Leadership
 
 I also welcome those navigating the responsibilities and creative possibilities of leadership. My experience in business and the cultivation of collaborative communities informs this dimension of my offering, which you can explore further on the Leadership page.
-
-In every dimension of our encounters, we begin from the recognition of wholeness.
-
-> We begin wherever you are.
 
 {{guidance-link}}

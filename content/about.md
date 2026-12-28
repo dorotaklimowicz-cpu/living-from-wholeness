@@ -16,8 +16,6 @@ After thirty years of marriage, life invited me into another chapter of discover
 
 My formal education in teaching and business administration has been enriched by decades of experience as an entrepreneur, business owner, executive, board member and steward. Much of my work has been devoted to developing collaborative environments, global networks, cooperative enterprise and participatory governance.
 
-![There is beauty in simply being here.](dorota-seated-garden-close.jpg)
-
 ## A Lifetime of Immersion and Integration
 
 Since 2002, my life has been deeply rooted in devotional and esoteric practice, meditation, contemplative inquiry and the exploration of consciousness. For fifteen years, I spent much of each day learning, receiving guidance and guiding in turn.

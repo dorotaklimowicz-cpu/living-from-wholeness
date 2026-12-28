@@ -14,12 +14,10 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
         <>
           <section className="welcome" aria-labelledby="welcome-title">
             <div className="welcome-intro">
-              <Photo src="welcome.jpg" alt="Dorota smiling outdoors" sizesAttr="(max-width: 428px) 56vw, (max-width: 736px) 240px, (max-width: 920px) 34vw, 300px" />
+              <Photo src="welcome.jpg" alt="Dorota smiling outdoors" sizesAttr="(max-width: 428px) 42vw, (max-width: 736px) 180px, (max-width: 920px) 25vw, 220px" />
               <div className="welcome-copy">
                 {intro?.map((block, i) => block.type === "p" && <p key={i}>{block.text}</p>)}
-                <div className="button-row">
-                  <Link className="button" href="/working-together">Explore working together</Link>
-                </div>
+                <h2 id="welcome-title">I welcome you with all my heart.</h2>
               </div>
             </div>
           </section>
@@ -51,7 +49,7 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
             {nav.filter((n) => n.image).map((n) => (
               <Link key={n.href} href={n.href} className="explore-card">
                 <div className="frame">
-                  <Image src={`/images/${n.image}`} alt="" fill sizes="(max-width: 607px) calc(100vw - 40px), (max-width: 1087px) calc(50vw - 33px), (max-width: 1256px) calc(25vw - 30px), 285px" />
+                  <Image src={`/images/${n.image}`} alt="" fill sizes="(max-width: 607px) min(288px, 82vw), (max-width: 1087px) 41vw, (max-width: 1256px) 20.5vw, 234px" />
                 </div>
                 <span className="label">{n.label}</span>
                 <span className="note">{n.note}</span>
@@ -67,34 +65,28 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
     case "first-encounter":
       return <p className="line">{sessions[0].name} · {sessions[0].length} · <span className="price">{sessions[0].price}</span> CAD</p>;
 
-    case "series":
-      return <>
-        <div className="sessions">
-          {series.map(s => <article key={s.name} className="session">
-            <h3>{s.name}</h3>
-            <div className="meta"><span>Total</span><span className="price">{s.price}</span></div>
-            <p>{s.text}</p>
-          </article>)}
-        </div>
-      </>;
-
     case "inquire":
       return <div className="button-row"><Link className="button" href="/connect">Connect with Dorota</Link></div>;
 
-    case "sessions":
+    case "series":
+    case "sessions": {
+      const individual = name === "sessions";
+      const offers = individual ? sessions : series;
       return (
-        <>
-          <div className="sessions">
-            {sessions.map((s) => (
-              <article key={s.name} className="session">
-                <h3>{s.name}</h3>
-                <div className="meta"><span>{s.length}</span><span className="price">{s.price}</span></div>
-                <p>{s.text}</p>
-              </article>
-            ))}
-          </div>
-        </>
+        <div className="fee-list">
+          {offers.map(offer => (
+            <details key={offer.name}>
+              <summary>
+                <span className="fee-name">{offer.name}</span>
+                <span className="fee-time">{"length" in offer ? String(offer.length) : "Total"}</span>
+                <span className="fee-amount">{offer.price} CAD</span>
+              </summary>
+              <p>{offer.text}</p>
+            </details>
+          ))}
+        </div>
       );
+    }
 
     case "retreat-interest":
       return <div className="contact-block"><EmailOptions retreat /></div>;
@@ -158,26 +150,58 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
       intro.push(block);
     }
   }
-  return (
-    <div className="flow gutter">
-      {blocks.map((b, i) => {
-        if (i > 0 && i <= intro.length) return null;
-        switch (b.type) {
-          case "h2": return <h2 key={i} id={b.text === "Individual Guidance" ? "encounters" : undefined}>{b.text}</h2>;
-          case "h3": return <h3 key={i}>{b.text}</h3>;
-          case "p": return <p key={i}>{b.text}</p>;
-          case "line": return <p key={i} className="line">{b.text}</p>;
-          case "list": return <ul key={i}>{b.items.map((t, j) => <li key={j}>{t}</li>)}</ul>;
-          case "image":
-            return (
-              <figure key={i} className={`figure${b.wide && !isPortrait(b.src) ? " wide" : ""}${isPortrait(b.src) ? " portrait" : ""}`}>
-                <Photo src={b.src} alt={b.caption} sizesAttr={b.wide ? "(max-width: 1100px) 100vw, 1024px" : undefined} />
-              </figure>
-            );
-          case "special": return <Special key={i} name={b.name} intro={i === 0 ? intro : undefined} />;
-        }
-      })}
-    </div>
-  );
+  const rendered = blocks.map((b, i) => {
+    if (i > 0 && i <= intro.length) return null;
+    switch (b.type) {
+      case "h2": return <h2 key={i} id={b.text === "Individual Guidance" ? "encounters" : undefined}>{b.text}</h2>;
+      case "h3": return <h3 key={i}>{b.text}</h3>;
+      case "p": return <p key={i}>{b.text}</p>;
+      case "line": return <p key={i} className="line">{b.text}</p>;
+      case "list": return <ul key={i}>{b.items.map((t, j) => <li key={j}>{t}</li>)}</ul>;
+      case "image":
+        return (
+          <figure key={i} className={`figure${b.wide && !isPortrait(b.src) ? " wide" : ""}${isPortrait(b.src) ? " portrait" : ""}`}>
+            <Photo src={b.src} alt={b.caption} sizesAttr={b.wide ? "(max-width: 1100px) 100vw, 1024px" : undefined} />
+          </figure>
+        );
+      case "special": return <Special key={i} name={b.name} intro={i === 0 ? intro : undefined} />;
+    }
+  });
+
+  // Group marked passages without changing the order of the reading text.
+  const rows = [];
+  const marker = (b: Block, name: string) => b.type === "special" && b.name === name;
+  for (let i = 0; i < blocks.length; i++) {
+    if (marker(blocks[i], "orientation")) {
+      const end = blocks.findIndex((b, n) => n > i && marker(b, "end-orientation"));
+      if (end > i) {
+        rows.push(
+          <details className="orientation" key={i}>
+            <summary>Professional Orientation</summary>
+            {rendered.slice(i + 1, end)}
+          </details>
+        );
+        i = end;
+        continue;
+      }
+    }
+    if (marker(blocks[i], "columns")) {
+      const split = blocks.findIndex((b, n) => n > i && marker(b, "next-column"));
+      const end = blocks.findIndex((b, n) => n > i && marker(b, "end-columns"));
+      if (split > i && end > split) {
+        const photo = blocks[split + 1]?.type === "image";
+        rows.push(
+          <div key={`pair-${i}`} className={photo ? "reading-pair with-photo" : "reading-pair"}>
+            <div>{rendered.slice(i + 1, split)}</div>
+            <div>{rendered.slice(split + 1, end)}</div>
+          </div>
+        );
+        i = end;
+        continue;
+      }
+    }
+    rows.push(rendered[i]);
+  }
+  return <div className="flow gutter">{rows}</div>;
 }
 

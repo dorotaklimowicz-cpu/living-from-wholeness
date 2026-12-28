@@ -1,10 +1,17 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Jost } from "next/font/google";
+import { Cinzel, Cormorant_Garamond, Jost } from "next/font/google";
 import "./globals.css";
 import Music from "@/components/Music";
 import { site } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+
+const cinzel = Cinzel({
+  subsets: ["latin"],
+  weight: "500",
+  variable: "--font-cinzel",
+  display: "swap",
+});
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin", "latin-ext"],
@@ -75,7 +82,7 @@ export const viewport: Viewport = { themeColor: "#f6eeea" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-CA" className={`${cormorant.variable} ${jost.variable}`}>
+    <html lang="en-CA" className={`${cormorant.variable} ${jost.variable} ${cinzel.variable}`}>
       <body>
         {site.preview && <div className="preview-note">Private preview · first draft</div>}
         <Header />

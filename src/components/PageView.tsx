@@ -15,8 +15,7 @@ export default function PageView({ slug }: { slug: string }) {
         </figure>
       )}
       <div className="page-title gutter" data-page={slug}>
-        <h1>{meta.title}</h1>
-        {meta.subtitle && <p className="subtitle">{meta.subtitle}</p>}
+        <h1>{meta.subtitle || meta.title}</h1>
         <div className="ornament" aria-hidden="true"><span /></div>
       </div>
       <Blocks blocks={blocks} />
