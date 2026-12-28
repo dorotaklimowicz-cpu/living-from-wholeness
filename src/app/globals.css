@@ -109,16 +109,24 @@ a { color: inherit; }
 }
 
 /* ---------- Hero ---------- */
-.hero-home { position: relative; isolation: isolate; min-height: min(46svh, 33rem); display: grid; align-items: end; overflow: hidden; }
+.hero-home { position: relative; isolation: isolate; --banner-height: min(46svh, 33rem); min-height: var(--banner-height); display: grid; align-items: end; overflow: hidden; }
 .hero-home img { z-index: -2; object-fit: cover; }
 .hero-home::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background: linear-gradient(180deg, rgba(19,37,34,.18) 0%, rgba(19,37,34,.56) 52%, rgba(19,37,34,.78) 100%);
 }
-.hero-home-text { padding-block: 2rem clamp(2rem, 5svh, 3.5rem); color: #fcf6f3; text-align: center; max-width: 46rem; margin-inline: auto; }
+.hero-home-text {
+  display: flex;
+  flex-direction: column;
+  min-height: var(--banner-height);
+  padding-bottom: clamp(2rem, 5svh, 3.5rem);
+  color: #fcf6f3; text-align: center; max-width: 46rem; margin-inline: auto; }
 .hero-home h1 {
   font-family: var(--serif); font-weight: 400; line-height: 1.02; letter-spacing: 0.01em;
-  font-size: clamp(1.8rem, 3.75vw, 2.55rem); text-wrap: balance; text-shadow: 0 1px 5px #10282299, 0 2px 24px #10282266;
+  margin-top: max(1rem, calc(var(--banner-height) / 3 - .51em));
+  margin-bottom: auto;
+  padding-bottom: .6rem;
+  font-size: clamp(1.95rem, 4.05vw, 2.75rem); text-wrap: balance; text-shadow: 0 1px 5px #10282299, 0 2px 24px #10282266;
 }
 .hero-home .hero-sub { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.65rem, 3.3vw, 2.25rem); margin-top: 0.4rem; color: #fff; text-shadow: 0 1px 4px #102822, 0 2px 12px #10282288; }
 .hero-home .hero-eyebrow { font-size: clamp(.875rem, 1.3vw, 1rem); font-weight: 500; letter-spacing: .19em; line-height: 1.65; text-transform: uppercase; margin-top: .25rem; color: #fff; text-shadow: 0 1px 3px #102822, 0 1px 8px #10282299; text-wrap: balance; }
@@ -135,8 +143,8 @@ a { color: inherit; }
 .hero-band img[src*="living-spiral.jpg"] { --focus-y: 51%; --phone-x: 50%; }
 .hero-band img[src*="shoreline.jpg"] { --focus-y: 29%; --phone-x: 54%; }
 @media (max-width: 700px) and (orientation: portrait) {
-  .hero-home { min-height: min(42svh, 25rem); }
-  .hero-home-text { padding-block: 1.75rem; }
+  .hero-home { --banner-height: min(42svh, 25rem); }
+  .hero-home-text { padding-bottom: 1.75rem; }
   .hero-band { height: min(75vw, 33svh); }
   .hero-band img { object-position: var(--phone-x, 50%) 50%; }
 }
