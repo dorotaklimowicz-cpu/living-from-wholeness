@@ -71,8 +71,6 @@ a { color: inherit; }
   font-size: clamp(1.2rem, 5vw, 1.475rem); line-height: 1.3;
   letter-spacing: .015em; color: var(--teal); text-wrap: balance;
 }
-@media (max-width: 420px) {
-}
 @media (max-width: 35rem) {
   .wordmark-name { font-size: min(5.1vw, 1.6rem); letter-spacing: .14em; padding-left: .14em; }
 }
