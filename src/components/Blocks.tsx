@@ -158,26 +158,45 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
       intro.push(block);
     }
   }
-  return (
-    <div className="flow gutter">
-      {blocks.map((b, i) => {
-        if (i > 0 && i <= intro.length) return null;
-        switch (b.type) {
-          case "h2": return <h2 key={i} id={b.text === "Individual Guidance" ? "encounters" : undefined}>{b.text}</h2>;
-          case "h3": return <h3 key={i}>{b.text}</h3>;
-          case "p": return <p key={i}>{b.text}</p>;
-          case "line": return <p key={i} className="line">{b.text}</p>;
-          case "list": return <ul key={i}>{b.items.map((t, j) => <li key={j}>{t}</li>)}</ul>;
-          case "image":
-            return (
-              <figure key={i} className={`figure${b.wide && !isPortrait(b.src) ? " wide" : ""}${isPortrait(b.src) ? " portrait" : ""}`}>
-                <Photo src={b.src} alt={b.caption} sizesAttr={b.wide ? "(max-width: 1100px) 100vw, 1024px" : undefined} />
-              </figure>
-            );
-          case "special": return <Special key={i} name={b.name} intro={i === 0 ? intro : undefined} />;
-        }
-      })}
-    </div>
-  );
+  const rendered = blocks.map((b, i) => {
+    if (i > 0 && i <= intro.length) return null;
+    switch (b.type) {
+      case "h2": return <h2 key={i} id={b.text === "Individual Guidance" ? "encounters" : undefined}>{b.text}</h2>;
+      case "h3": return <h3 key={i}>{b.text}</h3>;
+      case "p": return <p key={i}>{b.text}</p>;
+      case "line": return <p key={i} className="line">{b.text}</p>;
+      case "list": return <ul key={i}>{b.items.map((t, j) => <li key={j}>{t}</li>)}</ul>;
+      case "image":
+        return (
+          <figure key={i} className={`figure${b.wide && !isPortrait(b.src) ? " wide" : ""}${isPortrait(b.src) ? " portrait" : ""}`}>
+            <Photo src={b.src} alt={b.caption} sizesAttr={b.wide ? "(max-width: 1100px) 100vw, 1024px" : undefined} />
+          </figure>
+        );
+      case "special": return <Special key={i} name={b.name} intro={i === 0 ? intro : undefined} />;
+    }
+  });
+
+  // Group marked passages without changing the order of the reading text.
+  const rows = [];
+  const marker = (b: Block, name: string) => b.type === "special" && b.name === name;
+  for (let i = 0; i < blocks.length; i++) {
+    if (marker(blocks[i], "columns")) {
+      const split = blocks.findIndex((b, n) => n > i && marker(b, "next-column"));
+      const end = blocks.findIndex((b, n) => n > i && marker(b, "end-columns"));
+      if (split > i && end > split) {
+        const photo = blocks[split + 1]?.type === "image";
+        rows.push(
+          <div key={`pair-${i}`} className={photo ? "reading-pair with-photo" : "reading-pair"}>
+            <div>{rendered.slice(i + 1, split)}</div>
+            <div>{rendered.slice(split + 1, end)}</div>
+          </div>
+        );
+        i = end;
+        continue;
+      }
+    }
+    rows.push(rendered[i]);
+  }
+  return <div className="flow gutter">{rows}</div>;
 }
 
