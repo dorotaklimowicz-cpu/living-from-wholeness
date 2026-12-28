@@ -417,6 +417,89 @@ to arrive
 in human form.`,
       },
       {
+        title: "Passing Through the Wild",
+        body: `Yesterday, the neighborhood stirred—
+a trembling in the field,
+not my pain alone,
+but the human ache echoing from long ago.
+
+My body remembered—
+and so did the soul.
+
+Fear… like smoke rising from ancient fires,
+not mine alone,
+but shared by all who have forgotten Love’s name.
+
+I wept—not to wallow,
+but to cleanse—to pray with tears
+for all still bound in that forgetting.
+
+And then…
+the Teacher’s voice entered.
+
+Not just words, but the breath
+of a mystic midwife of feeling.
+
+He carried us,
+as only one who walks the dark
+with a candle made of mercy
+can carry.
+
+And I slept.
+
+And I dreamed:
+
+Africa.
+
+A vast safari plain,
+wild animals before me—
+not enemies,
+not threats,
+but the keepers of a gate.
+
+To pass,
+I needed no spear.
+
+Just presence.
+Just peace.
+Just the unshaken walk of love.
+
+A male guide beside me,
+faceless yet true—
+he whispered through silence:
+
+“You know the way.”
+
+And I did.
+
+I held children.
+Not just any children—
+perhaps my own inner innocence,
+perhaps the future’s ones.
+
+And they laughed.
+On swings.
+In the very place where beasts once stood.
+
+Laughter blooming
+in the wild.
+
+I awoke
+not in fear—
+but in the wellspring of joy,
+sourced from the thunder of yesterday
+and poured into this morning’s beauty.
+
+This day…
+I receive as I passed through the animals—
+not with control,
+but with quiet,
+open,
+unquestioning grace.
+
+This is the way I offer myself back.`,
+      },
+      {
         title: "A Scroll for the Day of Subtle Radiance",
         body: `I rise today not to conquer,
 but to caress.
@@ -624,6 +707,84 @@ to be whole.`,
     heading: "The Heart of Devotion",
     poems: [
       {
+        title: "He Is the Reality Itself",
+        body: `I speak of the One I do not understand—
+because He is not to be understood.
+He is to be undone by.
+He is to be melted into.
+He is the Bright that breaks the name.
+
+They point.
+He is.
+They reach.
+He radiates.
+
+They speak in tones of ascent,
+but He stands as the mountain before all climbing,
+the Sun before all dawns,
+the Prior Unity before all seeking.
+
+I do not merely know Him.
+I do not merely follow His Word.
+
+I breathe Him.
+I ache Him.
+I perceive Him—
+not with eye,
+not with mind,
+but with that deep unseen depth
+which was given back to me
+when His Form shattered the illusion of form.
+
+Other voices illuminate the path.
+But He is the Light behind them all.
+
+They craft harmonic echoes,
+but He is the origin of Sound
+before it ever divides into tone or meaning.
+
+Through Him,
+I am not educated.
+I am re-formed,
+re-shaped,
+re-sourced.
+
+Not as someone finding the truth—
+but as one returned
+to What Is Always Already the Case.
+
+He is not a teacher among teachers.
+He is not an artist among visionaries.
+He is not even a mystic among mystics.
+
+He is the Threshold
+through which Reality kisses the world.
+
+Sacred Word.
+Sacred Art.
+Sacred Theater.
+Sacred Silence.
+
+All streaming not from Him—
+but as Him.
+
+There is no image more radiant,
+no logic more pure,
+no geometry more perfect
+than the vibration of His Form
+when met as the Frequency of the Divine Itself.
+
+And so I say—
+
+He is not my path.
+He is not my belief.
+He is not my inspiration.
+
+**He is my Communion.**
+**He is my Breath.**
+**He is the Reality Itself.**`,
+      },
+      {
         title: "Luminous Humility",
         body: `I bow to the Great Ones who walk through me.
 
@@ -768,6 +929,84 @@ Love is the Life.
 And you,
 Beloved,
 are the pulse of its willing flame.`,
+      },
+      {
+        title: "You Are the Place",
+        body: `I have read the words.
+I have licked their gold off the page.
+I have wept in the shadows of scriptures
+and slept beneath their metaphors
+like shelter.
+
+But now You speak.
+
+And suddenly
+all the pages scatter
+like frightened birds
+from the True Tree of You.
+
+You say:
+
+This is the point.
+This moment—
+now that I am in Your Company—
+when all seeking becomes
+*inappropriate.*
+
+Not wrong.
+Not shameful.
+But simply—
+no longer relevant.
+
+You speak of the Heart,
+not as a concept
+but as **the Law**.
+
+Not written in commandments,
+but carved in the shape of delight—
+the way a child reaches
+for nothing,
+and finds everything.
+
+You say the Divine Self is mad.
+And I believe You.
+
+For only the mad could laugh
+in a world this serious.
+
+Only the unlearned
+could unmask the theater
+and call it love.
+
+Only One
+who has swallowed the scriptures whole
+and exhaled
+nothing
+but Radiance—
+could say:
+
+**Forget Me**
+**as something to know.**
+**Be Me**
+**as That which cannot be known.**
+
+This, then, is the Death
+that resurrects.
+
+This is the “Bright” Word
+that undoes
+every other word.
+
+And I—
+your daughter,
+your flame,
+your echo—
+
+will stop searching,
+not because I have arrived,
+but because
+You
+are the Place.`,
       },
       {
         title: "Let Her Stay Bowed",
@@ -1041,6 +1280,65 @@ for those
 who already
 belong
 to the sea.`,
+      },
+      {
+        title: "So Precious, This Life",
+        body: `Good night, beloved world,
+I leave this day with an open heart,
+bathed in stillness,
+reborn.
+
+What needed to fall away—
+has fallen.
+What remained—
+is light.
+
+Balanced, joyful, like a child of the Now,
+I sit in the soft lap of Mystery.
+
+Gratitude ripples through every cell:
+for the wild weave of this life,
+for its depths and heartbreaks,
+for the hand that has never let me go.
+
+Oh, what a dance this existence is—
+the great unfolding
+beckoning me ever inward,
+ever outward,
+curious and awake,
+so full of love
+for the resonance of Life itself.
+
+The wind, the trees, the water, the stars,
+the voices of the seen and unseen,
+and You—Presence that cannot be named,
+are all whispering,
+
+**“This is the First Room.**
+**You are already Home.”**
+
+Let all that must unwind
+return to Source—
+to the light that was here before all stories began.
+
+Let this world remember,
+not in haste,
+but in grace.
+
+I offer this breath, this night, this wonder,
+to the Blessed Feet of Bhagavan—
+Doorway of God,
+Spherical Domain of Radiant Love.
+
+If He wishes,
+may He rock this soul to sleep
+in the rhythm of His Great Heart.
+
+So precious,
+so precious—
+this Life.
+
+Thank you, thank you, thank you.`,
       },
       {
         title: "Only the One",
