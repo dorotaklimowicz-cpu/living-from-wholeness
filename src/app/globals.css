@@ -342,7 +342,7 @@ a { color: inherit; }
 }
 .footer-identity { font-family: var(--serif); line-height: 1.24; }
 .site-footer .f-practice {
-  font-size: calc(var(--footer-subtitle) * var(--phi));
+  font-size: calc(var(--footer-subtitle) * var(--phi) - .25rem);
   font-weight: 400;
   line-height: 1.12;
   color: var(--teal);
@@ -406,7 +406,7 @@ a { color: inherit; }
 }
 @media (max-width: 20rem) {
   .site-footer nav { grid-template-columns: 1fr; }
-  .site-footer .f-practice { font-size: 1.875rem; }
+  .site-footer .f-practice { font-size: 1.625rem; }
 }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
@@ -550,7 +550,7 @@ body:has(.hero-band), body:has(.hero-home) {
 .delight .sunrise{width:60px;height:60px;margin:0 auto 18px;display:block}
 .delight p{margin-inline:auto;max-width:34rem;line-height:1.6}
 
-/* Rose text shares the introductory italic face in regular weight. */
+/* Rose text shares the introductory italic face in bold. */
 .flow :is(h2, h3),
 .flow > .line,
 .price-table thead th,
@@ -562,7 +562,7 @@ body:has(.hero-band) .signature,
 .delight .wonder {
   font-family: var(--serif);
   font-style: italic;
-  font-weight: 400;
+  font-weight: 700;
   color: var(--rose-ink);
 }
 .flow :is(h2, h3) {
@@ -590,8 +590,10 @@ body:has(.hero-band) .signature,
 
 .page-title[data-page="working-together"] + .flow .session > h3 {
   color: var(--teal);
+  font-weight: 400;
 }
 
 .page-title[data-page="a-moment-with-dorota"] + .flow .audio-card > #welcome-audio {
   color: var(--teal);
+  font-weight: 400;
 }
