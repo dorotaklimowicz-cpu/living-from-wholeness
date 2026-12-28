@@ -1,6 +1,6 @@
 ---
 title: Leadership from Wholeness
-subtitle: The Human Art of Conscious Leadership
+subtitle: The Art of Conscious Leadership
 eyebrow: Leadership
 hero: golden-motion.jpg
 heroCaption: Golden light in motion
