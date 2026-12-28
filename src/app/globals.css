@@ -383,6 +383,14 @@ a { color: inherit; }
   color: var(--deep-teal);
   letter-spacing: .055em;
 }
+.footer-contact > .footer-name + p {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: .015em;
+  color: var(--rose-ink);
+  text-wrap: balance;
+}
 .footer-contact .email-options { min-width: 0; max-width: 100%; margin-top: .25rem; }
 @media (min-width: 76rem) {
   .site-footer nav {
