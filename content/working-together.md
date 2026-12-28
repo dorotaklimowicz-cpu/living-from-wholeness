@@ -6,11 +6,7 @@ heroCaption: Not everything needs to be understood to be welcomed.
 description: Individual life and spiritual guidance, online and in person in Richmond Hill, Barrie and Muskoka Lakes. Explore sessions and ongoing accompaniment.
 ---
 
-If you were sitting with me over a cup of tea, I would love to know what has been moving in your life.
-
-What brings you joy? What has been asking for your attention? What would you love to experience more fully?
-
-We can begin anywhere.
+If you were sitting with me over a cup of tea, I would love to know what has been moving in your life. What brings you joy? What has been asking for your attention? What would you love to experience more fully? We can begin there.
 
 My way of accompanying another is both tender and direct. I bring my listening, my intuition, my lived experience and a genuine curiosity about who you are. I may offer another perspective, ask a question you have not considered or invite you to experience something differently.
 
@@ -79,17 +75,7 @@ I reserve up to an hour for you each weekday. We can spend that hour together in
 
 {{end-columns}}
 
-I accompany at most two people at a time across these two arrangements. If both places are filled, you are welcome to join the waiting list.
-
-We agree in advance on availability, response times, duration and fees. These arrangements do not include round-the-clock access or crisis support. Please contact me to explore the possibilities.
-
-## An Invitation to Connect
-
-Private and intimate residential retreats are offered through The Art of Living in Muskoka.
-
-{{muskoka-link}}
-
-{{inquire}}
+I accompany at most two people at a time across these two arrangements. We agree in advance on availability, response times, duration and fees. These arrangements do not include around-the-clock access or crisis support. If both places are filled, you are welcome to join the waiting list.
 
 Living from Wholeness is an independent, non-clinical practice offering personal guidance and spiritual accompaniment.
 
