@@ -93,22 +93,42 @@ function Special({ name, intro }: { name: string; intro?: Block[] }) {
 
     case "constellation":
       return (
-        <div className="constellation">
-          {[
-            ["Photographic expression", "Images that invite us to see differently."],
-            ["Music and sound", "Music that accompanies a moment of contemplation."],
-            ["Artistic expression", "Art from those whose gifts I cherish."],
-            ["The Healing Arts", "Honouring the innate intelligence of life."],
-            ["Wisdom and innovation", "Contemplatives, educators and innovators devoted to the flourishing of life."],
-          ].map(([title, text]) => (
-            <div key={title} className="gift">
-              <span className="star" aria-hidden="true">✦</span>
-              <h3>{title}</h3>
-              <p>{text}</p>
-              <span className="placeholder-tag">Introductions to come</span>
-            </div>
-          ))}
-        </div>
+        <>
+          <div className="constellation">
+            {[
+              ["Photographic expression", "Images that invite us to see differently."],
+              ["Music and sound", "Music that accompanies a moment of contemplation."],
+              ["Artistic expression", "Art from those whose gifts I cherish."],
+              ["The Healing Arts", "Honouring the innate intelligence of life."],
+              ["Wisdom and innovation", "Contemplatives, educators and innovators devoted to the flourishing of life."],
+            ].map(([title, text]) => (
+              <div key={title} className="gift">
+                <span className="star" aria-hidden="true">✦</span>
+                <h3>{title}</h3>
+                <p>{text}</p>
+                {title === "Wisdom and innovation" ? (
+                  <a className="gift-link" href="#david-p-cook">David P. Cook</a>
+                ) : (
+                  <span className="placeholder-tag">Introductions to come</span>
+                )}
+              </div>
+            ))}
+          </div>
+          <article className="gift-profile" id="david-p-cook" aria-labelledby="david-cook-name">
+            <h3 id="david-cook-name">David P. Cook</h3>
+            <p>
+              David is a teacher, coach and author who invites us to explore presence,
+              embodiment and emotional freedom. His work draws on three decades of
+              dance, embodiment and personal growth, deepened by more than a decade
+              of Vipassana meditation and Jungian depth psychology. He created the
+              Shadow Integration Technique and is the author of <em>Sit With It</em>.
+            </p>
+            <p className="gift-links">
+              <a href="https://davidpcook.com/">Visit David’s website</a>
+              <a href="https://a.co/d/0jf4FQXu"><em>Sit With It</em> on Amazon</a>
+            </p>
+          </article>
+        </>
       );
 
     case "contact":
