@@ -23,6 +23,19 @@ export default function Page() {
             <small>Coach and retreat facilitator</small>
           </figcaption>
         </figure>
+        <figure id="ana-maria-desai" style={{ marginTop: "2rem", scrollMarginTop: "1.5rem" }}>
+          <blockquote>
+            <p>“For decades, Dorota has explored her own inner architecture and studied, with endless curiosity, what it means to be human. Along the way, she has unburdened herself to such a degree that what remains is pure presence: vast, loving, welcoming, feminine and vibrant.</p>
+            <p>She is audacious, with the capacity to see into your depth and to stay there with you, without flinching and without needing you to be any different. In her company, what you had hidden or forgotten in yourself begins to feel welcome again.</p>
+            <p>What touches me most is that she lives what she offers. The sacred and the ordinary sit at the same table with her: a deep conversation, a cup of coffee, a burst of laughter. You come away feeling more whole, more alive and more at home within yourself.</p>
+            <p>To be accompanied by Dorota is a gift. I hope you give it to yourself.”</p>
+          </blockquote>
+          <figcaption>
+            Ana-Maria G. Desai
+            <br />
+            <small>Master Certified Coach / Embodied Transformation Guide</small>
+          </figcaption>
+        </figure>
       </section>
     </>
   );
