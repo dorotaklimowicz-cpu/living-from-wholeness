@@ -1,0 +1,32 @@
+.reflection {
+  max-width: 39rem;
+  width: min(88%, 39rem);
+  margin: 0 auto 2.25rem;
+  scroll-margin-top: 1.5rem;
+  text-align: center;
+}
+.reflection h2 {
+  font: italic 500 clamp(1.4rem, 4vw, 1.6rem)/1.25 var(--serif);
+  color: var(--rose-ink);
+  text-wrap: balance;
+}
+.reflection h2::after {
+  display: block;
+  content: "";
+  margin: .65rem auto 1rem;
+  width: 2.5rem;
+  height: 1px;
+  background: #83aaa6;
+}
+.reflection figure, .reflection blockquote { margin: 0; }
+.reflection blockquote {
+  font: 500 clamp(1.25rem, 3vw, 1.375rem)/1.42 var(--serif);
+  color: var(--ink);
+  text-wrap: pretty;
+}
+.reflection p + p { margin-top: .65rem; }
+.reflection figcaption {
+  margin-top: .8rem;
+  font: italic 500 1.25rem/1.3 var(--serif);
+  color: var(--teal);
+}
